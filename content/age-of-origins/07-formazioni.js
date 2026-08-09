@@ -1,65 +1,65 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 07 Formations. */
 var PAGE_I18N = {
-  en: `
-      <h1>Formations</h1>
+  it: `
+      <h1>Formazioni</h1>
       <div class="hazard"></div>
-      <p class="lead">A formation is the ratio of front, mid and long range in a march. With the same troops, the right formation halves your losses.</p>
+      <p class="lead">La formazione è il rapporto tra front, mid e long range in una marcia. Con le stesse truppe, la formazione giusta dimezza le perdite.</p>
 
-      <h2>The 1-1-98 formation (monsters and farming)</h2>
-      <p>The most famous: <strong>1% front row, 1% mid, 98% long range</strong>.</p>
+      <h2>Formazione 1-1-98 (mostri e farming)</h2>
+      <p>La più famosa: <strong>1% front row, 1% mid, 98% long range</strong>.</p>
       <ul>
-        <li>Used against <strong>monsters/zombies</strong> and targets that almost never reach your back line.</li>
-        <li>The minimum front/mid only serves to "hold the row" while the long range does all the damage.</li>
-        <li>Very low losses, maximum damage: perfect for monster rallies and PvE events.</li>
+        <li>Si usa contro <strong>mostri/zombie</strong> e bersagli che non arrivano quasi mai a colpire la tua retroguardia.</li>
+        <li>Il minimo di front/mid serve solo a "occupare la riga" mentre il long range fa tutto il danno.</li>
+        <li>Perdite bassissime, danno massimo: perfetta per rally sui mostri e per gli eventi PvE.</li>
       </ul>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Using 1-1-98 in PvP against real players: as soon as the enemy breaks the two token rows, your long range gets slaughtered. 1-1-98 is a monster formation, not a war formation.
+        <span class="box-title">Errore da evitare</span>
+        Usare la 1-1-98 in PvP contro giocatori veri: appena il nemico sfonda le due righe simboliche, il tuo long range viene massacrato. La 1-1-98 è una formazione da mostri, non da guerra.
       </div>
 
-      <h2>Formations for monsters</h2>
+      <h2>Formazioni per mostri</h2>
       <ul>
-        <li>Normal monsters and PvE rallies: <strong>1-1-98</strong> or similar (e.g. 2-3-95).</li>
-        <li>Bosses with high front damage: raise the front row slightly to avoid rebuild downtime.</li>
+        <li>Mostri normali e rally PvE: <strong>1-1-98</strong> o simili (es. 2-3-95).</li>
+        <li>Boss con danno alto sul front: aumenta leggermente il front row per non perdere tempo di ricostruzione.</li>
       </ul>
 
-      <h2>Formations for PvP</h2>
+      <h2>Formazioni per PvP</h2>
       <ul>
-        <li>Attacking a city / PvP rally: you need a <strong>real front line</strong>. Typical starting points: from 10-20% front, 10-30% mid, the rest long range, then adjust to the reports.</li>
-        <li>Against enemies loaded with long range: more front and lethality to reach the back.</li>
-        <li>Against melee-heavy enemies: more range and damage, less melee.</li>
-        <li>There's no ONE perfect formation: there's the right one <strong>against that target</strong>. Scout first, formation second.</li>
+        <li>Attacco a città/rally PvP: serve una <strong>prima linea vera</strong>. Punti di partenza tipici: dal 10-20% di front, 10-30% di mid, resto in long range, poi si adatta ai report.</li>
+        <li>Contro nemici pieni di long range: più front e lethality per arrivare in fondo.</li>
+        <li>Contro nemici melee-pesanti: più distanza e danno, meno mischia.</li>
+        <li>Non esiste LA formazione perfetta: esiste quella giusta <strong>contro quel bersaglio</strong>. Scout prima, formazione dopo.</li>
       </ul>
 
-      <h2>Formations for city defense</h2>
+      <h2>Formazioni per difesa città</h2>
       <ul>
-        <li>In defense all present troops fight: keep a <strong>solid share of front row</strong> in the city to protect the valuable units.</li>
-        <li>If you can't defend: <strong>bubble</strong>, or send your troops out (to a distant tile or reinforcing an ally) so they aren't found.</li>
-        <li>Coordinate reinforcements: an Embassy full of allied long range behind a good local front is the best defense.</li>
+        <li>In difesa combattono tutte le truppe presenti: tieni in città una <strong>quota solida di front row</strong> per proteggere le unità pregiate.</li>
+        <li>Se non puoi difendere: <strong>bubble</strong>, oppure manda le truppe fuori (su un tile lontano o in rinforzo a un alleato) per non farle trovare.</li>
+        <li>Coordina i rinforzi: l'Embassy piena di long range alleato dietro un buon front locale è la difesa migliore.</li>
       </ul>
 
-      <h2>Long range and mid range formations</h2>
+      <h2>Formazioni long range e mid range</h2>
       <ul>
-        <li><strong>Heavy long range</strong>: maximum damage, requires the front to hold; it's the standard for attack rallies.</li>
-        <li><strong>Heavy mid range</strong>: more flexible and durable, useful when the enemy breaks front rows easily or in drawn-out fights.</li>
-        <li>Specialize research and officers on the row you use most: targeted bonuses beat scattered ones.</li>
+        <li><strong>Long range pesante</strong>: massimo danno, richiede che il front regga; è lo standard dei rally d'attacco.</li>
+        <li><strong>Mid range pesante</strong>: più flessibile e resistente, utile quando il nemico spezza facilmente le prime file o in scontri prolungati.</li>
+        <li>Specializza ricerche e ufficiali sulla riga che usi di più: i bonus mirati battono i bonus sparsi.</li>
       </ul>
 
-      <h2>Common formation mistakes</h2>
+      <h2>Errori comuni nelle formazioni</h2>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
+        <span class="box-title">Errore da evitare</span>
         <ul>
-          <li>Copying another player's formation without having their research and officers.</li>
-          <li>Filling the march with low-tier troops "for numbers": they drag down the average and raise losses.</li>
-          <li>Never updating the formation: after every war, reread the reports and adjust.</li>
+          <li>Copiare la formazione di un altro giocatore senza avere le sue ricerche e i suoi ufficiali.</li>
+          <li>Riempire la marcia con truppe di tier basso "per fare numero": abbassano la media e aumentano le perdite.</li>
+          <li>Non aggiornare mai la formazione: dopo ogni guerra, rileggi i report e aggiusta.</li>
         </ul>
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        Save the game's preset formations: one for monsters (1-1-98), one for PvP rallies, one for defense. In war there's no time to do the math by hand.
+        <span class="box-title">Consiglio NRC</span>
+        Salva le formazioni pre-impostate del gioco: una per mostri (1-1-98), una da rally PvP, una da difesa. In guerra non c'è tempo di fare i conti a mano.
       </div>
-`,
+    `,
   es: `
       <h1>Formaciones</h1>
       <div class="hazard"></div>

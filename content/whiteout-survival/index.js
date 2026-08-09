@@ -2,22 +2,22 @@
    IMPORTANTE: mantenere il <div id="game-chapters">,
    riempito da script.js dopo la sostituzione. */
 var PAGE_I18N = {
-  en: `
-      <p class="pill">Field manual</p>
+  it: `
+      <p class="pill">Manuale da campo</p>
       <h1>Whiteout Survival</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Everything you need to grow, fight and survive in <strong>Whiteout Survival</strong>, in plain English. From your first Furnace to State wars.</p>
+      <p class="lead">Tutto quello che serve per crescere, combattere e sopravvivere in <strong>Whiteout Survival</strong>, in italiano semplice. Dalla prima Fornace alle guerre di Stato.</p>
 
       <div class="box box-err">
-        <span class="box-title">Disclaimer</span>
-        This is an <strong>unofficial guide made by the community</strong>. It's not affiliated with Century Games. Game mechanics and numbers can change with updates: when in doubt, the game is the source of truth.
+        <span class="box-title">Avvertenza</span>
+        Questa è una <strong>guida non ufficiale creata dalla community</strong>. Non è affiliata a Century Games. Meccaniche e numeri del gioco possono cambiare con gli aggiornamenti: in caso di dubbio fa fede il gioco.
       </div>
 
-      <h2>All chapters</h2>
-      <p>16 chapters, from first steps to State wars. Follow the order if you're new, or jump to the chapter you need.</p>
+      <h2>Tutti i capitoli</h2>
+      <p>16 capitoli, dai primi passi alle guerre di Stato. Segui l'ordine se sei nuovo, oppure salta al capitolo che ti serve.</p>
       <div class="card-grid" id="game-chapters"></div>
-`,
+    `,
   es: `
       <p class="pill">Manual de campo</p>
       <h1>Whiteout Survival</h1>

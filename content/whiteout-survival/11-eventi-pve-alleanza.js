@@ -1,35 +1,35 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 11 Alliance PvE Events.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Alliance PvE events</h1>
+  it: `
+      <h1>Eventi PvE di alleanza</h1>
       <div class="hazard"></div>
 
       <h2>Bear Hunt (Bear Trap)</h2>
-      <p>A pure PvE alliance rally event: a boss spawns near the Alliance HQ roughly every 47 hours. It deals no damage back to players, making this a risk-free damage race. A rally captain starts the attack and all three of their Expedition Skills count toward the rally; joiners contribute only their first hero slot's skill, so flat damage-boosting Expedition Skills in that slot are especially valuable for anyone joining rather than leading. Alliances can donate a specific material to upgrade the Bear Trap building itself, raising the damage bonus available to all participants. Rewards center on <strong>Essence Stones</strong> (used to upgrade Chief/Hero Gear), making this one of the best reliable sources of that otherwise-scarce material.</p>
+      <p>Un evento di rally di alleanza puramente PvE: un boss compare vicino al quartier generale dell'alleanza circa ogni 47 ore. Non infligge danni ai giocatori, il che lo rende una corsa al danno a rischio zero. Un capitano di rally avvia l'attacco e tutte e tre le sue Abilità Spedizione contano ai fini del rally; chi si unisce contribuisce solo con l'abilità del proprio primo slot eroe, quindi le Abilità Spedizione che aumentano il danno piatto in quello slot sono particolarmente preziose per chi si unisce piuttosto che guidare. Le alleanze possono donare un materiale specifico per potenziare l'edificio Bear Trap stesso, aumentando il bonus danno disponibile per tutti i partecipanti. Le ricompense sono centrate sulle <strong>Pietre dell'Essenza</strong> (usate per potenziare Equip del Capo/Eroe), rendendo questo uno dei migliori fonti affidabili di quel materiale altrimenti scarso.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Since Bear Hunt can't kill troops, favor ranged/Marksman-heavy compositions for maximum sustained damage rather than a defensively-balanced army.
+        <span class="box-title">Consiglio Academy</span>
+        Dato che il Bear Hunt non può uccidere le truppe, favorisci composizioni ricche di Tiratori a lungo raggio per il massimo danno sostenuto, invece di un esercito bilanciato in modo difensivo.
       </div>
 
       <h2>Crazy Joe</h2>
-      <p>A wave-defense event: bandits attack players' individual cities and the shared Alliance HQ across roughly 20 waves over about 40 minutes. Waves 10 and 20 target the Alliance HQ directly and are the highest-priority, requiring full alliance coordination. Scoring is based on the percentage of each attacking wave eliminated, and points can also be earned by reinforcing/defending allies' cities. Rewards include gear-enhancement materials, hero shards, and resources, and it is a notable source of Chief Gear crafting materials.</p>
+      <p>Un evento di difesa a ondate: i banditi attaccano le città dei singoli giocatori e il quartier generale condiviso dell'alleanza attraverso circa 20 ondate in circa 40 minuti. Le ondate 10 e 20 colpiscono direttamente il quartier generale di alleanza e sono le più prioritarie, richiedendo il coordinamento completo dell'alleanza. Il punteggio si basa sulla percentuale di ogni ondata attaccante eliminata, e si possono guadagnare punti anche rinforzando/difendendo le città degli alleati. Le ricompense includono materiali per il potenziamento dell'equip, frammenti eroe e risorse, ed è una fonte importante di materiali per l'Equip del Capo.</p>
 
       <h2>Frostdragon Tyrant</h2>
-      <p>A monthly, large-scale alliance-based event where multiple alliances fight for control of a central Frostdragon Capital, surrounded by four Spires that grant strong temporary buffs when captured. Victory requires cumulatively holding the Capital for a set total number of hours during the contest window. A special currency (earned from event-specific escorts and mining nodes) is spent by alliance leadership (R4/R5) to trigger powerful alliance-wide combat buffs at key moments. Infirmary capacity is uncapped during the event, meaning participation carries little risk of permanent troop loss.</p>
+      <p>Un evento mensile su larga scala basato sull'alleanza, dove più alleanze combattono per il controllo di una Capitale del Frostdragon centrale, circondata da quattro Guglie che concedono forti bonus temporanei quando catturate. La vittoria richiede di tenere cumulativamente la Capitale per un totale prefissato di ore durante la finestra dell'evento. Una valuta speciale (guadagnata da scorte ed estrazione da nodi specifici dell'evento) viene spesa dalla leadership dell'alleanza (R4/R5) per attivare potenti bonus di combattimento a livello di alleanza nei momenti chiave. La capacità dell'Infermeria è illimitata durante l'evento, il che significa che la partecipazione comporta poco rischio di perdita permanente di truppe.</p>
 
-      <p class="sentinel-hint">Bear Hunt, Crazy Joe and Frostdragon Tyrant often open up while you're not looking at your phone: set up <strong>Sentinel</strong> on words like <code>bear</code>, <code>joe</code> or <code>event</code> so you never miss the start of a time-limited window. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Bear Hunt, Crazy Joe e Frostdragon Tyrant si aprono spesso mentre non stai guardando il telefono: imposta <strong>Sentinel</strong> su parole come <code>bear</code>, <code>joe</code> o <code>event</code> per non perderti l'inizio di una finestra a tempo limitato. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>In Bear Hunt, joiners matter more for their own individual damage than for the captain's full skill set: choose your leader carefully.</li>
-        <li>In Crazy Joe, coordinate in advance with your alliance on who covers waves 10 and 20: those are the ones that decide the outcome.</li>
-        <li>Take advantage of Frostdragon Tyrant's uncapped Infirmary to field aggressive compositions with no risk of permanent losses.</li>
+        <li>Nel Bear Hunt, chi si unisce a un rally conta più per il proprio danno individuale che per l'abilità completa del capitano: scegli con cura chi guida.</li>
+        <li>Nel Crazy Joe, coordina in anticipo con l'alleanza chi copre le ondate 10 e 20: sono quelle che decidono l'esito.</li>
+        <li>Sfrutta l'Infermeria illimitata del Frostdragon Tyrant per schierare composizioni aggressive senza rischio di perdite permanenti.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Eventos PvE de alianza</h1>
       <div class="hazard"></div>

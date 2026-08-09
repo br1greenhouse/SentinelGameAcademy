@@ -1,53 +1,53 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 16 FAQ.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to the chapters for more depth.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>Where do I start if I just began playing?</strong><br>
-      Grow your Furnace, but don't let it pull too far ahead of Command Center and troop camps: they're a trio that needs to stay together. See <a href="01-introduzione.html">Introduction & game overview</a>.</p>
-      <p><strong>Should I join an alliance right away?</strong><br>
-      Yes: without one you miss reinforcements, protection and access to Bear Hunt, Crazy Joe and Alliance Tech. See <a href="10-alleanza-tech.html">Alliance & Alliance Tech</a>.</p>
-      <p><strong>What should I do with Gems early on?</strong><br>
-      As F2P, aim first for VIP progression up to VIP 8. See <a href="14-economia-eventi.html">Economy & events calendar</a>.</p>
-      <p><strong>Why can't I push past a certain Furnace level?</strong><br>
-      Probably the Embassy: from level 8 onward it directly caps how high the Furnace can go. See <a href="02-fornace-edifici-risorse.html">Furnace, buildings & resources</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Da dove comincio se sono appena arrivato?</strong><br>
+      Cresci la Fornace, ma senza staccare troppo Command Center e caserme: sono un trio che va tenuto insieme. Vedi <a href="01-introduzione.html">Introduzione al gioco</a>.</p>
+      <p><strong>Conviene entrare subito in un'alleanza?</strong><br>
+      Sì: senza alleanza perdi rinforzi, protezione e accesso a Bear Hunt, Crazy Joe e Tecnologia di alleanza. Vedi <a href="10-alleanza-tech.html">Alleanza e Tecnologia di alleanza</a>.</p>
+      <p><strong>Cosa faccio con le Gemme all'inizio?</strong><br>
+      Da F2P, punta prima alla progressione VIP fino a VIP 8. Vedi <a href="14-economia-eventi.html">Economia ed eventi</a>.</p>
+      <p><strong>Perché non riesco a superare un certo livello Fornace?</strong><br>
+      Probabilmente l'Ambasciata: dal livello 8 in poi limita direttamente quanto può salire la Fornace. Vedi <a href="02-fornace-edifici-risorse.html">Fornace, edifici e risorse</a>.</p>
 
-      <h2>On heroes & gear</h2>
-      <p><strong>Should I replace an old hero with a new-generation one?</strong><br>
-      Not automatically: many new heroes are specialists for a specific role, not universal upgrades. See <a href="04-eroi-roster-acquisizione.html">Heroes: roster & recruitment</a>.</p>
-      <p><strong>What's the difference between Exploration and Expedition Skills?</strong><br>
-      Exploration is hero-only (Arena, Exploration, Hero's Journey); Expedition only counts while the hero is leading troops. See <a href="05-abilita-equip-squadre.html">Skills, gear & squads</a>.</p>
-      <p><strong>Are Hero Gear and Chief Gear the same thing?</strong><br>
-      No: Hero Gear is tied to one individual hero, Chief Gear buffs all troops regardless of who's leading them. See <a href="08-equip-capo-amuleti.html">Chief Gear & Chief Charms</a>.</p>
+      <h2>Su eroi ed equip</h2>
+      <p><strong>Devo sostituire un eroe vecchio con uno di generazione nuova?</strong><br>
+      Non automaticamente: molti eroi nuovi sono specialisti di un ruolo specifico, non upgrade universali. Vedi <a href="04-eroi-roster-acquisizione.html">Eroi: roster e reclutamento</a>.</p>
+      <p><strong>Qual è la differenza tra Abilità Esplorazione e Spedizione?</strong><br>
+      Esplorazione è solo-eroi (Arena, Esplorazione, Viaggio dell'Eroe); Spedizione conta solo quando l'eroe guida truppe. Vedi <a href="05-abilita-equip-squadre.html">Abilità, equip e squadre</a>.</p>
+      <p><strong>Equip Eroe ed Equip del Capo sono la stessa cosa?</strong><br>
+      No: l'Equip Eroe è legato a un singolo eroe, l'Equip del Capo potenzia tutte le truppe indipendentemente da chi le guida. Vedi <a href="08-equip-capo-amuleti.html">Equip del Capo e Amuleti</a>.</p>
 
-      <h2>On troops & combat</h2>
-      <p><strong>What's the difference between Promotion and the Fire Crystal upgrade?</strong><br>
-      Promotion changes the tier number; the Fire Crystal upgrade strengthens the same tier. See <a href="06-truppe-combattimento.html">Troops & combat</a>.</p>
-      <p><strong>Do I lose troops permanently if the Infirmary is full?</strong><br>
-      Part goes to the Enlistment Office and can be recovered; only the overflow beyond that is lost. See <a href="06-truppe-combattimento.html">Troops & combat</a>.</p>
-      <p><strong>Are the Research Center and War Academy the same thing?</strong><br>
-      No: the Research Center is the everyday tech tree, the War Academy is only for T11/T12 and is a much later-game building. See <a href="07-albero-ricerca.html">Research tree</a>.</p>
+      <h2>Su truppe e combattimento</h2>
+      <p><strong>Qual è la differenza tra Promozione e potenziamento con Cristalli di Fuoco?</strong><br>
+      La Promozione cambia il numero di tier; il potenziamento con Cristalli di Fuoco rafforza lo stesso tier. Vedi <a href="06-truppe-combattimento.html">Truppe e combattimento</a>.</p>
+      <p><strong>Perdo le truppe per sempre se l'Infermeria è piena?</strong><br>
+      Una parte va all'Ufficio Arruolamento e si può recuperare; solo l'eccedenza oltre quello va persa. Vedi <a href="06-truppe-combattimento.html">Truppe e combattimento</a>.</p>
+      <p><strong>Centro Ricerche e Accademia di Guerra sono la stessa cosa?</strong><br>
+      No: il Centro Ricerche è l'albero tecnologico quotidiano, l'Accademia di Guerra serve solo per T11/T12 ed è un edificio molto più avanzato. Vedi <a href="07-albero-ricerca.html">Albero della ricerca</a>.</p>
 
-      <h2>On alliance & events</h2>
-      <p><strong>Can Bear Hunt make me lose troops?</strong><br>
-      No, it deals no damage back to players: it's a risk-free damage race. See <a href="11-eventi-pve-alleanza.html">Alliance PvE events</a>.</p>
-      <p><strong>What should I do to prepare for SvS?</strong><br>
-      Stockpile Speedups, Fire Crystals and Mithril in advance instead of spending them on your daily routine. See <a href="13-svs-koi.html">SvS & King of Icefield</a>.</p>
-      <p><strong>What happens if my State gets merged with another?</strong><br>
-      Your city relocates to a random spot in the new State under a 24-hour shield, and alliance territory and leadership roles need to be re-earned. See <a href="02-fornace-edifici-risorse.html">Furnace, buildings & resources</a>.</p>
+      <h2>Su alleanza ed eventi</h2>
+      <p><strong>Il Bear Hunt può farmi perdere truppe?</strong><br>
+      No, non infligge danni ai giocatori: è una corsa al danno a rischio zero. Vedi <a href="11-eventi-pve-alleanza.html">Eventi PvE di alleanza</a>.</p>
+      <p><strong>Cosa conviene fare per prepararsi a SvS?</strong><br>
+      Accumula Speed-up, Cristalli di Fuoco e Mithril in anticipo invece di spenderli nella routine quotidiana. Vedi <a href="13-svs-koi.html">SvS e King of Icefield</a>.</p>
+      <p><strong>Cosa succede se il mio Stato viene fuso con un altro?</strong><br>
+      La città si sposta in un punto casuale del nuovo Stato sotto scudo di 24 ore, il territorio e i ruoli di leadership dell'alleanza vanno riconquistati. Vedi <a href="02-fornace-edifici-risorse.html">Fornace, edifici e risorse</a>.</p>
 
-      <h2>On Pets</h2>
-      <p><strong>When do I unlock Pets?</strong><br>
-      At Furnace Level 18, via the Beast Cage. See <a href="09-pet.html">Pet system</a>.</p>
-      <p><strong>Is a Development or Combat pet better early on?</strong><br>
-      Development, to speed up general base growth; Combat pets become the priority once you start leading rallies. See <a href="09-pet.html">Pet system</a>.</p>
-`,
+      <h2>Sui Pet</h2>
+      <p><strong>Quando sblocco i Pet?</strong><br>
+      Al Livello 18 della Fornace, tramite la Gabbia delle Bestie. Vedi <a href="09-pet.html">Sistema dei Pet</a>.</p>
+      <p><strong>Meglio un Pet da Sviluppo o da Combattimento all'inizio?</strong><br>
+      Da Sviluppo, per accelerare la crescita generale della base; quelli da Combattimento diventano prioritari quando inizi a guidare rally. Vedi <a href="09-pet.html">Sistema dei Pet</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

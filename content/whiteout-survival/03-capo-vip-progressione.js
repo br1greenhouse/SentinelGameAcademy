@@ -1,39 +1,39 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 03 Chief, VIP & progression.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Chief, VIP & progression</h1>
+  it: `
+      <h1>Capo, VIP e progressione</h1>
       <div class="hazard"></div>
 
-      <h2>Chief Level</h2>
-      <p>Your own "Chief" profile levels up separately from VIP status, via Chief XP — notably, Chief XP can be purchased directly with Gems (roughly 2 Gems per 1 Chief XP) in addition to being earned through normal play. Chief Level ties most closely into the Chief Gear and Chief Charms systems (Chapter 8), which unlock at Furnace 22 and 25 respectively.</p>
+      <h2>Livello Capo</h2>
+      <p>Il profilo del proprio "Capo" cresce separatamente dallo stato VIP, tramite Chief XP — da notare che la Chief XP si può acquistare direttamente con le Gemme (circa 2 Gemme per 1 Chief XP) oltre a essere guadagnata giocando normalmente. Il Livello Capo si collega soprattutto ai sistemi di Equip del Capo e Amuleti del Capo (capitolo 8), che si sbloccano rispettivamente a Fornace 22 e 25.</p>
 
-      <h2>VIP system</h2>
-      <p>Twelve VIP levels exist, unlocked via cumulative <strong>VIP Points/XP</strong> that never decrease once earned. VIP 1-7 is reachable through free daily logins and normal play; VIP 8-12 requires substantially more investment, with VIP 12 needing several million cumulative VIP XP. Benefits scale with level: extra march queues, faster construction/research/training, resource production boosts, troop stat bonuses, and — notably from VIP 8 onward — Mythic Hero Shards and Skill Manuals in the daily VIP rewards, which is why VIP 8 is commonly cited as the single most important VIP milestone.</p>
+      <h2>Sistema VIP</h2>
+      <p>Esistono dodici livelli VIP, sbloccati tramite <strong>Punti/XP VIP</strong> cumulativi che non diminuiscono mai una volta guadagnati. VIP 1-7 è raggiungibile con i login giornalieri gratuiti e il gioco normale; VIP 8-12 richiede un investimento molto più consistente, con VIP 12 che serve svariati milioni di XP VIP cumulativi. I benefici scalano col livello: code di marcia extra, costruzione/ricerca/addestramento più veloci, boost alla produzione di risorse, bonus alle statistiche delle truppe e — in modo particolare da VIP 8 in poi — Frammenti Eroe Mitico e Manuali Abilità tra le ricompense VIP giornaliere, motivo per cui VIP 8 è comunemente considerato il traguardo VIP più importante in assoluto.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        VIP <strong>status</strong> (as opposed to VIP <em>level</em>) needs to be kept active via 24-hour/7-day/30-day gem purchases for its benefits to apply: a player can be "VIP 8" on paper and get no benefit at all if the subscription-style status has lapsed.
+        <span class="box-title">Priorità</span>
+        Lo <strong>stato</strong> VIP (diverso dal <em>livello</em> VIP) va tenuto attivo con acquisti in Gemme a 24 ore/7 giorni/30 giorni perché i benefici si applichino: un giocatore può essere "VIP 8" sulla carta e non ricevere alcun beneficio se lo stato in stile abbonamento è scaduto.
       </div>
 
-      <h2>General progression philosophy</h2>
-      <p>The consistent advice across community guides is a <strong>"rush-then-consolidate"</strong> approach: push hard toward key troop-unlock milestones (notably Furnace 26 for Tier 9 troops), then pause the Furnace push to catch up resource buildings, Research Center progress and troop camp levels before resuming. Rushing the Furnace alone, without matching Command Center and camp levels, produces a city that can't field the army its Furnace level would suggest.</p>
-      <p>Two buildings act as quiet, easy-to-overlook gates: the <strong>Embassy</strong> (which caps Furnace growth past level 8) and the <strong>Command Center</strong> (which caps how many troops can be sent in a single march or rally, regardless of how strong those troops are individually). Both deserve regular attention even though they're less visually exciting than the Furnace itself.</p>
+      <h2>Filosofia generale di progressione</h2>
+      <p>Il consiglio costante tra le guide della community è un approccio <strong>"rush poi consolida"</strong>: spingere con decisione verso i traguardi chiave di sblocco delle truppe (in particolare Fornace 26 per le truppe di tier 9), poi mettere in pausa la corsa alla Fornace per recuperare edifici delle risorse, progresso del Centro Ricerche e livelli delle caserme, prima di riprendere. Rincorrere solo la Fornace, senza pareggiare Command Center e livelli delle caserme, produce una città che non riesce a schierare l'esercito che il suo livello Fornace suggerirebbe.</p>
+      <p>Due edifici agiscono come limiti silenziosi e facili da trascurare: l'<strong>Ambasciata</strong> (che limita la crescita della Fornace oltre il livello 8) e il <strong>Command Center</strong> (che limita quante truppe si possono inviare in una singola marcia o rally, indipendentemente da quanto siano forti individualmente). Entrambi meritano attenzione regolare anche se sono visivamente meno entusiasmanti della Fornace stessa.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Not every goal needs to be chased at the same speed. Set a realistic Furnace target (e.g. 26 for Tier 9), then spend 1-2 weeks "consolidating": Command Center, camps and Research Center until they're aligned again, before pushing the Furnace forward.
+        <span class="box-title">Consiglio Academy</span>
+        Non tutti gli obiettivi vanno inseguiti alla stessa velocità. Fissa un traguardo di Fornace realistico (es. 26 per il tier 9), poi passa 1-2 settimane a "consolidare": Command Center, caserme e Centro Ricerche fino a quando non sono di nuovo allineati, prima di ripartire con la Fornace.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Always check that VIP status is active, not just the level: a lapsed subscription zeroes out benefits even if the number stays high.</li>
-        <li>Only spend Gems on Chief XP once more urgent priorities (reinforcements, events, building queues) are already covered.</li>
-        <li>Treat VIP 8 as a milestone of its own: it unlocks Mythic Hero Shards and Skill Manuals in the daily rewards.</li>
+        <li>Controlla sempre che lo stato VIP sia attivo, non solo il livello: un abbonamento scaduto azzera i benefici anche se il numero resta alto.</li>
+        <li>Spendi Gemme in Chief XP solo quando hai già coperto priorità più urgenti (rinforzi, eventi, code di costruzione).</li>
+        <li>Tratta VIP 8 come un traguardo a sé: sblocca Frammenti Eroe Mitico e Manuali Abilità nelle ricompense giornaliere.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Jefe, VIP y progresión</h1>
       <div class="hazard"></div>

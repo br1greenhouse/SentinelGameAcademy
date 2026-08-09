@@ -23,55 +23,55 @@
   <main class="content">
     <nav class="breadcrumb" id="breadcrumb"></nav>
     <article>
-      <h1>Truppe e combattimento</h1>
+      <h1>Troops & combat mechanics</h1>
       <div class="hazard"></div>
 
-      <h2>Tipi di truppa e sistema di contro</h2>
-      <p>Tre tipi di truppa formano un ciclo carta-forbice-sasso: <strong>Fanteria batte Lance, Lance batte Tiratori, Tiratori battono Fanteria.</strong></p>
+      <h2>Troop types & counter system</h2>
+      <p>Three troop types form a rock-paper-scissors loop: <strong>Infantry beats Lancer, Lancer beats Marksman, Marksman beats Infantry.</strong></p>
       <ul>
-        <li><strong>Fanteria</strong> — tank di prima linea, alta difesa/resistenza, posizionata in prima fila.</li>
-        <li><strong>Lance</strong> — unità mobile/burst bilanciata, posizionata in fila centrale; alcune abilità permettono alle Lance di aggirare la prima fila e colpire direttamente i Tiratori.</li>
-        <li><strong>Tiratori</strong> — massimo attacco grezzo ma resistenza più bassa, posizionati in retroguardia.</li>
+        <li><strong>Infantry</strong> — front-line tank, high defense/durability, positioned in the front row.</li>
+        <li><strong>Lancer</strong> — balanced mobile/burst unit, positioned in the middle row; some skills let Lancers bypass the front row to strike Marksmen directly.</li>
+        <li><strong>Marksman</strong> — highest raw attack but lowest durability, positioned in the back row.</li>
       </ul>
-      <p>Un rapporto d'attacco di base spesso citato è 50% Fanteria / 20% Lance / 30% Tiratori, da adattare per contrastare direttamente ciò che schiera il nemico. Il combattimento è a turni: entrambe le parti scelgono i bersagli e attaccano simultaneamente ogni turno, con le unità che generalmente puntano prima alla prima fila nemica e avanzano alla fila successiva solo una volta liberata quella davanti.</p>
+      <p>A commonly cited baseline attacking ratio is 50% Infantry / 20% Lancer / 30% Marksman, adjusted to directly counter whatever the enemy fields. Combat is turn-based: both sides pick targets and attack simultaneously each turn, with units generally targeting the enemy's front row first and only advancing to the next row once it's cleared.</p>
 
-      <h2>Tier delle truppe e potenziamento</h2>
-      <p>Le truppe hanno un tier che va da T1 fino al limite attuale — al momento di questa stesura, <strong>T1-T10 (standard), poi T11 "Helios", poi T12 "Exalted"</strong> (il tier più recente). Le caserme (Fanteria/Lance/Tiratori) regolano l'accesso ai tier grezzi man mano che salgono di livello; l'<strong>Accademia di Guerra</strong> governa lo sblocco di T11/T12 nello specifico tramite il proprio albero tecnologico (vedi capitolo 7 per come questo differisce dal Centro Ricerche principale).</p>
-      <p>Due concetti distinti vale la pena tenere separati, dato che sono un punto comune di confusione tra i giocatori:</p>
+      <h2>Troop tiers & upgrading</h2>
+      <p>Troops are tiered from T1 up through the current ceiling — as of this writing, <strong>T1-T10 (standard), then T11 "Helios," then T12 "Exalted"</strong> (the newest tier). Camps (Infantry/Lancer/Marksman) gate raw tier access as they level up; the <strong>War Academy</strong> governs unlocking T11/T12 specifically via its own tech tree (see Chapter 7 for how this differs from the main Research Center).</p>
+      <p>Two distinct upgrade concepts are worth keeping separate, since they're a common point of player confusion:</p>
       <ul>
-        <li><strong>Promozione</strong> — una volta che una caserma raggiunge la sua soglia di promozione, le truppe di tier più basso già esistenti possono essere convertite direttamente nel tier più alto attualmente addestrabile, invece di dover addestrare solo nuove truppe partendo da T1.</li>
-        <li><strong>Potenziamento con Cristalli di Fuoco</strong> — una volta che una caserma viene portata oltre il livello 30 usando i Cristalli di Fuoco, produce una versione più forte <em>dello stesso tier</em> (una truppa "tier FC"), non un salto al tier numerico successivo. La Promozione cambia il numero del tier; il potenziamento con Cristalli di Fuoco rafforza il tier attuale.</li>
+        <li><strong>Promotion</strong> — once a troop camp reaches its promotion threshold, existing lower-tier troops can be converted directly into the highest currently-trainable tier, rather than only training brand-new troops from T1 up.</li>
+        <li><strong>Fire Crystal upgrade</strong> — once a camp is leveled past 30 using Fire Crystals, it produces a stronger version of the <em>same tier</em> (an "FC-tier" troop), not a jump to the next numbered tier. Promotion changes the tier number; the Fire Crystal camp upgrade strengthens the current tier.</li>
       </ul>
-      <p>T12 "Exalted" richiede specificamente il possesso di truppe T11, la costruzione di un nuovo <strong>Istituto di Energia Cristallina</strong>, e lo sblocco del ramo di ricerca "Tecnologia della Fiamma" dell'Accademia di Guerra — un investimento davvero di fine gioco, multi-mese o più lungo, non un obiettivo a breve termine.</p>
+      <p>T12 "Exalted" specifically requires already owning T11 troops, building a new <strong>Crystal Energy Institute</strong>, and unlocking the War Academy's "Flame Tech" research branch — a genuinely late-game, multi-month (or longer) investment rather than a short-term goal.</p>
 
-      <h2>Marcia, rally e guarnigione</h2>
+      <h2>March, rally & garrison</h2>
       <ul>
-        <li><strong>Capacità di marcia/dispiegamento</strong> (quante truppe può portare una marcia) scala col livello del Command Center e con la linea "Espansione dei Reggimenti" del Centro Ricerche.</li>
-        <li><strong>Formazioni</strong> — preset salvati di rapporto truppe ed eroi, sbloccabili circa dal livello 10 del Command Center, con diversi slot preset disponibili per un riutilizzo rapido.</li>
-        <li><strong>Rally</strong> — le marce di più giocatori combinate contro un unico bersaglio potente (un boss, o una città/fortezza nemica). La capacità di rally è una statistica separata e più grande di quella di marcia. In un rally, l'intero set di abilità eroe dell'iniziatore è attivo, mentre ogni giocatore che si unisce contribuisce solo con l'abilità del primo slot eroe.</li>
-        <li><strong>Guarnigione</strong> — truppe (più eventuali rinforzi di alleanza) che difendono una città sotto attacco. Il difensore con i bonus statistici più alti viene usato automaticamente come fonte di bonus della guarnigione, e ogni alleato che rinforza contribuisce solo con l'abilità del suo eroe principale. La linea guida della community considera una difesa "riuscita" quando i difensori eliminano oltre metà della forza attaccante.</li>
+        <li><strong>March/Deployment Capacity</strong> (how many troops one march can carry) scales with Command Center level and the Research Center's "Regimental Expansion" line.</li>
+        <li><strong>Formations</strong> — saved troop-ratio and hero presets, unlockable from around Command Center level 10, with several preset slots available for quick reuse.</li>
+        <li><strong>Rally</strong> — multiple players' marches combined against one powerful target (a boss, or an enemy city/fortress). Rally capacity is a separate, larger stat than march capacity. In a rally, the initiator's full hero skill set is active, while each joining player contributes only their first hero slot's skill.</li>
+        <li><strong>Garrison</strong> — troops (plus any alliance reinforcements) defending a city under attack. The defender with the highest stat bonuses is automatically used as the garrison's bonus source, and each reinforcing ally contributes their primary hero skill only. Community guidance treats a defense as "successful" once defenders eliminate over half the attacking force.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Consiglio Academy</span>
-        Fai in modo che i rinforzi arrivino <em>tra</em> un attacco e l'altro in arrivo, così la guarnigione resta sempre rifornita invece di essere colta impreparata proprio prima del colpo successivo.
+        <span class="box-title">Academy Tip</span>
+        Time reinforcements to arrive <em>between</em> incoming attacks, so a garrison stays freshly topped up rather than being caught depleted right before the next hit lands.
       </div>
 
-      <h2>Potenza di combattimento</h2>
-      <p>Century Games descrive la "Potenza Squadra" solo come "una formula speciale basata su Potenza Eroe e Livello Truppe", senza pubblicare i pesi esatti. In pratica, la Potenza è una composizione di tier e numero delle truppe, livello/stelle/equip/abilità degli eroi, Equip del Capo e Ricerca completata — non esiste una formula pubblica unica, quindi conviene descrivere la Potenza come un punteggio composito piuttosto che presentare un'equazione inventata.</p>
+      <h2>Combat Power</h2>
+      <p>Century Games describes "Squad Power" only as "a special formula based on Hero Power and Troop Level," without publishing exact weights. In practice, Power is a composite of troop tier and count, hero level/stars/gear/skills, Chief Gear and completed Research — there is no single public formula, so it's best to describe Power as a composite score rather than present an invented equation.</p>
 
-      <h2>Cura e perdita di truppe</h2>
-      <p>L'<strong>Infermeria</strong> tiene le truppe ferite dopo una battaglia costosa in modo che possano essere curate invece di andare perse permanentemente; quando è piena, una gran parte dell'eccedenza va all'Ufficio Arruolamento e può ancora essere recuperata, mentre il resto va perso. I tassi di perdita variano molto a seconda del tipo di battaglia: alcuni tipi di battaglia PvP hanno una percentuale di morte definitiva significativa per il lato perdente, mentre diversi eventi PvE (Bear Hunt, Miniera di Frostfire, Foundry Battle) non infliggono danni ai giocatori o concedono capacità Infermeria temporaneamente illimitata, eliminando il rischio di perdita permanente delle truppe durante quegli eventi specifici.</p>
+      <h2>Healing & troop loss</h2>
+      <p>The <strong>Infirmary</strong> holds wounded troops after a costly battle so they can be healed rather than lost permanently; when it's full, a large share of overflow goes to the Enlistment Office and can still be recovered, while the remainder is lost. Casualty rates vary meaningfully by battle type: some PvP battle types have a notable outright-death percentage on the losing side, while several PvE events (Bear Hunt, Frostfire Mine, Foundry Battle) either deal no damage back to players or grant temporarily uncapped Infirmary capacity, removing the risk of permanent troop loss during those specific events.</p>
 
-      <p class="sentinel-hint">Un rally in arrivo o una guarnigione sotto attacco possono arrivare in qualsiasi momento: imposta <strong>Sentinel</strong> su parole come <code>attack</code>, <code>rally</code> o <code>incoming</code> per trasformare quella notifica in un allarme reale che senti anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
+      <p class="sentinel-hint">An incoming rally or a garrison under attack can land at any moment: set up <strong>Sentinel</strong> on words like <code>attack</code>, <code>rally</code> or <code>incoming</code> to turn that notification into a real alarm you'll hear even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
 
-      <h2>Consigli rapidi</h2>
+      <h2>Quick tips</h2>
       <ul>
-        <li>Non confondere Promozione (cambia il numero di tier) con potenziamento Cristalli di Fuoco (rafforza lo stesso tier).</li>
-        <li>Sfrutta gli eventi a Infermeria illimitata (Bear Hunt, Frostfire, Foundry Battle) per addestrare in sicurezza composizioni aggressive.</li>
-        <li>T12 "Exalted" è un obiettivo multi-mese: non affrettarti se le caserme e l'Accademia di Guerra non sono ancora pronte.</li>
+        <li>Don't confuse Promotion (changes the tier number) with the Fire Crystal upgrade (strengthens the same tier).</li>
+        <li>Take advantage of uncapped-Infirmary events (Bear Hunt, Frostfire, Foundry Battle) to safely train aggressive compositions.</li>
+        <li>T12 "Exalted" is a multi-month goal: don't rush it if your camps and War Academy aren't ready yet.</li>
       </ul>
-    </article>
+</article>
     <nav class="chapter-nav" id="chapter-nav"></nav>
   </main>
   <div id="app-footer"></div>

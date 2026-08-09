@@ -1,49 +1,49 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 16 Daily Checklist & F2P Strategy.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Daily checklist & F2P strategy</h1>
+  it: `
+      <h1>Checklist giornaliera e strategia F2P</h1>
       <div class="hazard"></div>
 
-      <h2>Recommended daily task checklist</h2>
+      <h2>Lista dei compiti giornalieri consigliati</h2>
       <ul>
-        <li>Complete all Secret/Daily tasks (Yours / Assist / Loot variants).</li>
-        <li>Send truck deliveries/plunders to alliance members.</li>
-        <li>Claim both free 50-stamina radar refills.</li>
-        <li>Play 3v3 PvP: claim the 3 free "likes" for gems and aim for 5 wins.</li>
-        <li>Clear 3 Campaign/Exploration battlefields.</li>
-        <li>Perform 1 hero recruitment and 1 survivor recruitment.</li>
-        <li>Complete armored truck missions.</li>
-        <li>Claim all free loot chests: VIP chest, Mall/Hot Deals free item, event free chests.</li>
-        <li>Get at least 1 walker (zombie) kill.</li>
-        <li>Complete the daily "train" task.</li>
-        <li>Run available radar tasks.</li>
-        <li>Farm a rival player at least once (resource raid) if safe to do so.</li>
-        <li>Buy at least 1 discounted daily/weekly pack if F2P-viable (many are gem- or resource-efficient even without spending real money, depending on currency source).</li>
+        <li>Completa tutti i compiti Segreti/Giornalieri (varianti Tuoi / Assistenza / Bottino).</li>
+        <li>Invia consegne/saccheggi con il camion agli alleati.</li>
+        <li>Reclama entrambe le ricariche gratuite di 50 stamina per il radar.</li>
+        <li>Gioca 3 PvP 3v3: reclama i 3 "like" gratuiti per le gemme e punta a 5 vittorie.</li>
+        <li>Completa 3 battaglie di Campagna/Esplorazione.</li>
+        <li>Esegui 1 reclutamento eroe e 1 reclutamento sopravvissuto.</li>
+        <li>Completa le missioni con il camion corazzato.</li>
+        <li>Reclama tutti i forzieri di bottino gratuiti: forziere VIP, oggetto gratis del Mall/Offerte Lampo, forzieri gratuiti degli eventi.</li>
+        <li>Ottieni almeno 1 uccisione di walker (zombie).</li>
+        <li>Completa il compito giornaliero di "addestramento".</li>
+        <li>Esegui le missioni radar disponibili.</li>
+        <li>Saccheggia un giocatore rivale almeno una volta (raid risorse) se è sicuro farlo.</li>
+        <li>Compra almeno 1 pacchetto scontato giornaliero/settimanale se conveniente per F2P (molti sono efficienti in gemme o risorse anche senza spendere denaro reale, a seconda della fonte di valuta).</li>
       </ul>
 
-      <h2>F2P-friendly priorities</h2>
+      <h2>Priorità per giocatori F2P</h2>
       <ul>
-        <li>Dailies are a reliable resource "floor" — never skip them, they compound significantly over weeks.</li>
-        <li>VIP 7 is commonly cited as the best value stopping point for light/no-spend players due to its automation perks (see Chapter 10).</li>
-        <li>Focus resource speed-ups and gems on Headquarters/Barracks progression and your top 3-5 heroes rather than spreading thin.</li>
-        <li>Alliance participation (helps, research contribution, rallies) is entirely free and often the single best ROI activity in the game.</li>
+        <li>I compiti giornalieri sono un "pavimento" di risorse affidabile — non saltarli mai, si accumulano in modo significativo nell'arco di settimane.</li>
+        <li>VIP 7 è comunemente citato come il miglior punto di arrivo per giocatori F2P/basso spesa grazie ai suoi vantaggi di automazione (vedi capitolo 10).</li>
+        <li>Concentra i boost di velocità e le gemme su Quartier Generale/Caserme e sui tuoi 3-5 eroi migliori, invece di distribuirli poco alla volta.</li>
+        <li>La partecipazione di alleanza (aiuti, contributo alla ricerca, rally) è completamente gratuita e spesso l'attività a miglior ritorno del gioco.</li>
       </ul>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P note</span>
-        There's no instant "catch-up" mechanic for late starters. The practical path stays: consistent dailies, event participation, and joining an active alliance for research bonuses, reinforcements and protection.
+        <span class="box-title">Nota F2P</span>
+        Non esiste un modo di "recuperare" istantaneamente per chi inizia in ritardo. Il percorso pratico resta: compiti giornalieri costanti, partecipazione agli eventi ed entrare in un'alleanza attiva per bonus di ricerca, rinforzi e protezione.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>10-15 well-spent minutes a day is enough, following the checklist order.</li>
-        <li>Never skip dailies, even on your busiest days.</li>
-        <li>Evaluate discounted packs case by case: some pay off even for F2P if the earned currency covers them.</li>
+        <li>Bastano 10-15 minuti al giorno fatti bene, seguendo l'ordine della checklist.</li>
+        <li>Non saltare mai i compiti giornalieri, anche nei giorni più impegnati.</li>
+        <li>Valuta i pacchetti scontati caso per caso: alcuni convengono anche da F2P se la valuta guadagnata li ripaga.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Lista diaria y estrategia F2P</h1>
       <div class="hazard"></div>

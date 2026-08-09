@@ -1,6 +1,6 @@
 # Sentinel Game Academy
 
-Sito statico (HTML/CSS/JS vanilla) che raccoglie **guide in italiano** per i giochi mobile strategici — quelli dove ti attaccano mentre dormi, lo scudo scade di notte e la guerra di alleanza parte all'alba.
+Sito statico (HTML/CSS/JS vanilla) che raccoglie guide (in inglese, con traduzioni it/es/fr) per i giochi mobile strategici — quelli dove ti attaccano mentre dormi, lo scudo scade di notte e la guerra di alleanza parte all'alba.
 
 La Academy è un progetto **autonomo**, ma è **presentata da Sentinel Notification Radar**: l'app che ascolta le notifiche dei tuoi giochi e fa scattare un allarme reale quando conta (attacco, rally, scudo, evento), anche a telefono in silenzioso.
 
@@ -56,19 +56,19 @@ Lingue attive: **`it en es fr`** (le principali). Le altre lingue di Sentinel (`
 **Due livelli di traduzione:**
 
 1. **Interfaccia** (menu, bottoni, footer, blocco Sentinel, badge, navigazione) → `data/i18n.js`, oggetto `UI` con una voce per lingua. Fallback automatico `lingua → EN → IT`, quindi per una nuova lingua traduci solo ciò che vuoi.
-2. **Contenuti editoriali** (prosa dei capitoli) → l'**italiano è inline** nella pagina (sorgente); le altre lingue stanno in `content/<gioco>/<file>.js` nella variabile `PAGE_I18N` (chiave = codice lingua, valore = HTML del corpo di `<article>`). Se manca la traduzione si mostra IT/EN con un avviso.
+2. **Contenuti editoriali** (prosa dei capitoli) → l'**inglese è inline** nella pagina (sorgente statica, quella indicizzata da Google su ogni URL senza `?lang=`); le altre lingue stanno in `content/<gioco>/<file>.js` nella variabile `PAGE_I18N` (chiave = codice lingua, valore = HTML del corpo di `<article>`). Se manca la traduzione resta visibile l'inglese, con un avviso.
 
 Aggiungere una lingua a un capitolo:
 ```js
 // content/age-of-origins/01-primi-passi.js
 var PAGE_I18N = {
-  en: `<h1>First steps</h1> ...`,
+  it: `<h1>Primi passi</h1> ...`,
   es: `<h1>Primeros pasos</h1> ...`   // aggiungi qui
 };
 ```
-Poi includi il file nella pagina (una riga prima di `script.js`) e, nei metadati del gioco (`data/games.js`), aggiungi il titolo/descrizione della lingua al capitolo (`en: { title, desc }`).
+Poi includi il file nella pagina (una riga prima di `script.js`) e, nei metadati del gioco (`data/games.js`), aggiungi il titolo/descrizione della lingua al capitolo (`it: { title, desc }`).
 
-Stato attuale: **interfaccia in 4 lingue** (it/en/es/fr) e **contenuti editoriali completi in tutte e 4** — home, pagina Sentinel, hub del gioco e tutti i 18 capitoli hanno il file `content/…js` con le chiavi `en`, `es` ed `fr` (oltre all'italiano, sorgente inline nell'HTML). Aggiungere una quinta lingua = aggiungere la chiave corrispondente negli stessi 21 file (l'engine ripiega su EN→IT dove manca una traduzione).
+Stato attuale: **interfaccia in 4 lingue** (it/en/es/fr) e **contenuti editoriali completi in tutte e 4** — home, pagina Sentinel, hub del gioco e tutti i capitoli hanno il file `content/…js` con le chiavi `it`, `es` ed `fr` (oltre all'inglese, sorgente inline nell'HTML). Aggiungere una quinta lingua = aggiungere la chiave corrispondente negli stessi file (l'engine, se manca la traduzione, lascia visibile l'inglese già presente nell'HTML).
 
 **Pagine tradotte via `content/`** (una riga di `<script src="content/…js">` prima di `script.js`):
 - `content/home.js` → home (`index.html`)
@@ -102,14 +102,21 @@ Le pagine con blocchi dinamici (home, hub, Sentinel) mantengono nel loro HTML tr
 
 ## Aggiungere un CAPITOLO a un gioco
 
-1. Copia `templates/template-capitolo.html` in `games/<id>/` con nome tipo `20-argomento.html` e imposta `data-game="<id>"` nell'`<html>`.
-2. Aggiungi una riga all'array `chapters` del gioco in `data/games.js`:
+1. Copia `templates/template-capitolo.html` in `games/<id>/` con nome tipo `20-argomento.html`, imposta `data-game="<id>"` nell'`<html>` e scrivi il corpo di `<article>` **in inglese** (è la sorgente statica indicizzata).
+2. Aggiungi una riga all'array `chapters` del gioco in `data/games.js`, con `title`/`desc` in inglese:
    ```js
-   { num: "20", file: "20-argomento.html", title: "Nuovo argomento",
-     desc: "Breve descrizione per hub e ricerca.",
-     keywords: "parole chiave per la ricerca" },
+   { num: "20", file: "20-argomento.html", title: "New topic",
+     desc: "Short description for hub and search.",
+     keywords: "parole chiave per la ricerca", it: { title: "Nuovo argomento", desc: "Breve descrizione per hub e ricerca." } },
    ```
-3. Menu, ricerca, griglia dell'hub e navigazione prev/next si aggiornano da soli.
+3. Crea `content/<id>/20-argomento.js` con `PAGE_I18N = { it: \`...\`, es: \`...\`, fr: \`...\` }` (traduzioni del corpo di `<article>`) e includilo nella pagina con `<script src="../../content/<id>/20-argomento.js"></script>` prima di `script.js`.
+4. Lancia `python tools/seo_sync.py` per generare title/meta/canonical/hreflang e aggiornare `sitemap.xml`.
+5. Menu, ricerca, griglia dell'hub e navigazione prev/next si aggiornano da soli.
+
+## SEO: strumenti in `tools/`
+
+- `tools/seo_sync.py` — rigenera per ogni pagina reale (home, `sentinel.html`, hub di gioco, capitoli) il blocco `<!-- SEO:BEGIN/END -->` (meta description, `<title>`, `canonical`, `hreflang` it/en/es/fr + `x-default`, og/twitter sulle hub) a partire da `data/games.js` e `data/seo.js`, oltre a `sitemap.xml` e `robots.txt`. Va rilanciato ogni volta che si tocca `data/games.js`/`data/seo.js` (nuovo gioco, nuovo capitolo, copy aggiornato). `python tools/seo_sync.py --check` fa un dry-run e fallisce se qualcosa andrebbe rigenerato — utile prima di un commit.
+- `tools/check_source_language.py` — guard-rail: legge l'HTML così com'è su disco (nessuna esecuzione JS) e verifica che il corpo di `<article>` di ogni pagina canonica sia effettivamente inglese, non italiano. Va lanciato a mano prima di push/commit che toccano contenuti; esce con codice 1 ed elenca le pagine sospette se trova segnali di italiano nel sorgente statico.
 
 ## Pubblicare su GitHub Pages
 

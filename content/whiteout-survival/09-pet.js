@@ -1,37 +1,37 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 09 Pet System.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Pet system</h1>
+  it: `
+      <h1>Sistema dei Pet</h1>
       <div class="hazard"></div>
 
-      <h2>How Pets are unlocked</h2>
-      <p>The <strong>Pet</strong> system unlocks at <strong>Furnace Level 18</strong> via the Beast Cage building. Pets are tamed sequentially — each new Pet requires the previous one to reach a set level before it becomes tameable, effectively gating the full roster behind both Furnace level and cumulative server age (some of the newest pets require 350-450+ days of server age to unlock).</p>
+      <h2>Come si sbloccano</h2>
+      <p>Il sistema dei <strong>Pet</strong> si sblocca al <strong>Livello 18 della Fornace</strong> tramite l'edificio Gabbia delle Bestie. I Pet vengono addomesticati in sequenza — ogni nuovo Pet richiede che quello precedente raggiunga un certo livello prima di diventare addomesticabile, il che di fatto vincola il roster completo sia al livello della Fornace sia all'età cumulativa del server (alcuni dei Pet più recenti richiedono 350-450+ giorni di età del server per sbloccarsi).</p>
 
-      <h2>Roles</h2>
-      <p>Pets split into two functional groups:</p>
+      <h2>Ruoli</h2>
+      <p>I Pet si dividono in due gruppi funzionali:</p>
       <ul>
-        <li><strong>Development/Support pets</strong> — construction speed, gathering efficiency, stamina restoration, and bonus item drops (e.g. a pet for build time, one for instant resource gathering, one for stamina restore).</li>
-        <li><strong>Combat pets</strong> — buffs applied to troops during rallies, Bear Hunt and State-level fights (e.g. one pet with a large temporary rally-capacity boost, near-mandatory for rally leaders; another with a general troop-attack buff, commonly seen as the "gold standard" all-purpose combat pet).</li>
+        <li><strong>Pet da Sviluppo/Supporto</strong> — velocità di costruzione, efficienza di raccolta, ripristino della stamina e bonus alla caduta di oggetti (es. un Pet per il tempo di costruzione, uno per la raccolta istantanea di risorse, uno per il ripristino della stamina).</li>
+        <li><strong>Pet da Combattimento</strong> — bonus applicati alle truppe durante rally, Bear Hunt e battaglie a livello di Stato (es. un Pet con un grande boost temporaneo alla capacità di rally, quasi indispensabile per chi guida i rally; un altro con un bonus generale all'attacco delle truppe, spesso considerato il "punto di riferimento" tra i Pet da combattimento generici).</li>
       </ul>
 
-      <h2>Progression</h2>
-      <p>Pets level up using <strong>Pet Food</strong>, immediately raising troop Attack, Defense and HP as a base-wide passive effect. Every 10 levels, a pet hits a growth ceiling requiring <strong>Advancement Marks</strong> to break through; the first Advancement (at level 10) is the most important milestone, since it unlocks the pet's Active Skill — before that, a pet contributes passive stat growth only.</p>
+      <h2>Progressione</h2>
+      <p>I Pet salgono di livello usando il <strong>Cibo per Pet</strong>, aumentando immediatamente Attacco, Difesa e HP delle truppe come effetto passivo a livello di città. Ogni 10 livelli, un Pet raggiunge un tetto di crescita che richiede <strong>Segni di Avanzamento</strong> per essere superato; il primo Avanzamento (al livello 10) è il traguardo più importante, perché sblocca l'Abilità Attiva del Pet — prima di quel punto, un Pet contribuisce solo con crescita statistica passiva.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Early game, prioritize Development pets to accelerate general base growth; Combat pets (especially a rally-capacity pet and a general attack-buff pet) become the priority once you start leading rallies or focusing on state-level combat.
+        <span class="box-title">Consiglio Academy</span>
+        Nelle prime fasi di gioco, dai priorità ai Pet da Sviluppo per accelerare la crescita generale della base; i Pet da Combattimento (in particolare uno per la capacità di rally e uno per il bonus generale all'attacco) diventano prioritari quando inizi a guidare rally o a concentrarti sul combattimento a livello di Stato.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't neglect the first Advancement (level 10): that's when a pet goes from a simple passive bonus to a tool with a useful active skill.</li>
-        <li>If you often lead rallies, the rally-capacity pet becomes nearly mandatory sooner or later.</li>
-        <li>Keep in mind the full pet roster also depends on server age, not just your Furnace level: some remain out of reach in the early days of a young State.</li>
+        <li>Non trascurare il primo Avanzamento (livello 10): è lì che un Pet passa da semplice bonus passivo a strumento con un'abilità attiva utile.</li>
+        <li>Se guidi spesso rally, il Pet per la capacità di rally diventa quasi obbligatorio prima o poi.</li>
+        <li>Tieni presente che il roster completo dei Pet dipende anche dall'età del server, non solo dal tuo livello Fornace: alcuni restano irraggiungibili nelle fasi iniziali di uno Stato giovane.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Sistema de Mascotas</h1>
       <div class="hazard"></div>

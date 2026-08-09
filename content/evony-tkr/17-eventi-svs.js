@@ -1,39 +1,39 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Events & Server vs. Server (SvS)</h1>
+  it: `
+      <h1>Eventi e Server vs Server (SvS)</h1>
       <div class="hazard"></div>
-      <p class="lead">Evony runs a mix of recurring events, timed seasonal events, and two major server-wide competitions.</p>
+      <p class="lead">Evony gestisce un mix di eventi ricorrenti, eventi stagionali a tempo e due grandi competizioni a livello di server.</p>
 
-      <h2>Recurring events (examples)</h2>
-      <p>Daily login/check-in rewards, Monarch Competition-style daily tasks, Civilization Celebration Event, Limited Recruit Event, Historic City Event, Cultural Subordinate City Event, Viking Challenge (a key Skill Book source), Hydra Event, and various boss/monster hunting events (with rewards scaling by difficulty).</p>
+      <h2>Eventi ricorrenti (esempi)</h2>
+      <p>Ricompense di accesso giornaliero/check-in, task giornalieri in stile Monarch Competition, Civilization Celebration Event, Limited Recruit Event, Historic City Event, Cultural Subordinate City Event, Viking Challenge (una fonte chiave di Skill Book), Hydra Event, e vari eventi di caccia a boss/mostri (con ricompense scalate in base alla difficoltà).</p>
 
-      <h2>Holiday/seasonal events</h2>
-      <p>Themed around real-world holidays (Christmas, Easter, Thanksgiving) and major Eastern holidays (Lunar New Year), typically with limited-time monsters, shops and cosmetics.</p>
+      <h2>Eventi stagionali/festivi</h2>
+      <p>A tema con festività reali (Natale, Pasqua, Ringraziamento) e le principali festività orientali (Capodanno Lunare), tipicamente con mostri a tempo, negozi speciali e oggetti estetici.</p>
 
-      <h2>Server vs. Server (SvS)</h2>
-      <p>The flagship recurring competitive event, run roughly every other week, pairing two servers against each other for a full week. It has two linked phases:</p>
+      <h2>Server vs Server (SvS)</h2>
+      <p>L'evento competitivo ricorrente di punta, che si svolge circa ogni due settimane, mette a confronto due server per una settimana intera. Ha due fasi collegate:</p>
       <ol>
-        <li><strong>Server Monarch Competition (MC):</strong> 6 stages, the first 5 (Resource Gathering, Power Increase, City Development, Troop Training, Monster Killing) occurring in random order, followed by a <strong>Kill Event (KE)</strong> finale (similar scoring to a normal MC stage, but compressed to 48 hours instead of 72 due to the extra stage).</li>
-        <li><strong>Server War (SW):</strong> begins after MC; scoring is based on troop kills, Temple occupation and Monster kills. The <strong>Throne War</strong> (fighting to capture and hold the enemy server's Throne city) opens 24 hours after SW starts — holding the Throne for 5 hours transfers a large point swing to your server. Best-of-7 scoring determines the overall winner.</li>
+        <li><strong>Server Monarch Competition (MC):</strong> 6 fasi; le prime 5 (Raccolta Risorse, Aumento Potenza, Sviluppo Città, Addestramento Truppe, Uccisione Mostri) si susseguono in ordine casuale, seguite da un <strong>Kill Event (KE)</strong> finale (punteggio simile a una normale fase MC, ma compressa in 48 ore invece di 72 per via della fase extra).</li>
+        <li><strong>Server War (SW):</strong> inizia dopo l'MC; il punteggio si basa su uccisioni di truppe, occupazione del Tempio e uccisioni di mostri. La <strong>Throne War</strong> (la lotta per catturare e mantenere il trono del server nemico) si apre 24 ore dopo l'inizio della SW — tenere il Trono per 5 ore trasferisce un grosso vantaggio in punti al proprio server. Un punteggio al meglio delle 7 determina il vincitore complessivo.</li>
       </ol>
 
-      <p class="sentinel-hint">SvS's Kill Event finale runs for only 48 compressed hours: missing the first hours to a distraction costs real points — <strong>Sentinel</strong> can alert you the moment the stage starts so you're organized in time: set up keywords like <code>kill event</code> or <code>svs</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Il Kill Event finale dell'SvS dura solo 48 ore compresse: perdere le prime ore per distrazione costa punti reali — <strong>Sentinel</strong> può avvisarti all'inizio della fase così ti organizzi in tempo: imposta parole come <code>kill event</code> o <code>svs</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>All-Star War and collaborations</h2>
-      <p>All-Star War and cross-brand collaboration events are larger, less frequent special events layered on top of the regular calendar.</p>
+      <h2>All-Star War e collaborazioni</h2>
+      <p>L'All-Star War e gli eventi di collaborazione tra brand sono eventi speciali più grandi e meno frequenti, che si aggiungono al calendario regolare.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Editorial note</span>
-        Exact event names/timings get refreshed by the developer periodically — treat this chapter as a living reference to revisit periodically, not a fixed, final list.
+        <span class="box-title">Nota editoriale</span>
+        Nomi e tempistiche esatte degli eventi vengono aggiornati periodicamente dallo sviluppatore — considera questo capitolo un riferimento vivo da rivedere periodicamente, non un elenco fisso e definitivo.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Plan speedups and resources before each MC stage begins, not during it.</li>
-        <li>Coordinate Throne War strategy with your alliance: it's often decisive for the final score.</li>
-        <li>Don't underestimate the smaller events: many key Skill Books (e.g., from the Viking Challenge) come from exactly those.</li>
+        <li>Pianifica speedup e risorse prima dell'inizio di ogni fase MC, non durante.</li>
+        <li>Coordina con l'alleanza la strategia per la Throne War: è spesso decisiva per il punteggio finale.</li>
+        <li>Non sottovalutare gli eventi minori: molti Skill Book chiave (es. dal Viking Challenge) arrivano proprio da lì.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Eventos y Server vs. Server (SvS)</h1>
       <div class="hazard"></div>

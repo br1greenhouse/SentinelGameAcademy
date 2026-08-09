@@ -1,67 +1,67 @@
 /* Contenuto tradotto del capitolo — State of Survival / 11 Events.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Events</h1>
+  it: `
+      <h1>Eventi</h1>
       <div class="hazard"></div>
-      <p class="lead">A quick reference of recurring events, with strategy notes. Confirm current live events against the in-game Events Billboard, as content rotates seasonally.</p>
+      <p class="lead">Un riferimento rapido agli eventi ricorrenti, con note strategiche. Verifica gli eventi attualmente attivi sull'Event Billboard in gioco, dato che i contenuti ruotano stagionalmente.</p>
 
       <h2>Survival of the Fittest (SotF)</h2>
-      <p>Monthly, hero-focused, 5–7 stages over 1–2 days each. Tasks (building, speedups, troop training, kills, hero development) earn points toward hero fragment/completion capsule rewards.</p>
+      <p>Mensile, focalizzato sugli eroi, 5-7 fasi su 1-2 giorni ciascuna. I compiti (costruzione, speedup, addestramento truppe, uccisioni, sviluppo eroi) guadagnano punti verso ricompense di frammenti eroe/capsule di completamento.</p>
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Save up troop-training actions, hero-development actions, and time-limited resources (Advanced/Epic Hero Searches, speedups) to burn specifically during SotF windows, since they convert directly into event points.
+        <span class="box-title">Consiglio Academy</span>
+        Accumula azioni di addestramento truppe, azioni di sviluppo eroi e risorse a tempo limitato (Advanced/Epic Hero Search, speedup) per bruciarle specificamente durante le finestre di SotF, dato che si convertono direttamente in punti evento.
       </div>
 
       <h2>Capital Clash</h2>
-      <p>Biweekly, statewide, ~8 hours (or ends early if an alliance holds the Capital 4 consecutive hours). Alliances fight for control of the map-center Capital and 4 surrounding Towers. The winning alliance's leader appoints a state <strong>Governor</strong> for the following two weeks — treat this as a political/leadership event, not just combat.</p>
+      <p>Bisettimanale, a livello di Stato, ~8 ore (o finisce prima se un'alleanza tiene la Capitale per 4 ore consecutive). Le alleanze combattono per il controllo della Capitale al centro mappa e delle 4 Torri circostanti. Il leader dell'alleanza vincitrice nomina un <strong>Governatore</strong> di Stato per le due settimane successive — trattalo come un evento politico/di leadership, non solo di combattimento.</p>
 
       <h2>State vs State (SvS)</h2>
-      <p>Monthly, the game's flagship cross-server event (requires the state to be 14+ weeks old). Phases: Matching → Preparation (5 sub-stages over ~5.5 days) → Warfare (15 hours, players can physically cross into the enemy state) → Revival/Healing windows (revive up to 90% of dead troops via Biocap-gated revival kits).</p>
+      <p>Mensile, l'evento cross-server di punta del gioco (richiede che lo Stato abbia 14+ settimane di vita). Fasi: Matching → Preparazione (5 sotto-fasi su ~5,5 giorni) → Warfare (15 ore, i giocatori possono attraversare fisicamente nello Stato nemico) → finestre di Revival/Guarigione (rivivi fino al 90% delle truppe morte tramite kit di rivitalizzazione vincolati ai Biocaps).</p>
 
       <h2>Kill Stage</h2>
-      <p>Biweekly, 47 hours. Points scored from rallying/solo-attacking settlements, defending your own, hitting resource tiles, Fortress Fights, and Capital Clash — an overlay scoring system on top of normal PvP activity.</p>
+      <p>Bisettimanale, 47 ore. I punti si guadagnano con rally/attacchi solitari agli insediamenti, difendendo il proprio, colpendo tile di risorse, Fortress Fight e Capital Clash — un sistema di punteggio sovrapposto all'attività PvP normale.</p>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Sending troops out to gather resource tiles during Kill Stage or State Warfare exposes them as easy kill-point targets — garrison towers or stronger allies instead during these windows.
+        <span class="box-title">Errore da evitare</span>
+        Inviare truppe a raccogliere tile di risorse durante il Kill Stage o la State Warfare le espone come bersagli facili per i punti kill — usa invece guarnigione nelle torri o alleati più forti durante queste finestre.
       </div>
 
-      <h2>Influencer Trap ("the Trap event")</h2>
-      <p>Alliance members donate Energy Cells (earned by killing Infected) to charge a structure to 100%, then trigger a 30-minute rally boss fight (cooldown ~47 hours). If the boss isn't killed in time, a zombie horde spawns instead and can still be farmed.</p>
+      <h2>Influencer Trap ("l'evento della Trappola")</h2>
+      <p>I membri di alleanza donano Energy Cells (guadagnate uccidendo Infetti) per caricare una struttura al 100%, poi si attiva un combattimento contro un boss in rally di 30 minuti (cooldown ~47 ore). Se il boss non viene ucciso in tempo, appare invece un'orda di zombie che può comunque essere farmata.</p>
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Skew troop composition toward damage (Hunters/Riders) over defensive Infantry for this event, and prioritize participating in many rallies over perfecting one — rewards are shared with anyone who donated or dealt damage.
+        <span class="box-title">Consiglio Academy</span>
+        Sposta la composizione delle truppe verso il danno (Hunter/Rider) invece dell'Infanteria difensiva per questo evento, e dai priorità alla partecipazione a molti rally piuttosto che perfezionarne uno — le ricompense sono condivise con chiunque abbia donato o inflitto danno.
       </div>
 
-      <h2>Return of the Brave / Recall Event</h2>
-      <p>7-day event for lapsed accounts. Joining an alliance nets free supplies via mail; daily login unlocks buff tiers; allies get bonus rewards for rallying alongside a returning player.</p>
+      <h2>Return of the Brave / Evento di richiamo</h2>
+      <p>Evento di 7 giorni per account inattivi. Entrare in un'alleanza garantisce forniture gratuite via mail; il login giornaliero sblocca livelli di buff; gli alleati ottengono ricompense bonus per il rally accanto a un giocatore di ritorno.</p>
 
-      <h2>Seasonal limited events</h2>
-      <p>Thematically reskinned every season, typically bundling several mini-games under one seasonal currency.</p>
+      <h2>Eventi stagionali a tempo limitato</h2>
+      <p>Rifatti tematicamente ogni stagione, tipicamente raggruppando diversi mini-giochi sotto un'unica valuta stagionale.</p>
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Event-exclusive currencies usually expire or convert poorly at event end — spend them down before the event closes, prioritizing HQ/march skins or Chief/Hero Gear materials over pure cosmetics if forced to choose.
+        <span class="box-title">Consiglio Academy</span>
+        Le valute esclusive degli eventi solitamente scadono o si convertono male alla fine dell'evento — spendile prima che l'evento chiuda, dando priorità a skin QG/marcia o materiali per l'equip del Capo/eroi rispetto ai puri cosmetici se costretto a scegliere.
       </div>
 
-      <h2>Anniversary events</h2>
-      <p>Historically bring a new free Legendary hero plus login bonuses and a run of bonus mini-events.</p>
+      <h2>Eventi di anniversario</h2>
+      <p>Storicamente portano un nuovo eroe Legendary gratuito più bonus di login e una serie di mini-eventi bonus.</p>
 
-      <p class="sentinel-hint">Many of these events have tight windows and currencies that expire: set up <strong>Sentinel</strong> on words like <code>event</code> or the event's name for a real alarm the moment it starts, even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Molti di questi eventi hanno finestre strette e valute che scadono: imposta <strong>Sentinel</strong> su parole come <code>event</code> o il nome dell'evento per un allarme reale quando inizia, anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        "Sunset Speedway," "Roaming Trials," and a literal "KvK" mode could not be confirmed as State of Survival content in this research — SvS (State vs State) is the game's actual large-scale cross-server PvP system and should be used instead of "KvK" terminology.
+        <span class="box-title">Nota sulla terminologia</span>
+        "Sunset Speedway", "Roaming Trials" e una modalità "KvK" letterale non sono stati confermati come contenuto di State of Survival in questa ricerca — SvS (State vs State) è il vero sistema PvP cross-server su larga scala del gioco e va usato al posto della terminologia "KvK".
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Save up actions and time-limited resources to burn during the matching event window.</li>
-        <li>Don't gather in the open during Kill Stage or State Warfare: you're an easy target.</li>
-        <li>Capital Clash isn't just combat: the Governor appointment has political consequences for two weeks.</li>
+        <li>Accumula azioni ed eventi a tempo limitato per bruciarli durante la finestra dell'evento corrispondente.</li>
+        <li>Non raccogliere risorse in campo aperto durante Kill Stage o State Warfare: sei un bersaglio facile.</li>
+        <li>Capital Clash non è solo combattimento: la nomina del Governatore ha conseguenze politiche per due settimane.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Eventos</h1>
       <div class="hazard"></div>

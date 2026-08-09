@@ -1,33 +1,33 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Resources</h1>
+  it: `
+      <h1>Risorse</h1>
       <div class="hazard"></div>
-      <p class="lead">Five resources drive the whole economy of Evony TKR: Food, Lumber, Stone, Ore and Gems.</p>
+      <p class="lead">Cinque risorse muovono tutta l'economia di Evony TKR: Food, Lumber, Stone, Ore e Gemme.</p>
 
-      <h2>The five resources</h2>
+      <h2>Le cinque risorse</h2>
       <ul>
-        <li><strong>Food:</strong> required to train and, critically, to <em>feed</em> your troops. Large armies consume food continuously via troop upkeep — running out causes starvation/weakening, so food planning matters as much as food gathering.</li>
-        <li><strong>Lumber:</strong> used for most building construction/upgrades and for building Siege units.</li>
-        <li><strong>Stone:</strong> used for upgrading Walls and other defensive structures; gathers more slowly than food/wood but is essential for a strong defense.</li>
-        <li><strong>Ore:</strong> used for researching military technology, building higher-tier troops, and crafting General equipment — becomes increasingly important at higher Keep levels.</li>
-        <li><strong>Gems:</strong> the premium currency, usable for speedups, VIP time, gear refinement, Culture changes and more; obtainable free through quests, events and alliance activity, or purchased.</li>
+        <li><strong>Food (Cibo):</strong> necessario per addestrare e, soprattutto, per <em>nutrire</em> le truppe. Eserciti grandi consumano cibo di continuo tramite il mantenimento truppe — restare senza causa fame/indebolimento, quindi la gestione del cibo conta quanto la raccolta.</li>
+        <li><strong>Lumber (Legname):</strong> usato per la maggior parte delle costruzioni/potenziamenti degli edifici e per costruire le unità d'assedio.</li>
+        <li><strong>Stone (Pietra):</strong> usata per potenziare Mura e altre strutture difensive; si raccoglie più lentamente di cibo/legname ma è essenziale per una difesa solida.</li>
+        <li><strong>Ore (Minerale):</strong> usato per la ricerca militare, per costruire truppe di tier più alto e per creare l'equipaggiamento dei Generali — diventa sempre più importante ai livelli alti del Keep.</li>
+        <li><strong>Gemme:</strong> la valuta premium, utilizzabile per speedup, tempo VIP, raffinazione dell'equipaggiamento, cambi di Cultura e altro ancora; ottenibile gratis tramite quest, eventi e attività di alleanza, oppure acquistabile.</li>
       </ul>
 
-      <h2>Gathering</h2>
-      <p>The world map has tiles for each resource type (farms, sawmills, quarries, ore mines and separate gem mines). Send march(es) out to gather; higher-level tiles yield more per hour. Gathering efficiency is boosted by dedicated gathering Generals, gathering-boost research, gathering-focused gear, and Monarch Gear crystals (Light Crystal = food, Wood Crystal = lumber, Thunder Crystal = stone, Golden Crystal = ore).</p>
+      <h2>Raccolta</h2>
+      <p>La mappa del mondo ha tile per ogni tipo di risorsa (fattorie, segherie, cave di pietra, miniere di minerale e miniere di gemme separate). Invia una o più marce per raccogliere; le tile di livello più alto rendono di più all'ora. L'efficienza di raccolta viene potenziata da Generali dedicati alla raccolta, ricerca specifica per la raccolta, equipaggiamento dedicato e i Cristalli del Monarch Gear (Cristallo di Luce = cibo, Cristallo di Legno = legname, Cristallo di Tuono = pietra, Cristallo d'Oro = minerale).</p>
 
       <div class="box box-err">
-        <span class="box-title">Common mistake</span>
-        Unboxing all your crated resources at once. Keep resources boxed in inventory until you're about to spend them on a specific upgrade — unboxed resources above your protected Warehouse cap are visible/plunderable and are also silently drained by troop upkeep.
+        <span class="box-title">Errore comune</span>
+        Aprire tutte le risorse in scatola in una volta sola. Tieni le risorse in scatola nell'inventario finché non stai per spenderle su un potenziamento preciso — le risorse aperte sopra il limite protetto del Magazzino sono visibili/saccheggiabili e vengono anche silenziosamente consumate dal mantenimento truppe.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never let gathering marches sit idle in the city: keep them moving on the map at all times.</li>
-        <li>Upgrade your Warehouse alongside your Keep: the more it protects, the less you risk in an attack.</li>
-        <li>Plan food carefully as your army grows: a large "starving" army is a quiet but very real problem.</li>
+        <li>Non lasciare mai le marce di raccolta ferme in città: tienile sempre in movimento sulla mappa.</li>
+        <li>Aggiorna il Magazzino di pari passo col Keep: più protegge, meno rischi in caso di attacco.</li>
+        <li>Pianifica il cibo con attenzione quando fai crescere l'esercito: un esercito grande "affamato" è un problema silenzioso ma reale.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Recursos</h1>
       <div class="hazard"></div>

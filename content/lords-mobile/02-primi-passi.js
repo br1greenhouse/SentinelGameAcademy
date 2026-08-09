@@ -1,44 +1,44 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 02 Getting started.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>First steps</h1>
+  it: `
+      <h1>Primi passi</h1>
       <div class="hazard"></div>
-      <p class="lead">How Kingdom assignment works, when it's worth switching, and the one golden rule to follow from day one.</p>
+      <p class="lead">Come funziona l'assegnazione al Regno, quando conviene cambiarlo e la prima regola d'oro da rispettare fin dal primo giorno.</p>
 
-      <h2>Starting your account</h2>
-      <p>Every new account is placed into a <strong>randomly assigned Kingdom (server)</strong>. The tutorial walks you through resource collection, troop training, and basic combat via scripted mini-challenges. New accounts also get a temporary protective window, so fresher players aren't immediately farmed by veterans.</p>
+      <h2>L'inizio dell'account</h2>
+      <p>Ogni nuovo account viene assegnato a un <strong>Regno (server) casuale</strong>. Il tutorial ti accompagna attraverso raccolta risorse, addestramento truppe e combattimento base tramite mini-sfide guidate. I nuovi account ottengono anche una finestra di protezione temporanea, così i giocatori più freschi non vengono subito presi di mira dai veterani.</p>
 
-      <h2>Choosing or changing your Kingdom</h2>
+      <h2>Scegliere o cambiare Regno</h2>
       <div class="table-wrap"><table>
-        <tr><th>Option</th><th>Requirement</th><th>Notes</th></tr>
-        <tr><td><strong>Novice Relocator</strong></td><td>Castle Level ≤ 5, within the first 7 days of account creation</td><td>Free/cheap item to move to a different Kingdom</td></tr>
-        <tr><td><strong>Kingdom Migration Scroll</strong></td><td>Any time after the novice window</td><td>Purchased from the Guild Shop for roughly 810,000 Guild Coins</td></tr>
-        <tr><td><strong>"Kingdom hopping"</strong></td><td>Advanced players</td><td>Teleporting an already-developed account into a freshly-opened Kingdom to claim an early Might/resource lead — a well-known competitive tactic, not an official feature</td></tr>
+        <tr><th>Opzione</th><th>Requisito</th><th>Note</th></tr>
+        <tr><td><strong>Novice Relocator</strong></td><td>Castello ≤ livello 5, entro i primi 7 giorni dalla creazione dell'account</td><td>Oggetto gratuito/economico per spostarsi su un altro Regno</td></tr>
+        <tr><td><strong>Kingdom Migration Scroll</strong></td><td>In qualsiasi momento dopo la finestra da novizio</td><td>Acquistabile al Guild Shop per circa 810.000 Guild Coin</td></tr>
+        <tr><td><strong>"Kingdom hopping"</strong></td><td>Giocatori avanzati</td><td>Teleportare un account già sviluppato in un Regno appena aperto per conquistare un vantaggio precoce di Might/risorse — una tattica competitiva ben nota, non una funzione ufficiale</td></tr>
       </table></div>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        A younger Kingdom means softer competition and eligibility for new-server perks. If you land in a Kingdom with heavily entrenched, high-Might guilds, seriously consider the Novice Relocator before reaching Castle Level 5.
+        <span class="box-title">Priorità</span>
+        Un Regno giovane significa concorrenza più morbida ed eleggibilità ai bonus da nuovo server. Se atterri in un Regno con gilde già radicate e ad alto Might, valuta seriamente il Novice Relocator prima di raggiungere il Castello livello 5.
       </div>
 
-      <h2>The golden rule: never idle queues</h2>
-      <p>Construction, Research, and Troop Training all run on queues. Leaving them empty means wasting playtime you can't get back.</p>
+      <h2>La regola d'oro: mai code vuote</h2>
+      <p>Costruzione, Ricerca e Addestramento truppe funzionano tramite code. Lasciarle vuote significa sprecare tempo di gioco che non torna indietro.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Never let Construction, Research, or Troop Training queues sit empty. Idle queues are wasted time — always have something running, even a cheap economy upgrade, while you decide on your next real move.
+        <span class="box-title">Consiglio Academy</span>
+        Non lasciare mai vuote le code di Costruzione, Ricerca o Addestramento truppe. Una coda inattiva è tempo sprecato: tieni sempre qualcosa in corso, anche un potenziamento economico, mentre decidi la tua prossima mossa vera.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Take your time with the tutorial: it hands you resources and gets you comfortable with the interface.</li>
-        <li>Make the most of the starting protective window to build without risking an attack.</li>
-        <li>Decide within the first few days whether you like your Kingdom: switching gets much more expensive past Castle Level 5.</li>
+        <li>Completa il tutorial senza fretta: ti regala risorse e ti familiarizza con l'interfaccia.</li>
+        <li>Sfrutta la finestra di protezione iniziale per costruire senza il rischio di essere attaccato.</li>
+        <li>Decidi entro i primi giorni se il tuo Regno ti piace: dopo il Castello livello 5 cambiare costa molto di più.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Primeros pasos</h1>
       <div class="hazard"></div>

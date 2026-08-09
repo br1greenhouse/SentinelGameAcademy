@@ -1,49 +1,49 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 19 FAQ.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to the chapters for more detail.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>Where do I start if I'm brand new?</strong><br>
-      Complete all tutorial quests and push Headquarters and Barracks to level 17 in your first week. See <a href="02-primi-30-giorni.html">First 30 days</a>.</p>
-      <p><strong>Should I join an alliance right away?</strong><br>
-      Yes: without an alliance you lose reinforcements, protection, and get farmed within the first 10 days. See <a href="11-alleanza.html">Alliance</a>.</p>
-      <p><strong>What should I do with Gems at the start?</strong><br>
-      As F2P, aim for VIP progression up to VIP 7 first. See <a href="10-vip.html">VIP system</a>.</p>
-      <p><strong>Why does my base keep getting raided?</strong><br>
-      You're probably holding too many resources above the warehouse protection threshold: upgrade your warehouses or spend the excess. See <a href="04-risorse-economia.html">Resources & economy</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Da dove comincio se sono appena arrivato?</strong><br>
+      Completa tutte le missioni tutorial e spingi Quartier Generale e Caserme al livello 17 nella prima settimana. Vedi <a href="02-primi-30-giorni.html">Primi 30 giorni</a>.</p>
+      <p><strong>Conviene entrare subito in un'alleanza?</strong><br>
+      Sì: senza alleanza perdi rinforzi, protezione e vieni saccheggiato entro i primi 10 giorni. Vedi <a href="11-alleanza.html">Alleanza</a>.</p>
+      <p><strong>Cosa faccio con le Gemme all'inizio?</strong><br>
+      Da F2P, punta prima alla progressione VIP fino a VIP 7. Vedi <a href="10-vip.html">Sistema VIP</a>.</p>
+      <p><strong>Perché la mia base viene saccheggiata spesso?</strong><br>
+      Probabilmente tieni troppe risorse sopra la soglia protetta del magazzino: potenzia i magazzini o spendi le risorse in eccesso. Vedi <a href="04-risorse-economia.html">Risorse ed economia</a>.</p>
 
-      <h2>On heroes & troops</h2>
-      <p><strong>Should I replace an old hero with a newer-generation one?</strong><br>
-      Not automatically: many new heroes are specialists in a specific role, not universal upgrades. See <a href="06-eroi-comandanti.html">Heroes & commanders</a>.</p>
-      <p><strong>Better to train fresh T10 troops or promote T9?</strong><br>
-      Promote: it costs a fraction of the time for a nearly identical result. See <a href="05-truppe.html">Troops</a>.</p>
-      <p><strong>Is it worth mixing the three troop classes in the same squad?</strong><br>
-      No: a single-class formation is measurably stronger (roughly +44%) than a mixed one. See <a href="07-formazioni-squadra.html">Squad formations</a>.</p>
+      <h2>Su eroi e truppe</h2>
+      <p><strong>Devo sostituire un eroe vecchio con uno di generazione nuova?</strong><br>
+      Non automaticamente: molti eroi nuovi sono specialisti di un ruolo specifico, non upgrade universali. Vedi <a href="06-eroi-comandanti.html">Eroi e comandanti</a>.</p>
+      <p><strong>Meglio addestrare truppe T10 da zero o promuovere le T9?</strong><br>
+      Promuovi: costa una frazione del tempo per un risultato quasi identico. Vedi <a href="05-truppe.html">Truppe</a>.</p>
+      <p><strong>Conviene mischiare le tre classi di truppa nella stessa squadra?</strong><br>
+      No: una formazione di classe unica è misurabilmente più forte (circa +44%) di una mista. Vedi <a href="07-formazioni-squadra.html">Formazioni di squadra</a>.</p>
 
-      <h2>On gear & research</h2>
-      <p><strong>Should I craft UR (orange) gear directly?</strong><br>
-      No: it's more efficient to dismantle lower-rarity gear and merge the materials upward. See <a href="08-equipaggiamento.html">Gear & equipment</a>.</p>
-      <p><strong>Which research branch should I develop first?</strong><br>
-      Development and Economy: no combat trade-off, and their bonuses compound on every future upgrade. See <a href="09-albero-ricerca.html">Research tree</a>.</p>
+      <h2>Su equip e ricerca</h2>
+      <p><strong>Conviene craftare direttamente equip UR (arancione)?</strong><br>
+      No: è più efficiente smontare equip di rarità inferiore e fondere i materiali verso l'alto. Vedi <a href="08-equipaggiamento.html">Equipaggiamento</a>.</p>
+      <p><strong>Quale ramo di ricerca sviluppo per primo?</strong><br>
+      Sviluppo ed Economia: non hanno compromessi col combattimento e i loro bonus si accumulano su ogni upgrade futuro. Vedi <a href="09-albero-ricerca.html">Albero della ricerca</a>.</p>
 
-      <h2>On alliance & events</h2>
-      <p><strong>Who should lead a rally?</strong><br>
-      Whoever has the strongest hero/research bonuses for that target: the leader's bonus applies to the whole combined force. See <a href="11-alleanza.html">Alliance</a>.</p>
-      <p><strong>Can Bear Hunt make me lose troops?</strong><br>
-      No, it's a zero-risk event: use it to test aggressive compositions. See <a href="13-eventi-server-alleanza.html">Server & alliance events</a>.</p>
-      <p><strong>What should I do during Arms Race to not waste points?</strong><br>
-      Save up actions and complete them during the matching phase, instead of spending them during an off-phase. See <a href="12-arms-race.html">Arms Race</a>.</p>
+      <h2>Su alleanza ed eventi</h2>
+      <p><strong>Chi dovrebbe guidare un rally?</strong><br>
+      Chi ha i bonus eroe/ricerca più forti per quel bersaglio: il bonus del leader si applica a tutta la forza combinata. Vedi <a href="11-alleanza.html">Alleanza</a>.</p>
+      <p><strong>Il Bear Hunt può farmi perdere truppe?</strong><br>
+      No, è un evento a rischio zero: usalo per testare composizioni aggressive. Vedi <a href="13-eventi-server-alleanza.html">Eventi di server e di alleanza</a>.</p>
+      <p><strong>Cosa faccio durante l'Arms Race per non sprecare punti?</strong><br>
+      Accumula azioni e completale durante la fase corrispondente, invece di spenderle in una fase fuori tema. Vedi <a href="12-arms-race.html">Arms Race</a>.</p>
 
-      <h2>On gift codes</h2>
-      <p><strong>Why doesn't the code I found work anymore?</strong><br>
-      Codes often expire within 24-48 hours of release: redeem them as soon as you find them. See <a href="17-codici.html">Redeem codes</a>.</p>
-`,
+      <h2>Sui codici regalo</h2>
+      <p><strong>Perché il codice che ho trovato non funziona più?</strong><br>
+      I codici scadono spesso entro 24-48 ore dal rilascio: vanno riscattati appena trovati. Vedi <a href="17-codici.html">Codici da riscattare</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

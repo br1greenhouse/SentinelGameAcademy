@@ -2,22 +2,22 @@
    IMPORTANTE: mantenere il <div id="game-chapters">,
    riempito da script.js dopo la sostituzione. */
 var PAGE_I18N = {
-  en: `
-      <p class="pill">Field manual</p>
+  it: `
+      <p class="pill">Manuale da campo</p>
       <h1>Age of Origins</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Everything you need to survive, grow and fight in <strong>Age of Origins</strong>, in plain English. From your first Main Hall to alliance rallies.</p>
+      <p class="lead">Tutto quello che serve per sopravvivere, crescere e combattere in <strong>Age of Origins</strong>, in italiano semplice. Dalla prima Main Hall ai rally di alleanza.</p>
 
       <div class="box box-err">
-        <span class="box-title">Disclaimer</span>
-        This is an <strong>unofficial guide made by the community</strong> (NRC alliance). It's not affiliated with Camel Games. Game mechanics and numbers can change with updates: when in doubt, the game is the source of truth.
+        <span class="box-title">Avvertenza</span>
+        Questa è una <strong>guida non ufficiale creata dalla community</strong> (alleanza NRC). Non è affiliata a Camel Games. Meccaniche e numeri del gioco possono cambiare con gli aggiornamenti: in caso di dubbio fa fede il gioco.
       </div>
 
-      <h2>All chapters</h2>
-      <p>18 chapters, from first steps to alliance strategy. Follow the order if you're new, or jump to the chapter you need.</p>
+      <h2>Tutti i capitoli</h2>
+      <p>18 capitoli, dai primi passi alle strategie di alleanza. Segui l'ordine se sei nuovo, oppure salta al capitolo che ti serve.</p>
       <div class="card-grid" id="game-chapters"></div>
-`,
+    `,
   es: `
       <p class="pill">Manual de campo</p>
       <h1>Age of Origins</h1>

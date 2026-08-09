@@ -1,54 +1,54 @@
 /* Contenuto tradotto del capitolo — State of Survival / 13 F2P strategy.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>F2P strategy</h1>
+  it: `
+      <h1>Strategia F2P</h1>
       <div class="hazard"></div>
-      <p class="lead">A dedicated page distilling free-to-play spending guidance, useful as a standalone quick-reference.</p>
+      <p class="lead">Una pagina dedicata alla strategia di spesa per giocatori free-to-play, utile come riferimento rapido a sé stante.</p>
 
-      <h2>Don't spend Biocaps on</h2>
+      <h2>Non spendere Biocaps in</h2>
       <ul>
-        <li>Routine speedups (these accumulate naturally from daily rewards, missions, and events).</li>
-        <li>Everyday Combat Buffs, unless you are personally the rally leader (non-leaders inherit the leader's stats for free).</li>
-        <li>Chief/Squad Stamina potions.</li>
-        <li>Regular resource purchases (farm instead).</li>
+        <li>Speedup di routine (si accumulano naturalmente da ricompense giornaliere, missioni ed eventi).</li>
+        <li>Combat Buff quotidiani, a meno che tu non sia personalmente il leader di rally (i non-leader ereditano gratis le statistiche del leader).</li>
+        <li>Pozioni di Stamina del Capo/Squadra.</li>
+        <li>Acquisti regolari di risorse (farmale invece).</li>
       </ul>
 
-      <h2>Do spend Biocaps on</h2>
+      <h2>Spendi Biocaps in</h2>
       <ul>
-        <li>Chief Gear materials (Advanced Alloy/Adhesive) when just short of an upgrade threshold.</li>
-        <li>Recon Jammer during PvP events (Capital Clash, Reservoir Raid).</li>
-        <li>Gathering Boosts when all march slots are dedicated to gathering (returns many times their cost in resources).</li>
-        <li>VIP subscription/points — target at least VIP 4 (construction speed), then VIP 7/8 as secondary breakpoints.</li>
+        <li>Materiali per Chief Gear (Advanced Alloy/Adhesive) quando sei appena sotto una soglia di potenziamento.</li>
+        <li>Recon Jammer durante gli eventi PvP (Capital Clash, Reservoir Raid).</li>
+        <li>Gathering Boost quando tutti gli slot marcia sono dedicati alla raccolta (ritorna molte volte il suo costo in risorse).</li>
+        <li>Abbonamento/punti VIP — punta ad almeno VIP 4 (velocità di costruzione), poi VIP 7/8 come traguardi secondari.</li>
       </ul>
 
-      <h2>Event-specific spending</h2>
+      <h2>Spesa specifica per evento</h2>
       <ul>
-        <li><strong>Ray's Place</strong> — generally the best legendary-hero-fragment-per-Biocap ratio; wait for a hero generation you actually want before spending, since older/weaker heroes rotate through as the server ages.</li>
-        <li><strong>Value Voucher</strong> events — historically strong Biocap-to-fragment conversion rate.</li>
-        <li>General rule of thumb repeated across guides: <strong>spend during events that give bonus rewards for spending</strong> (e.g., Alliance Throwdown) rather than spending in a vacuum.</li>
+        <li><strong>Ray's Place</strong> — generalmente il miglior rapporto frammenti eroe legendary per Biocap; aspetta una generazione di eroi che vuoi davvero prima di spendere, dato che gli eroi più vecchi/deboli ruotano man mano che il server invecchia.</li>
+        <li><strong>Value Voucher</strong> — storicamente un forte tasso di conversione Biocap-frammenti.</li>
+        <li>Regola generale ripetuta tra le guide: <strong>spendi durante gli eventi che danno ricompense bonus per la spesa</strong> (es. Alliance Throwdown) invece di spendere nel vuoto.</li>
       </ul>
 
-      <h2>General F2P tactical notes</h2>
+      <h2>Note tattiche generali per F2P</h2>
       <ul>
-        <li>A single F2P player generally cannot beat a whale (heavy spender) in direct 1v1 combat — alliance rally-swarming (multiple F2P players combining rallies against one weaker/offline whale target) is the standard counter-strategy.</li>
-        <li>Concentrating hero investment matters more than spreading it — one fully-ranked, high-level hero outperforms several partially-developed ones.</li>
+        <li>Un singolo giocatore F2P generalmente non può battere una whale (grande spender) in combattimento diretto 1v1 — lo swarm di rally d'alleanza (più giocatori F2P che combinano i rally contro un unico bersaglio whale più debole/offline) è la contro-strategia standard.</li>
+        <li>Concentrare l'investimento sugli eroi conta più che spargerlo — un eroe completamente rankato e ad alto livello supera diversi eroi parzialmente sviluppati.</li>
       </ul>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        If you have to choose, always concentrate your Biocaps on one goal at a time (VIP, one gear set, one hero) instead of spreading them: the "a little on everything" progression is the most common F2P trap.
+        <span class="box-title">Per giocatori F2P</span>
+        Se devi scegliere, concentra sempre i Biocaps su un solo obiettivo alla volta (VIP, un set di equip, un solo eroe) invece di spargerli: la progressione a "poco su tutto" è la trappola F2P più comune.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never buy routine resources or speedups with Biocaps: they accumulate for free.</li>
-        <li>Spend during reward-multiplier events, not at random.</li>
-        <li>A coordinated F2P swarm beats an isolated whale: play as a team, not solo.</li>
+        <li>Non comprare mai risorse o speedup di routine con Biocaps: si accumulano gratis.</li>
+        <li>Spendi durante gli eventi con moltiplicatore di ricompensa, non a caso.</li>
+        <li>Uno swarm coordinato di F2P batte una whale isolata: gioca di squadra, non da solo.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Estrategia F2P</h1>
       <div class="hazard"></div>

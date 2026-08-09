@@ -1,33 +1,33 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 14 PvE content.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>PvE content</h1>
+  it: `
+      <h1>Contenuti PvE</h1>
       <div class="hazard"></div>
-      <p class="lead">Barbarians, Barbarian Forts, Barbarian Keep, the Lost Kingdom map and Ceroli Crisis.</p>
+      <p class="lead">Barbarians, Barbarian Fort, Barbarian Keep, la mappa del Lost Kingdom e la Ceroli Crisis.</p>
 
       <ul>
-        <li><strong>Barbarians (non-Fort)</strong> — levels roughly 1-12+, cost Action Points to attack, and drop speedups, gems, resources, XP, and Arrows of Resistance. AP cost per consecutive attack drops as you chain kills without returning to the city (up to a max 10 AP reduction), further boosted by Peacekeeping-talent commanders. Chain-farming with an AOE commander (Yi Seong-Gye, Sun Tzu) lets you clear several barbarians for the AP cost of one.</li>
-        <li><strong>Barbarian Forts</strong> — require a rally; scale in level, with each level demanding more troops and a higher troop tier to clear. They're the fastest way to level a commander and the main source of Books of Covenant needed for City Hall/Castle upgrades — prioritize Forts over plain Barbarians while covenant books are your bottleneck.</li>
-        <li><strong>Barbarian Keep</strong> — a boss room at the heart of a Barbarian Camp guarded by troops and Arrow Towers; clearing them raises an "alertness" meter, and at 100% the Barbarian Boss spawns, dropping an equipment-material chest, a Tome of Knowledge, keys, and a speedup.</li>
-        <li><strong>Lost Kingdom map (KvK content)</strong> — a separate cross-kingdom map that opens during Kingdom vs. Kingdom seasons, divided into escalating Zones. Sanctuaries (Zone 5) and Circles (Zone 6, functioning like Shrines) grant passive kingdom-wide or alliance-wide bonuses when captured and held; Altar Guardians spawn twice daily as high-value PvE targets dropping Runes, Blueprints, and XP.</li>
-        <li><strong>Ceroli Crisis</strong> — a 4-player co-op PvE event, unlocked at City Hall 10, fighting named bosses across 5 escalating difficulty tiers (Easy → Normal → Hard → Nightmare → Hell). Rewards scale with damage dealt; recruit known, reliable teammates rather than relying on public matchmaking.</li>
+        <li><strong>Barbarians (non-Fort)</strong> — livelli circa 1-12+, costano Punti Azione per essere attaccati, e fanno cadere speedup, gemme, risorse, XP e Arrows of Resistance. Il costo in PA per attacchi consecutivi diminuisce man mano che incateni uccisioni senza tornare in città (fino a una riduzione massima di 10 PA), ulteriormente potenziato dai comandanti con talenti Peacekeeping. Il farming a catena con un comandante AOE (Yi Seong-Gye, Sun Tzu) permette di eliminare diversi barbari per il costo in PA di uno solo.</li>
+        <li><strong>Barbarian Fort</strong> — richiedono un rally; scalano di livello, e ogni livello richiede più truppe e un tier di truppa più alto per essere superato. Sono il modo più veloce per far salire di livello un comandante e la fonte principale di Books of Covenant necessari per gli upgrade di City Hall/Castle — dai priorità ai Fort rispetto ai Barbarians semplici finché i covenant book sono il tuo collo di bottiglia.</li>
+        <li><strong>Barbarian Keep</strong> — una stanza boss al centro di un Barbarian Camp, sorvegliata da truppe e Arrow Tower; ripulirli alza un misuratore di "allerta", e al 100% appare il Barbarian Boss, che fa cadere un forziere di materiali per equipaggiamento, un Tome of Knowledge, chiavi e uno speedup.</li>
+        <li><strong>Mappa del Lost Kingdom (contenuto KvK)</strong> — una mappa cross-kingdom separata che si apre durante le stagioni Kingdom vs Kingdom, divisa in Zone via via più difficili. I Sanctuary (Zona 5) e i Circle (Zona 6, funzionano come Shrine) danno bonus passivi a livello di regno o alleanza quando vengono catturati e mantenuti; gli Altar Guardian appaiono due volte al giorno come bersagli PvE ad alto valore che fanno cadere Rune, Blueprint e XP.</li>
+        <li><strong>Ceroli Crisis</strong> — un evento PvE cooperativo a 4 giocatori, sbloccato a City Hall 10, che combatte boss nominati attraverso 5 tier di difficoltà crescente (Easy → Normal → Hard → Nightmare → Hell). Le ricompense scalano con il danno inflitto; recluta compagni di squadra conosciuti e affidabili invece di affidarti al matchmaking pubblico.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Once your Castle is maxed and covenant books are no longer your bottleneck, switch your farming focus from Barbarian Forts back to plain Barbarians for gems and speedups.
+        <span class="box-title">Consiglio Academy</span>
+        Una volta che il tuo Castle è al massimo e i covenant book non sono più il tuo collo di bottiglia, sposta il focus del farming dai Barbarian Fort di nuovo ai Barbarians semplici per gemme e speedup.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Barbarian Forts are worth more than plain Barbarians for Commander XP: prioritize them once you can rally.</li>
-        <li>Chain kills on Barbarians without returning to the city to reduce your Action Point cost.</li>
-        <li>In Ceroli Crisis, a reliable team almost always beats public matchmaking.</li>
+        <li>I Barbarian Fort valgono di più dei Barbarians semplici per XP dei comandanti: dai loro priorità appena puoi radunare un rally.</li>
+        <li>Concatena le uccisioni sui Barbarians senza tornare in città per ridurre il costo in Punti Azione.</li>
+        <li>Nella Ceroli Crisis, un team affidabile batte quasi sempre il matchmaking pubblico.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Contenido PvE</h1>
       <div class="hazard"></div>

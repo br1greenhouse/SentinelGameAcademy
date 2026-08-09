@@ -1,49 +1,49 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 03 Base & Buildings.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Base & buildings</h1>
+  it: `
+      <h1>Base ed edifici</h1>
       <div class="hazard"></div>
 
-      <p class="lead">The base ("City") is built from discrete building types, each gated by Headquarters level. Understanding what each one does avoids wasting resources on upgrades at the wrong time.</p>
+      <p class="lead">La base ("Città") è costruita da edifici distinti, ciascuno vincolato al livello del Quartier Generale. Capire cosa fa ognuno evita di sprecare risorse su upgrade nel momento sbagliato.</p>
 
-      <h2>Key buildings</h2>
+      <h2>Edifici principali</h2>
       <div class="table-wrap"><table>
-        <tr><th>Building</th><th>Role</th></tr>
-        <tr><td>Headquarters (HQ)</td><td>The central building; almost every other system (hero level cap, research nodes, troop tiers, building unlocks, resource-box quality) is gated behind its level. Raising it is always the top strategic priority.</td></tr>
-        <tr><td>Barracks (one per troop class)</td><td>Train troops. Their level determines the maximum troop tier trainable (e.g., level 30 required for Tier 10).</td></tr>
-        <tr><td>Farm / Farmland</td><td>Produces Food.</td></tr>
-        <tr><td>Iron Mine / Lumberyard</td><td>Produce Iron/Steel-type resources.</td></tr>
-        <tr><td>Coin Vault</td><td>Passively generates Gold/Coins, the backbone economic resource used for upgrades, troop training and general progression.</td></tr>
-        <tr><td>Research Lab / Tech Center</td><td>Unlocks the research tree across five categories: vehicles, heroes, units, buildings and economy — buffs ranging from reduced construction time to attack/defense boosts.</td></tr>
-        <tr><td>Gear Factory</td><td>Unlocked at HQ level 9; used to craft, upgrade and merge hero gear (see Chapter 8).</td></tr>
-        <tr><td>Warehouses (Food/Iron/Gold)</td><td>Protect a portion of stored resources from being plundered; upgrading warehouse capacity also grants hero XP.</td></tr>
-        <tr><td>Radar (vehicle/building)</td><td>Unlocks Radar Missions and the exploration map once available.</td></tr>
-        <tr><td>Training Grounds / Armories</td><td>Support troop training and equipment logistics.</td></tr>
+        <tr><th>Edificio</th><th>Ruolo</th></tr>
+        <tr><td>Quartier Generale (QG)</td><td>L'edificio centrale; quasi ogni altro sistema (livello massimo eroi, nodi di ricerca, tier delle truppe, sblocco edifici, qualità delle casse risorse) dipende dal suo livello. Alzarlo è sempre la priorità strategica numero uno.</td></tr>
+        <tr><td>Caserme (una per classe di truppa)</td><td>Addestrano le truppe. Il loro livello determina il tier massimo addestrabile (es. Caserma livello 30 richiesta per il Tier 10).</td></tr>
+        <tr><td>Fattoria / Terreno agricolo</td><td>Produce Cibo.</td></tr>
+        <tr><td>Miniera di Ferro / Segheria</td><td>Producono risorse di tipo Ferro/Acciaio.</td></tr>
+        <tr><td>Deposito Monete</td><td>Genera passivamente Oro/Monete, la risorsa economica portante usata per upgrade, addestramento truppe e progressione generale.</td></tr>
+        <tr><td>Laboratorio di Ricerca / Centro Tecnologico</td><td>Sblocca l'albero della ricerca in cinque categorie: veicoli, eroi, unità, edifici, economia — bonus che vanno dalla riduzione del tempo di costruzione ai potenziamenti di attacco/difesa.</td></tr>
+        <tr><td>Fabbrica di Equip</td><td>Sbloccata al livello 9 del QG; usata per craftare, potenziare e fondere l'equip degli eroi (vedi capitolo 8).</td></tr>
+        <tr><td>Magazzini (Cibo/Ferro/Oro)</td><td>Proteggono una parte delle risorse immagazzinate dal saccheggio; potenziare la capacità del magazzino concede anche XP eroe.</td></tr>
+        <tr><td>Radar (veicolo/edificio)</td><td>Sblocca le Missioni Radar e la mappa di esplorazione una volta disponibile.</td></tr>
+        <tr><td>Terreni di addestramento / Armerie</td><td>Supportano l'addestramento truppe e la logistica dell'equipaggiamento.</td></tr>
       </table></div>
 
-      <h2>Building strategy</h2>
+      <h2>Strategia di costruzione</h2>
       <ul>
-        <li>Keep resource levels below warehouse protection limits, especially before/during enemy raids.</li>
-        <li>You can rotate your best survivors/heroes between buildings to apply their production bonuses multiple times — e.g., keep a top hero in Research Building #1 to start a research, then move them to Research Building #2 before starting the next research, capturing the bonus twice.</li>
+        <li>Mantieni i livelli di risorse sotto i limiti di protezione del magazzino, specialmente prima o durante i raid nemici.</li>
+        <li>Puoi ruotare i tuoi migliori sopravvissuti/eroi tra edifici diversi per applicare più volte i loro bonus di produzione — es. tieni un eroe di punta nell'Edificio di Ricerca #1 per avviare una ricerca, poi spostalo nell'Edificio di Ricerca #2 prima di avviare la ricerca successiva, catturando il bonus due volte.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Don't chase HQ level alone while leaving Barracks behind: a high Headquarters with weak barracks produces a city that looks strong on paper but can't field a genuinely effective army.
+        <span class="box-title">Consiglio Academy</span>
+        Non rincorrere solo il livello del QG lasciando indietro le Caserme: un Quartier Generale alto con caserme deboli produce una città che sembra forte sulla carta ma non riesce a schierare un esercito realmente efficace.
       </div>
 
-      <p class="sentinel-hint">A building upgrade or a research finishing while you're away from your phone is an easy moment to miss: set up <strong>Sentinel</strong> on words like <code>construction</code> or <code>upgrade complete</code> to turn that notification into a real alarm. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Un upgrade di edificio o una ricerca che finiscono lontano dal telefono sono un momento facile da perdere: imposta <strong>Sentinel</strong> su parole come <code>construction</code> o <code>upgrade complete</code> per trasformare quella notifica in un allarme reale. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Headquarters is always the priority: almost everything else depends on its level.</li>
-        <li>Rotate heroes between twin research buildings to double their bonus effect.</li>
-        <li>Keep an eye on your warehouse limit, especially if you're a frequent raid target.</li>
+        <li>Il Quartier Generale è sempre la priorità: quasi tutto il resto dipende dal suo livello.</li>
+        <li>Ruota gli eroi tra edifici di ricerca gemelli per raddoppiare l'effetto del loro bonus.</li>
+        <li>Tieni sotto controllo il limite del magazzino, soprattutto se sei un bersaglio frequente di raid.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Base y edificios</h1>
       <div class="hazard"></div>

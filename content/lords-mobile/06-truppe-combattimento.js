@@ -1,70 +1,70 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 06 Troops & combat.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Troops & combat</h1>
+  it: `
+      <h1>Truppe e combattimento</h1>
       <div class="hazard"></div>
-      <p class="lead">Infantry, Ranged, Cavalry and Siege: counters, tiers and battle mechanics to know before you train your army.</p>
+      <p class="lead">Fanteria, truppe a distanza, cavalleria e assedio: contromosse, tier e meccaniche di battaglia da conoscere prima di addestrare il tuo esercito.</p>
 
-      <h2>Troop types</h2>
-      <p>Four types: <strong>Infantry, Ranged, Cavalry</strong> (soldiers), and <strong>Siege Engines</strong> (machines).</p>
+      <h2>Tipologie di truppa</h2>
+      <p>Quattro tipi: <strong>Fanteria (Infantry), Truppe a distanza (Ranged), Cavalleria (Cavalry)</strong> (soldati), e <strong>Macchine d'assedio (Siege Engines)</strong> (macchine).</p>
 
-      <h2>The counter system (rock-paper-scissors)</h2>
-      <p><strong>Infantry beats Cavalry → Cavalry beats Ranged → Ranged beats Infantry.</strong> Siege Engines counter Castle Walls and Traps rather than other troop types directly.</p>
+      <h2>Il sistema di contromosse (carta-forbice-sasso)</h2>
+      <p><strong>Fanteria batte Cavalleria → Cavalleria batte Truppe a distanza → Truppe a distanza battono Fanteria.</strong> Le Macchine d'assedio contrastano Mura e Trappole invece di altri tipi di truppa direttamente.</p>
 
-      <h2>Relative strengths</h2>
+      <h2>Punti di forza relativi</h2>
       <div class="table-wrap"><table>
-        <tr><th>Type</th><th>Best at</th></tr>
-        <tr><td>Infantry</td><td>Highest HP/Defense (tankiest)</td></tr>
-        <tr><td>Siege</td><td>Highest Attack, and highest gathering/carrying capacity</td></tr>
-        <tr><td>Cavalry</td><td>Fastest travel speed</td></tr>
-        <tr><td>Ranged</td><td>Balanced, exploits Infantry</td></tr>
+        <tr><th>Tipo</th><th>Punto di forza</th></tr>
+        <tr><td>Fanteria</td><td>HP/Difesa più alti (la più resistente)</td></tr>
+        <tr><td>Assedio</td><td>Attacco più alto e capacità di raccolta/trasporto più alta</td></tr>
+        <tr><td>Cavalleria</td><td>Velocità di viaggio più alta</td></tr>
+        <tr><td>Truppe a distanza</td><td>Equilibrate, sfruttano la Fanteria</td></tr>
       </table></div>
 
-      <h2>Troop tiers</h2>
-      <p>The current system tops out at <strong>Tier 5</strong> (not T1-T11 — an important correction from older assumptions):</p>
+      <h2>Tier delle truppe</h2>
+      <p>Il sistema attuale arriva fino al <strong>Tier 5</strong> (non T1-T11 — una correzione importante rispetto a supposizioni più vecchie):</p>
       <div class="table-wrap"><table>
-        <tr><th>Tier</th><th>Infantry</th><th>Ranged</th><th>Cavalry</th><th>Siege</th></tr>
+        <tr><th>Tier</th><th>Fanteria</th><th>A distanza</th><th>Cavalleria</th><th>Assedio</th></tr>
         <tr><td>T1</td><td>Grunt</td><td>Archer</td><td>Cataphract</td><td>Ballista</td></tr>
         <tr><td>T2</td><td>Gladiator</td><td>Sharpshooter</td><td>Reptilian Rider</td><td>Catapult</td></tr>
         <tr><td>T3</td><td>Royal Guard</td><td>Stealth Sniper</td><td>Royal Cavalry</td><td>Fire Trebuchet</td></tr>
         <tr><td>T4</td><td>Heroic Fighter</td><td>Heroic Cannoneer</td><td>Ancient Drake Rider</td><td>Destroyer</td></tr>
         <tr><td>T5</td><td>Luminary Guard</td><td>Luminary Marksman</td><td>Luminary Lion Force</td><td>Luminary Avenger</td></tr>
       </table></div>
-      <p>Tier 5 ("Luminary") troops are upgraded directly from Tier 4 using <strong>Luminous Gears</strong>, crafted at the <strong>Lunar Foundry</strong> — each Gear adds 12 Might.</p>
-      <p>Relative power scaling (per-unit, vs. Tier 1 baseline): <strong>T2 ≈ 2×, T3 ≈ 3×, T4 ≈ 4.5×, T5 ≈ 6×.</strong></p>
+      <p>Le truppe di Tier 5 ("Luminary") si ottengono potenziando direttamente il Tier 4 usando i <strong>Luminous Gear</strong>, forgiati alla <strong>Lunar Foundry</strong> — ogni Gear aggiunge 12 Might.</p>
+      <p>Scala di potenza relativa (per singola unità, rispetto al Tier 1): <strong>T2 ≈ 2×, T3 ≈ 3×, T4 ≈ 4,5×, T5 ≈ 6×.</strong></p>
 
-      <h2>Research gates for tiers</h2>
-      <p>Roughly: T2 requires Academy Level 9, T3 requires Academy Level 17, T4 requires Academy Level 25, T5 requires Academy Level 25 plus Crafting Speed II and Crafting Capacity both at Level 10.</p>
+      <h2>Requisiti di ricerca per i tier</h2>
+      <p>In generale: T2 richiede Accademia livello 9, T3 richiede Accademia livello 17, T4 richiede Accademia livello 25, T5 richiede Accademia livello 25 più Velocità di Crafting II e Capacità di Crafting entrambe a livello 10.</p>
 
-      <h2>Combat mechanics</h2>
+      <h2>Meccaniche di combattimento</h2>
       <ul>
-        <li>Battles last exactly <strong>40 seconds</strong>.</li>
-        <li>Troop attack cooldown is 3 seconds, except each unit's very first attack, which fires after only 1 second.</li>
-        <li>Troops are organized into <strong>4 squadrons per type</strong> in battle.</li>
-        <li>Travel time: Scouts move at 60% of the listed travel time; Familiars move at 20%.</li>
-        <li><strong>Army Lineup</strong> (a research unlock) lets you choose which troop type stands on the frontline, changing which type absorbs the first hit.</li>
+        <li>Le battaglie durano esattamente <strong>40 secondi</strong>.</li>
+        <li>Il tempo di ricarica dell'attacco delle truppe è di 3 secondi, tranne il primo attacco di ogni unità, che parte dopo solo 1 secondo.</li>
+        <li>Le truppe sono organizzate in <strong>4 squadroni per tipo</strong> in battaglia.</li>
+        <li>Tempo di viaggio: gli Scout si muovono al 60% del tempo di viaggio indicato; i Famigli si muovono al 20%.</li>
+        <li><strong>Army Lineup</strong> (uno sblocco da ricerca) permette di scegliere quale tipo di truppa sta in prima linea, cambiando quale tipo assorbe il primo colpo.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Don't mass-train low-tier troops you'll have to replace soon. Once you can research the next tier, shift training toward it rather than stockpiling units that will be obsolete within weeks.
+        <span class="box-title">Consiglio Academy</span>
+        Non addestrare in massa truppe di tier basso che dovrai presto sostituire. Appena puoi ricercare il tier successivo, sposta l'addestramento su quello invece di accumulare unità che diventeranno obsolete nel giro di poche settimane.
       </div>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Training troops evenly across all four types without a plan wastes resources. Decide your account's role (attacker, trap/defense, gatherer) and weight troop training accordingly.
+        <span class="box-title">Errore da evitare</span>
+        Addestrare truppe in modo uniforme su tutti e quattro i tipi senza un piano spreca risorse. Decidi il ruolo del tuo account (attaccante, trappola/difesa, raccoglitore) e pesa l'addestramento delle truppe di conseguenza.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Respect the rock-paper-scissors cycle when building formations against known targets.</li>
-        <li>Army Lineup can flip the outcome of a close fight: don't leave it to chance.</li>
-        <li>Siege Engines shine against walls and traps, not other troops: deploy them with a plan.</li>
+        <li>Rispetta il ciclo carta-forbice-sasso quando componi le formazioni contro obiettivi noti.</li>
+        <li>L'Army Lineup può ribaltare l'esito di uno scontro ravvicinato: non lasciarlo al caso.</li>
+        <li>Le Macchine d'assedio brillano contro mura e trappole, non contro le altre truppe: schierale con criterio.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Tropas y combate</h1>
       <div class="hazard"></div>

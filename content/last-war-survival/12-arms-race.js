@@ -1,39 +1,39 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 12 Arms Race.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>Arms Race</h1>
       <div class="hazard"></div>
 
-      <p class="lead">A recurring daily competitive event, structured as follows.</p>
+      <p class="lead">Un evento competitivo giornaliero ricorrente, strutturato come segue.</p>
 
-      <h2>Phase structure</h2>
+      <h2>Struttura delle fasi</h2>
       <ul>
-        <li>Each day is divided into <strong>six 4-hour phases</strong>; phase order is consistent, but exact clock times shift.</li>
-        <li>The full daily schedule <strong>shifts 4 hours earlier each day</strong>, rotating fairness across time zones (Asia through the Americas over a cycle).</li>
-        <li>Each phase focuses on a specific task category — e.g., training troops, upgrading buildings or completing research — and players earn points by completing tasks matching the active phase.</li>
+        <li>Ogni giorno è diviso in <strong>sei fasi da 4 ore</strong>; l'ordine delle fasi è costante, ma gli orari esatti si spostano.</li>
+        <li>L'intero calendario giornaliero <strong>si sposta di 4 ore prima ogni giorno</strong>, ruotando l'equità tra fusi orari (dall'Asia alle Americhe nel corso di un ciclo).</li>
+        <li>Ogni fase si concentra su una categoria specifica di compiti — es. addestrare truppe, potenziare edifici o completare ricerche — e i giocatori guadagnano punti completando compiti che corrispondono alla fase attiva.</li>
       </ul>
 
       <h2>Matchmaking</h2>
-      <p>Every day at server midnight (00:00:00), <strong>12-15 commanders</strong> of similar Main Base/HQ level are grouped for ranked competition based on total daily points.</p>
-      <p>Check the in-event calendar icon (top-left of the Arms Race screen) for the live phase schedule.</p>
+      <p>Ogni giorno a mezzanotte di server (00:00:00), <strong>12-15 comandanti</strong> di livello Base Principale/QG simile vengono raggruppati per una competizione classificata basata sui punti giornalieri totali.</p>
+      <p>Controlla l'icona del calendario nell'evento (in alto a sinistra nella schermata Arms Race) per il calendario delle fasi in tempo reale.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Save up actions (troop training queues, building upgrades, research starts, speed-ups) so they can be executed/completed during the matching phase, rather than spending resources during an off-phase where they generate no event points.
+        <span class="box-title">Consiglio Academy</span>
+        Accumula azioni (code di addestramento truppe, upgrade di edifici, avvii di ricerca, boost di velocità) così da poterle eseguire/completare durante la fase corrispondente, invece di spendere risorse in una fase fuori tema dove non generano punti evento.
       </div>
 
-      <p class="sentinel-hint">The Arms Race phase change lands every 4 hours, often at inconvenient times: set up <strong>Sentinel</strong> on words like <code>arms race</code> or <code>phase</code> so you don't miss the right window even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Il cambio di fase dell'Arms Race arriva ogni 4 ore, spesso in orari scomodi: imposta <strong>Sentinel</strong> su parole come <code>arms race</code> o <code>phase</code> per non perdere la finestra giusta anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't complete actions randomly: aligning them with the active phase doubles (or more) the points for the same effort.</li>
-        <li>Check the in-event calendar instead of relying on memory: the schedule shifts every day.</li>
-        <li>Coordinate with your alliance when possible: many phases reward synchronized collective effort.</li>
+        <li>Non completare azioni a caso: allinearle alla fase attiva raddoppia (o più) i punti che valgono lo stesso sforzo.</li>
+        <li>Controlla il calendario in-evento invece di affidarti alla memoria: gli orari si spostano ogni giorno.</li>
+        <li>Coordina con l'alleanza quando possibile: molte fasi premiano lo sforzo collettivo sincronizzato.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Arms Race</h1>
       <div class="hazard"></div>

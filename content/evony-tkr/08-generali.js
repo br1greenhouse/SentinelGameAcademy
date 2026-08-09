@@ -1,45 +1,45 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Generals</h1>
+  it: `
+      <h1>Generali</h1>
       <div class="hazard"></div>
-      <p class="lead">Generals are the historical figures who lead your armies, work as building Duty Officers/mayors, and buff your city.</p>
+      <p class="lead">I Generali sono le figure storiche che guidano i tuoi eserciti, lavorano come Duty Officer/sindaci degli edifici e potenziano la tua città.</p>
 
-      <h2>Rarity</h2>
-      <p>Generals have multiple rarity tiers; the highest ("Gold"/Historic Legendary) Generals are the ones worth heavily investing in — most lower-rarity Generals that appear in the Tavern aren't worth developing seriously.</p>
+      <h2>Rarità</h2>
+      <p>I Generali hanno diversi livelli di rarità; quelli di rarità massima ("Oro"/Leggendari Storici) sono quelli su cui vale la pena investire pesantemente — la maggior parte dei Generali di rarità più bassa che compaiono in Taverna non merita uno sviluppo serio.</p>
 
-      <h2>Roles a General can fill</h2>
+      <h2>Ruoli che un Generale può ricoprire</h2>
       <ul>
-        <li><strong>March/Attack General:</strong> leads a specific troop type (Ranged / Mounted / Ground / Siege) in PvP or PvE marches.</li>
-        <li><strong>Wall/Defense General:</strong> only active while defending your own city against a PvP attack (has no effect while attacking or hunting monsters).</li>
-        <li><strong>Monster Hunter:</strong> specialized for PvE boss fights, valued especially for "double item drop rate" skills.</li>
-        <li><strong>Duty Officer:</strong> assigned to a specific building (Stables, Archer Camp, Barracks, Workshop, Hospital, Rally Spot, Academy, Trap Factory, Keep) to passively boost that building's output.</li>
-        <li><strong>Subordinate City Mayor:</strong> placed in a conquered Subordinate City, where their <em>debuff</em>-type skills weaken attackers of that city (debuff strength doesn't depend on the General's own stats, so even an undeveloped General is fine here).</li>
-        <li><strong>Resource Gathering General:</strong> boosts gathering speed/capacity for a specific resource.</li>
+        <li><strong>Generale da marcia/attacco:</strong> guida un tipo specifico di truppa (a Distanza / Cavalleria / Fanteria / Assedio) in marce PvP o PvE.</li>
+        <li><strong>Generale da mura/difesa:</strong> attivo solo mentre difendi la tua città da un attacco PvP (non ha effetto mentre attacchi o cacci mostri).</li>
+        <li><strong>Cacciatore di mostri:</strong> specializzato per i combattimenti PvE contro boss, apprezzato soprattutto per le skill "doppio tasso di drop oggetti".</li>
+        <li><strong>Duty Officer:</strong> assegnato a un edificio specifico (Stalle, Accampamento Arcieri, Caserma, Officina, Ospedale, Rally Spot, Accademia, Fabbrica delle Trappole, Keep) per potenziarne passivamente la resa.</li>
+        <li><strong>Sindaco di Città Subordinata:</strong> posizionato in una Città Subordinata conquistata, dove le sue skill di <em>debuff</em> indeboliscono chi attacca quella città (la forza del debuff non dipende dalle statistiche del Generale, quindi va bene anche un Generale poco sviluppato).</li>
+        <li><strong>Generale da raccolta:</strong> potenzia velocità/capacità di raccolta per una risorsa specifica.</li>
       </ul>
 
-      <h2>Progression systems</h2>
+      <h2>Sistemi di progressione</h2>
       <ul>
-        <li><strong>Level/Enhance:</strong> standard leveling with experience items.</li>
-        <li><strong>Specialties:</strong> unlock at General level 25 (Gold Generals get 4 specialty slots, Purple/lower rarities fewer); leveled with Runestones and gems, and each raises a specific combat/utility stat.</li>
-        <li><strong>Skill Books:</strong> each General can equip up to 4 skill books (levels 1-4), drawn from four categories — Military, Development, Subordinate City, and Enemy Debuff — letting you customize a General's role beyond its default kit.</li>
-        <li><strong>Ascending:</strong> from level 5-star, certain Generals can be "Ascended" up to 10 stars using <strong>Blood of Ares</strong> and General Fragments, unlocking major stat jumps.</li>
+        <li><strong>Livello/Potenziamento:</strong> livellamento standard con oggetti esperienza.</li>
+        <li><strong>Specialità:</strong> si sbloccano al livello 25 del Generale (i Generali Oro ottengono 4 slot specialità, le rarità Viola/inferiori ne hanno meno); si potenziano con Runestone e gemme, e ognuna aumenta una statistica specifica di combattimento/utilità.</li>
+        <li><strong>Skill Book:</strong> ogni Generale può equipaggiare fino a 4 skill book (livelli 1-4), scelti tra quattro categorie — Militare, Sviluppo, Città Subordinata e Debuff Nemico — che permettono di personalizzare il ruolo di un Generale oltre al suo kit di base.</li>
+        <li><strong>Ascensione:</strong> a partire da livello 5 stelle, certi Generali possono essere "ascesi" fino a 10 stelle usando <strong>Sangue di Ares</strong> e Frammenti del Generale, sbloccando grossi salti di statistiche.</li>
       </ul>
 
-      <h2>Pairing Generals</h2>
-      <p>Building a strong account usually means pairing one great primary Attack General per troop type with a Wall/Defense General setup for your city, plus dedicated Duty Officers and Subordinate City mayors — rather than trying to make one General do everything.</p>
+      <h2>Come abbinare i Generali</h2>
+      <p>Costruire un account forte di solito significa abbinare un ottimo Generale d'attacco primario per ogni tipo di truppa a un setup di Generali da mura/difesa per la tua città, più Duty Officer dedicati e sindaci di Città Subordinate — piuttosto che cercare di far fare tutto a un solo Generale.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Note for editors</span>
-        "Best General" lists shift with every game balance patch and new General release — treat any specific ranked list as a snapshot to be refreshed periodically rather than a permanent manual entry. Focus on the <em>systems</em> (roles, specialties, skill books, ascending) rather than a fixed tier list.
+        <span class="box-title">Nota per chi cura i contenuti</span>
+        Le classifiche "miglior Generale" cambiano a ogni patch di bilanciamento e con ogni nuovo Generale rilasciato — considera qualsiasi classifica specifica come una fotografia da aggiornare periodicamente, non come una voce di manuale permanente. Concentra l'attenzione sui <em>sistemi</em> (ruoli, specialità, skill book, ascensione) più che su una tier list fissa.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Develop your administrative/economic Generals first, since they speed up economy and research: they pay off every day.</li>
-        <li>Don't spend fragments randomly: concentrate them on the Generals you'll actually use in PvP, monster hunting, or as a key Duty Officer.</li>
-        <li>Use weak/undeveloped Generals as Subordinate City mayors instead of leaving them unused.</li>
+        <li>Sviluppa prima i Generali amministrativi/economici che accelerano economia e ricerca: rendono ogni giorno.</li>
+        <li>Non spendere frammenti a caso: concentrali sui Generali che userai davvero in PvP, caccia ai mostri o come Duty Officer chiave.</li>
+        <li>Usa i Generali scarsi/non sviluppati come sindaci di Città Subordinata invece di lasciarli inutilizzati.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Generales</h1>
       <div class="hazard"></div>

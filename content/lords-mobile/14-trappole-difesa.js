@@ -1,52 +1,52 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 14 Traps & city defense.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Traps & city defense</h1>
+  it: `
+      <h1>Trappole e difesa della città</h1>
       <div class="hazard"></div>
-      <p class="lead">Walls, traps, Garrison, Reinforcement, Shield and Shelter: how to protect your city, and how trap accounts work.</p>
+      <p class="lead">Mura, trappole, Garrison, Reinforcement, Scudo e Shelter: come proteggere la tua città e come funzionano gli account trappola.</p>
 
-      <h2>Walls and traps</h2>
-      <p><strong>Traps are built onto the Castle Wall.</strong> Upgrading the Wall increases its HP, repair rate, and maximum trap capacity. While the Wall holds, it absorbs hits and traps deal passive damage to attackers — the longer it holds, the more cumulative trap damage attackers take.</p>
+      <h2>Mura e trappole</h2>
+      <p><strong>Le trappole si costruiscono sulle Mura del Castello.</strong> Potenziare le Mura ne aumenta HP, velocità di riparazione e capacità massima di trappole. Finché le Mura reggono, assorbono i colpi e le trappole infliggono danno passivo agli attaccanti — più a lungo reggono, più danno cumulativo da trappole subiscono gli attaccanti.</p>
 
-      <h2>Garrison vs. Reinforcement: the difference that matters</h2>
+      <h2>Garrison e Reinforcement: la differenza che conta</h2>
       <ul>
-        <li><strong>Garrison:</strong> sending your own troops to defend a guildmate's castle. Invaders must fight through Garrison troops first — but these troops do <strong>not</strong> benefit from the host's Wall/Traps.</li>
-        <li><strong>Reinforcement:</strong> placing your troops <em>inside</em> a guildmate's defenses — these troops <strong>do</strong> benefit from the host's Wall, Traps, and buffs.</li>
+        <li><strong>Garrison (Guarnigione):</strong> mandare le tue truppe a difendere il castello di un compagno di gilda. Gli invasori devono prima combattere contro le truppe in Garrison — ma queste truppe <strong>non</strong> beneficiano delle Mura/Trappole dell'ospite.</li>
+        <li><strong>Reinforcement (Rinforzo):</strong> posizionare le tue truppe <em>dentro</em> le difese di un compagno di gilda — queste truppe <strong>beneficiano</strong> delle Mura, delle Trappole e dei bonus dell'ospite.</li>
       </ul>
 
-      <h2>Protection options</h2>
+      <h2>Opzioni di protezione</h2>
       <ul>
-        <li>A <strong>Shield</strong> fully protects your city from attack (costly to run continuously).</li>
-        <li>A <strong>Shelter</strong> is a free mechanic to tuck troops safely away without a shield.</li>
-        <li><strong>Watchtower</strong> at Level 25 unlocks "Fortify," reducing attacking troops' ATK by 10%.</li>
-        <li>Traps themselves have tiers (roughly T1-T4) matching the troop-tier destroy-point values used in KvK scoring.</li>
+        <li>Uno <strong>Scudo (Shield)</strong> protegge completamente la tua città dagli attacchi (costoso da mantenere attivo a lungo).</li>
+        <li>Un <strong>Rifugio (Shelter)</strong> è un meccanismo gratuito per mettere al sicuro le truppe senza uno scudo.</li>
+        <li>La <strong>Torre di guardia</strong> al livello 25 sblocca "Fortify", che riduce del 10% l'ATK delle truppe attaccanti.</li>
+        <li>Anche le trappole hanno tier (all'incirca T1-T4) che corrispondono ai valori punteggio di distruzione trappola usati nel KvK.</li>
       </ul>
 
-      <p class="sentinel-hint">When your city gets attacked or scouted, the game fires an immediate notification — <strong>Sentinel</strong> can turn it into a real alarm that wakes you up even at night: set keywords like <code>attack</code> or <code>scout</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Quando la tua città viene attaccata o rilevata da uno scout, il gioco manda una notifica immediata — <strong>Sentinel</strong> può trasformarla in un allarme reale che ti sveglia anche di notte: imposta parole come <code>attack</code> o <code>scout</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Trap accounts (advanced archetype)</h2>
-      <p>A well-known community strategy: build an account that looks weak (low visible Might, minimal visible offense) while secretly maximizing trap capacity and Wall HP — baiting overconfident attackers into catastrophic troop losses.</p>
+      <h2>Account trappola (archetipo avanzato)</h2>
+      <p>Una strategia ben nota nella community: costruire un account che appare debole (Might visibile basso, offensiva minima visibile) mentre in segreto massimizza la capacità di trappole e gli HP delle Mura — attirando attaccanti troppo sicuri di sé verso perdite catastrofiche di truppe.</p>
 
       <div class="box box-adv">
-        <span class="box-title">For advanced players</span>
-        Rough trap-conversion ratios cited by trap-account guides: 1 T4 troop ≈ 1.5 T3 ≈ 2.25 T2 ≈ 4.5 T1 (verify current ratios in-game, as these shift with balance updates).
+        <span class="box-title">Per giocatori avanzati</span>
+        Rapporti approssimativi di conversione trappola citati dalle guide sugli account trappola: 1 truppa T4 ≈ 1,5 T3 ≈ 2,25 T2 ≈ 4,5 T1 (verifica sempre i rapporti attuali in gioco, dato che cambiano con gli aggiornamenti di bilanciamento).
       </div>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Don't assume Shield = safety net for everything. It protects against direct attacks but doesn't help troops caught out gathering — plan troop deployment separately from your Shield timing.
+        <span class="box-title">Errore da evitare</span>
+        Non dare per scontato che lo Scudo sia una rete di sicurezza per tutto. Protegge dagli attacchi diretti ma non aiuta le truppe colte fuori a raccogliere: pianifica lo schieramento delle truppe separatamente dai tempi dello Scudo.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never leave troops out uncovered when your Shield is about to expire.</li>
-        <li>If you're aiming for a trap profile, avoid showing off high visible Might: it would spoil the bait.</li>
-        <li>Repairing damaged traps costs less than rebuilding from scratch: don't put it off.</li>
+        <li>Non lasciare mai le truppe fuori senza copertura quando lo Scudo sta per scadere.</li>
+        <li>Se punti a un profilo da trappola, evita di mostrare Might elevato in modo visibile: rovinerebbe l'esca.</li>
+        <li>Riparare le trappole appena danneggiate costa meno che ricostruirle da zero: non rimandare.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Trampas y defensa de la ciudad</h1>
       <div class="hazard"></div>

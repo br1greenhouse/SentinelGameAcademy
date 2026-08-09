@@ -1,47 +1,47 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 13 Server & Alliance Events.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Server & alliance events</h1>
+  it: `
+      <h1>Eventi di server e di alleanza</h1>
       <div class="hazard"></div>
 
-      <h2>Capitol Event</h2>
-      <p>Alliances compete to capture and hold the central <strong>Capitol</strong> building. Win condition: be the first alliance to accumulate <strong>4 total hours</strong> holding the Capitol, or hold the most cumulative time when the event ends. Surrounding the Capitol is <strong>Contaminated Land</strong>, which disables radar, shields and world-exploration activity for all players in the zone — raising the stakes of any engagement nearby. Holding the Capitol grants a significant server-wide buff to the controlling alliance's members.</p>
+      <h2>Evento Capitol</h2>
+      <p>Le alleanze competono per catturare e mantenere l'edificio centrale <strong>Capitol</strong>. Condizione di vittoria: essere la prima alleanza ad accumulare <strong>4 ore totali</strong> di controllo del Capitol, oppure detenere il tempo cumulativo più alto alla fine dell'evento. Attorno al Capitol si trova il <strong>Terreno Contaminato</strong>, che disabilita radar, scudi e attività di esplorazione della mappa per tutti i giocatori nella zona — alzando la posta di qualsiasi scontro nelle vicinanze. Mantenere il Capitol garantisce un bonus significativo a livello di server per i membri dell'alleanza che lo controlla.</p>
 
       <h2>Rampage Boss</h2>
-      <p>Extremely powerful zombie bosses periodically "awaken" and continuously attack the Capitol, emitting a rampaging aura. Requires the joint effort of many commanders/alliances to defeat; typically tied to the Capitol event window.</p>
+      <p>Boss zombie estremamente potenti si "risvegliano" periodicamente e attaccano continuamente il Capitol, emettendo un'aura di rampage. Richiede lo sforzo congiunto di molti comandanti/alleanze per essere sconfitto; tipicamente legato alla finestra dell'evento Capitol.</p>
 
       <h2>Doomsday</h2>
-      <p>Recurring biweekly event (held every two weeks, on Sundays). The server is invaded by powerful <strong>Doom Walkers</strong>, one spawning roughly every 4 hours during the event window. Rewards are earned for each Doom Walker destroyed, up to <strong>3 kills</strong>, making it a high-value event for both individual and alliance participation.</p>
+      <p>Evento ricorrente bisettimanale (ogni due settimane, di domenica). Il server viene invaso da potenti <strong>Doom Walker</strong>, uno che si genera circa ogni 4 ore durante la finestra dell'evento. Si guadagnano ricompense per ogni Doom Walker distrutto, fino a <strong>3 uccisioni</strong>, rendendolo un evento ad alto valore sia per la partecipazione individuale che di alleanza.</p>
 
       <h2>Bear Hunt</h2>
-      <p>A 30-minute event where alliance members jointly summon and attack a <strong>Raging Bear</strong>. Rewards scale with each participant's individual damage contribution — maximize your personal damage output rather than just tapping in.</p>
+      <p>Un evento di 30 minuti in cui i membri dell'alleanza evocano e attaccano insieme un <strong>Orso Furioso</strong>. Le ricompense scalano con il danno individuale di ciascun partecipante — massimizza il tuo danno personale invece di limitarti a partecipare.</p>
 
-      <h2>Fishing (Season 6)</h2>
-      <p>Seasonal activity with fishing grounds, bait mechanics and catch tiers. Random encounter: the <strong>Giant Crocodile</strong> can spawn from any catch; defeating it requires multiple coordinated rallies within roughly a 1-hour window and rewards <strong>Stranded Fish</strong> for all participants who contribute.</p>
+      <h2>Fishing (Stagione 6)</h2>
+      <p>Attività stagionale con zone di pesca, meccaniche di esca e livelli di cattura. Incontro casuale: il <strong>Coccodrillo Gigante</strong> può comparire da qualsiasi cattura; sconfiggerlo richiede più rally coordinati entro circa una finestra di 1 ora e premia con <strong>Pesce Arenato</strong> tutti i partecipanti che contribuiscono.</p>
 
       <h2>Wanted / Big Boss Event</h2>
-      <p>A boss-damage event where players test different hero-squad setups to find their highest possible single-hit or cumulative damage output. Commonly recommended test heroes: <strong>Marshall</strong> (team-wide attack/crit buff) and <strong>Mason</strong> (back-row Tank damage vs. monsters). Community tip: don't assume one squad is optimal — actively swap heroes in/out between attempts to find your personal best-damage configuration.</p>
+      <p>Un evento di danno a un boss in cui i giocatori testano diverse configurazioni di squadra per trovare il massimo danno possibile, singolo o cumulativo. Eroi da test comunemente consigliati: <strong>Marshall</strong> (buff attacco/crit dell'intera squadra) e <strong>Mason</strong> (danno Tank in retroguardia contro i mostri). Consiglio della community: non dare per scontato che una squadra sia ottimale — scambia attivamente gli eroi tra un tentativo e l'altro per trovare la tua configurazione a danno massimo personale.</p>
 
-      <h2>Exploration Quest (Campaign)</h2>
-      <p>The game's permanent PvE campaign, accessed via a dedicated "green truck" menu icon. Provides an ongoing, low-pressure source of resources, hero XP and progression rewards outside of timed events.</p>
+      <h2>Campagna di Esplorazione</h2>
+      <p>La campagna PvE permanente del gioco, accessibile tramite un'icona dedicata "camion verde" nel menu. Fornisce una fonte continua e a bassa pressione di risorse, XP eroe e premi di progressione al di fuori degli eventi a tempo.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Bear Hunt and several PvE events deal no real damage to players: they're the ideal opportunity to test aggressive squad compositions with zero risk of permanent troop loss.
+        <span class="box-title">Consiglio Academy</span>
+        Il Bear Hunt e diversi eventi PvE non infliggono danni reali ai giocatori: sono l'occasione ideale per testare composizioni di squadra aggressive senza rischio di perdita permanente delle truppe.
       </div>
 
-      <p class="sentinel-hint">Doomsday, Capitol and Bear Hunt have narrow windows and often start while you're not looking at your phone: set up <strong>Sentinel</strong> on words like <code>doomsday</code>, <code>capitol</code> or <code>event started</code> for a real alarm. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Doomsday, Capitol e Bear Hunt hanno finestre strette e spesso partono mentre non guardi il telefono: imposta <strong>Sentinel</strong> su parole come <code>doomsday</code>, <code>capitol</code> o <code>event started</code> per un allarme reale. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Check the event calendar regularly: many events have narrow windows and fixed recurrence.</li>
-        <li>At Wanted/Big Boss, test multiple squads instead of relying on one fixed composition.</li>
-        <li>Bear Hunt rewards individual damage: participate actively, don't just tap in for a token hit.</li>
+        <li>Controlla il calendario eventi regolarmente: molti eventi hanno finestre strette e ricorrenza fissa.</li>
+        <li>Al Wanted/Big Boss, testa più squadre invece di affidarti a una sola composizione fissa.</li>
+        <li>Bear Hunt premia il danno individuale: partecipa attivamente, non limitarti a un colpo simbolico.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Eventos de servidor y de alianza</h1>
       <div class="hazard"></div>

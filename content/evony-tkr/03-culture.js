@@ -1,38 +1,38 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Cultures</h1>
+  it: `
+      <h1>Culture</h1>
       <div class="hazard"></div>
-      <p class="lead">Choosing a Culture at the start of the game (and being able to change it later) grants a themed set of permanent bonuses.</p>
+      <p class="lead">Scegliere una Cultura all'inizio del gioco (e poterla cambiare più avanti) garantisce un set tematico di bonus permanenti.</p>
 
-      <p>There are seven Cultures: <strong>Europe, China, Japan, Korea, America, Russia and Arabia.</strong></p>
+      <p>Esistono sette Culture: <strong>Europa, Cina, Giappone, Corea, America, Russia e Arabia.</strong></p>
 
-      <h2>The seven Cultures</h2>
+      <h2>Le sette Culture</h2>
       <div class="table-wrap"><table>
-        <tr><th>Culture</th><th>Strengths</th></tr>
-        <tr><td><strong>Europe</strong></td><td>Strong early-to-mid game pick; helps with boss/monster rallies and reduces costs for upgrading expensive buildings later on.</td></tr>
-        <tr><td><strong>China</strong></td><td>Bonuses to resource production and training large batches of troops; a solid generalist/economy pick.</td></tr>
-        <tr><td><strong>Japan</strong></td><td>Best suited to late-game, attack-heavy Keeps and bulk-crafting expensive equipment.</td></tr>
-        <tr><td><strong>Korea</strong></td><td>Strong mid-to-late game growth culture, particularly good for ranged-troop-focused marches.</td></tr>
-        <tr><td><strong>America</strong></td><td>Boosts gold production and research speed for expensive tech — a strong all-around pick, especially valuable because gold gates almost everything (training, research, construction).</td></tr>
-        <tr><td><strong>Russia</strong></td><td>Best for late-game, defense-heavy Keeps; good for bulk trap production and fortification.</td></tr>
-        <tr><td><strong>Arabia</strong></td><td>Good for bulk tribute/gem-related activities and for healing large numbers of expensive wounded troops cheaply.</td></tr>
+        <tr><th>Cultura</th><th>Punti di forza</th></tr>
+        <tr><td><strong>Europa</strong></td><td>Ottima scelta early-mid game; aiuta nei rally contro boss/mostri e riduce i costi per potenziare gli edifici più costosi più avanti.</td></tr>
+        <tr><td><strong>Cina</strong></td><td>Bonus alla produzione di risorse e all'addestramento di grandi quantità di truppe; una scelta generalista/economica solida.</td></tr>
+        <tr><td><strong>Giappone</strong></td><td>Adatta soprattutto al late game, ai Keep orientati all'attacco e al crafting massivo di equipaggiamento costoso.</td></tr>
+        <tr><td><strong>Corea</strong></td><td>Cultura di crescita forte nel mid-late game, particolarmente utile per le marce basate su truppe a distanza.</td></tr>
+        <tr><td><strong>America</strong></td><td>Aumenta produzione di oro e velocità di ricerca per le tecnologie costose — una scelta forte e generalista, particolarmente preziosa perché l'oro condiziona quasi tutto (addestramento, ricerca, costruzione).</td></tr>
+        <tr><td><strong>Russia</strong></td><td>La migliore per Keep late-game orientati alla difesa; ottima per la produzione massiva di trappole e la fortificazione.</td></tr>
+        <tr><td><strong>Arabia</strong></td><td>Buona per attività massive di tributo/gemme e per curare a basso costo grandi quantità di truppe ferite costose.</td></tr>
       </table></div>
 
-      <h2>Changing Culture</h2>
-      <p>Every Monarch gets one free permanent culture change. After that, permanent changes cost gems (historically around 2000), and there are also temporary culture-change items used to briefly switch culture for a specific event or action, then switch back.</p>
+      <h2>Cambiare Cultura</h2>
+      <p>Ogni Monarca ha diritto a un cambio permanente di Cultura gratuito. Dopo quello, i cambi permanenti costano gemme (storicamente circa 2000), ed esistono anche oggetti di cambio temporaneo per passare brevemente a un'altra Cultura per un'azione o un evento specifico, per poi tornare indietro.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Tip</span>
-        New/F2P players are often steered toward <strong>America</strong> (gold + research) or <strong>China</strong> (resources + troop training) as safe general-purpose starting cultures; switch to a specialized culture (Japan/Russia) once your build (attack vs. defense) is clear.
+        <span class="box-title">Consiglio</span>
+        I nuovi giocatori/F2P vengono spesso indirizzati verso <strong>America</strong> (oro + ricerca) o <strong>Cina</strong> (risorse + addestramento truppe) come Culture generaliste sicure per iniziare; passa a una Cultura specializzata (Giappone/Russia) una volta che il tuo build (attacco vs. difesa) è chiaro.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't panic over your first pick: the first change is free.</li>
-        <li>Choose based on the role you picture for your account (attack, defense, economy), not just the "coolest name".</li>
-        <li>Put off picking a specialized culture until your build is clearer.</li>
+        <li>Non farti prendere dal panico sulla prima scelta: il primo cambio è gratuito.</li>
+        <li>Scegli in base al ruolo che immagini per il tuo account (attacco, difesa, economia), non solo per il "nome più bello".</li>
+        <li>Rimanda la scelta di una Cultura specializzata a quando avrai un build più chiaro in testa.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Culturas</h1>
       <div class="hazard"></div>

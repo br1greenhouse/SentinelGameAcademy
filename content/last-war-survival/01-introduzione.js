@@ -1,53 +1,53 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 01 Game Overview.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Introduction & game overview</h1>
+  it: `
+      <h1>Introduzione al gioco</h1>
       <div class="hazard"></div>
 
-      <h2>What Last War: Survival is</h2>
-      <p><strong>Last War: Survival</strong> is a mobile base-building strategy game set in a post-apocalyptic world ravaged by a global zombie outbreak. You play a Commander who builds and defends a base, recruits Heroes (Commanders/survivors) to lead your troops, trains an army, and forms alliances to compete for territory and resources against both zombies (PvE) and rival players (PvP).</p>
-      <p><strong>The story:</strong> a scientist named <strong>Noah</strong> creates a virus that turns humans into an organized zombie force, the <strong>Doom Legion</strong>. A key antagonist, the "Lady in Red," injects herself with an enhanced version of the virus and becomes the <strong>Crimson Queen</strong>, leading the Crimson Legion which controls key territories with an infectious virus that mutates humans into zombies and other infected creatures.</p>
+      <h2>Cos'è Last War: Survival</h2>
+      <p><strong>Last War: Survival</strong> è un gioco strategico mobile di costruzione base ambientato in un mondo post-apocalittico devastato da un'epidemia zombie globale. Vesti i panni di un Comandante che costruisce e difende una base, recluta Eroi (Comandanti/sopravvissuti) per guidare le proprie truppe, addestra un esercito e stringe alleanze per contendersi territorio e risorse sia contro gli zombie (PvE) sia contro gli altri giocatori (PvP).</p>
+      <p><strong>La trama:</strong> uno scienziato di nome <strong>Noah</strong> crea un virus che trasforma gli esseri umani in una forza zombie organizzata, la <strong>Legione della Perdizione</strong>. Un'antagonista chiave, la "Dama in Rosso", si inietta una versione potenziata del virus e diventa la <strong>Regina Cremisi</strong>, alla guida della Legione Cremisi che controlla territori chiave con un virus infettivo che muta gli umani in zombie e altre creature infette.</p>
 
-      <h2>The story seasons</h2>
-      <p>The game world evolves through numbered seasons, each with its own antagonist, map theme and exclusive mechanics:</p>
+      <h2>Le stagioni della storia</h2>
+      <p>Il mondo di gioco evolve attraverso stagioni numerate, ciascuna con un proprio antagonista, tema di mappa e meccaniche esclusive:</p>
       <div class="table-wrap"><table>
-        <tr><th>Season</th><th>Theme</th></tr>
-        <tr><td>Season 1 — The Crimson Plague</td><td>Aftermath of the Crimson Queen's rise; the Crimson Legion controls key territories.</td></tr>
-        <tr><td>Season 2 — Polar Storm</td><td>The story relocates to a formerly industrial northern region reduced to an icy wasteland; antagonist: Emperor Boreas, a former hero turned tyrant. Introduces a Temperature system and the Rare Soil resource.</td></tr>
-        <tr><td>Season 5 — Wild West</td><td>An 8-week arc built around alliance influence points and individual achievements; introduces the profession system (see Chapter 15).</td></tr>
-        <tr><td>Season 6 (current, mid-2026)</td><td>Introduces the <strong>Hero Awakening</strong> system (see Chapter 6) and continues the profession/skill-tree structure.</td></tr>
+        <tr><th>Stagione</th><th>Tema</th></tr>
+        <tr><td>Stagione 1 — La Piaga Cremisi</td><td>Conseguenze dell'ascesa della Regina Cremisi; la Legione Cremisi controlla i territori chiave.</td></tr>
+        <tr><td>Stagione 2 — Tempesta Polare</td><td>La storia si sposta in una regione settentrionale un tempo industriale, ridotta a landa ghiacciata; antagonista: l'Imperatore Boreas, un ex eroe divenuto tiranno. Introduce un sistema di Temperatura e la risorsa Terreno Raro.</td></tr>
+        <tr><td>Stagione 5 — Wild West</td><td>Arco di 8 settimane costruito su punti d'influenza di alleanza e obiettivi individuali; introduce il sistema delle professioni (vedi capitolo 15).</td></tr>
+        <tr><td>Stagione 6 (attuale, metà 2026)</td><td>Introduce il sistema dei <strong>Risvegli Eroe</strong> (vedi capitolo 6) e prosegue la struttura di professioni/albero abilità.</td></tr>
       </table></div>
 
-      <h2>Core gameplay pillars</h2>
+      <h2>I pilastri del gioco</h2>
       <ul>
-        <li>Base building & upgrading (progression gated by Headquarters level).</li>
-        <li>Resource management (Food, Iron/Steel, Gold/Coins, Gems/Diamonds).</li>
-        <li>Troop training across 3 counter-classes and up to 11 tiers.</li>
-        <li>Hero recruitment, leveling, gear and squad building.</li>
-        <li>Research tree.</li>
-        <li>Alliance cooperation (territory, rallies, alliance wars).</li>
-        <li>Recurring events (Arms Race, Capitol, Doomsday, Bear Hunt, Fishing, Wanted/Boss).</li>
-        <li>PvP (world map skirmishes, alliance war, rallies) and PvE (zombie waves, monster hunts, exploration campaign).</li>
+        <li>Costruzione e potenziamento della base (progressione vincolata al livello del Quartier Generale).</li>
+        <li>Gestione delle risorse (Cibo, Ferro/Acciaio, Oro/Monete, Gemme/Diamanti).</li>
+        <li>Addestramento truppe su 3 classi di contro e fino a 11 tier.</li>
+        <li>Reclutamento eroi, livellamento, equip e composizione di squadre.</li>
+        <li>Albero della ricerca.</li>
+        <li>Cooperazione di alleanza (territorio, rally, guerre di alleanza).</li>
+        <li>Eventi ricorrenti (Arms Race, Capitol, Doomsday, Bear Hunt, Fishing, Wanted/Boss).</li>
+        <li>PvP (scaramucce sulla mappa, guerra di alleanza, rally) e PvE (ondate zombie, caccia ai mostri, campagna di esplorazione).</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Treat Headquarters, Barracks and your alliance as a trio to grow together from day one: a base that only pushes Headquarters while staying without an active alliance ends up farmed within the first 10 days, as you'll see in the next chapter.
+        <span class="box-title">Consiglio Academy</span>
+        Tratta Quartier Generale, Caserme e alleanza come un trio da far crescere insieme fin dal primo giorno: una base che spinge solo il Quartier Generale ma resta senza alleanza attiva finisce saccheggiata nei primi 10 giorni, come vedrai nel prossimo capitolo.
       </div>
 
-      <h2>A note on how current this information is</h2>
-      <p>Last War: Survival updates often and hero tier lists shift with every balance patch: some names, percentages and costs cited in this guide should be treated as a mid-2026 snapshot, to be re-verified against the game or community reference sites if in doubt.</p>
+      <h2>Una nota sull'attualità delle informazioni</h2>
+      <p>Last War: Survival si aggiorna spesso e le classifiche eroi cambiano con ogni patch di bilanciamento: alcuni nomi, percentuali e costi citati in questa guida vanno considerati uno scatto fotografico di metà 2026, da riverificare sul gioco o sui siti di riferimento della community in caso di dubbio.</p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Complete every guided tutorial quest: they're the fastest source of resources and XP in the early days.</li>
-        <li>Join an alliance as soon as possible: playing solo is the most common and costly early mistake.</li>
-        <li>Don't get distracted by secondary buildings until Headquarters and Barracks are on par.</li>
+        <li>Completa tutte le missioni guidate del tutorial: sono la fonte più veloce di risorse ed esperienza nei primi giorni.</li>
+        <li>Entra in un'alleanza il prima possibile: giocare da soli è l'errore più comune e più costoso agli inizi.</li>
+        <li>Non distrarti con edifici secondari finché Quartier Generale e Caserme non sono alla pari.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Introducción y visión general del juego</h1>
       <div class="hazard"></div>

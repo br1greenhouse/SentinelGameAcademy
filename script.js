@@ -45,8 +45,7 @@
   }
   function gi(g, field) { return pick(g.i18n, field); }
   function chField(c, f) {
-    if (LANG !== "it" && c[LANG] && c[LANG][f]) return c[LANG][f];
-    if (LANG !== "it" && c.en && c.en[f]) return c.en[f];
+    if (LANG !== "en" && c[LANG] && c[LANG][f]) return c[LANG][f];
     return c[f];
   }
   function setLang(l) {
@@ -180,29 +179,28 @@
   }
 
   /* ---------- Contenuti editoriali per lingua (PAGE_I18N) ----------
-     Applica le traduzioni PRIMA di generare TOC/nav. L'italiano è
-     la sorgente inline: si tocca solo quando la lingua non è it. */
+     Applica le traduzioni PRIMA di generare TOC/nav. L'inglese è
+     la sorgente inline: si tocca solo quando la lingua non è en.
+     Se manca la chiave per la lingua richiesta non si fa nulla:
+     l'HTML mostra già l'inglese, che è il fallback desiderato. */
   function applyPageContent() {
-    var requested = LANG, shown = "it", used = null;
-    if (LANG !== "it" && typeof PAGE_I18N !== "undefined") {
-      var data = PAGE_I18N[LANG] || PAGE_I18N.en;
-      used = PAGE_I18N[LANG] ? LANG : (PAGE_I18N.en ? "en" : null);
-      if (data && used) {
-        shown = used;
-        if (typeof data === "string") {
-          var art = document.querySelector("main article");
-          if (art) art.innerHTML = data;
-        } else {
-          Object.keys(data).forEach(function (id) {
-            var el = q(id);
-            if (el) el.innerHTML = data[id];
-          });
-        }
+    var requested = LANG, shown = "en";
+    if (LANG !== "en" && typeof PAGE_I18N !== "undefined" && PAGE_I18N[LANG]) {
+      shown = LANG;
+      var data = PAGE_I18N[LANG];
+      if (typeof data === "string") {
+        var art = document.querySelector("main article");
+        if (art) art.innerHTML = data;
+      } else {
+        Object.keys(data).forEach(function (id) {
+          var el = q(id);
+          if (el) el.innerHTML = data[id];
+        });
       }
     }
     // Avviso quando la lingua richiesta non è quella mostrata
     var hasEditorial = (typeof PAGE_I18N !== "undefined") || IS_CHAPTER;
-    if (requested !== "it" && shown !== requested && hasEditorial) {
+    if (requested !== "en" && shown !== requested && hasEditorial) {
       var mainEl = document.querySelector("main.content");
       if (mainEl) {
         var note = document.createElement("div");
@@ -239,7 +237,7 @@
     if (GAME.chapters && GAME.chapters.length) {
       chaptersHost.innerHTML = GAME.chapters.map(function (c) {
         return '<a class="card" href="' + chapterUrl(GAME.id, c.file) + '">' +
-               '<span class="sez">Sez. ' + c.num + '</span>' +
+               '<span class="sez">' + esc(t("chapterAbbr")) + ' ' + c.num + '</span>' +
                '<span class="c-title">' + esc(chField(c, "title")) + '</span>' +
                '<p class="c-desc">' + esc(chField(c, "desc")) + '</p></a>';
       }).join("");
@@ -309,7 +307,7 @@
     (g.chapters || []).forEach(function (c) {
       INDEX.push({
         gnum: c.num, title: chField(c, "title"), game: g.name, desc: chField(c, "desc"),
-        hay: (g.name + " " + c.title + " " + (c.en ? c.en.title : "") + " " + c.desc + " " + c.keywords).toLowerCase(),
+        hay: (g.name + " " + c.title + " " + (c.it ? c.it.title : "") + " " + c.desc + " " + c.keywords).toLowerCase(),
         url: chapterUrl(g.id, c.file)
       });
     });
@@ -346,7 +344,7 @@
     if (IS_CHAPTER) {
       var cur = (GAME.chapters || []).find(function (c) { return c.file === FILE; });
       crumb += '<a href="' + gameHub(GAME.id) + '">' + esc(GAME.name) + '</a>';
-      if (cur) crumb += '<span class="sep">/</span>Sez. ' + cur.num + ' ' + esc(chField(cur, "title"));
+      if (cur) crumb += '<span class="sep">/</span>' + esc(t("chapterAbbr")) + ' ' + cur.num + ' ' + esc(chField(cur, "title"));
     } else {
       crumb += esc(GAME.name);
     }

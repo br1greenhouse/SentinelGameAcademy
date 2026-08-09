@@ -1,41 +1,41 @@
 /* Contenuto tradotto del capitolo — State of Survival / 01 Introduction.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Introduction & game overview</h1>
+  it: `
+      <h1>Introduzione al gioco</h1>
       <div class="hazard"></div>
-      <p class="lead">What State of Survival is, how this guide is organized, and the core pillars everything else builds on.</p>
+      <p class="lead">Cos'è State of Survival, come è organizzata questa guida e quali sono i pilastri su cui si basa tutto il resto.</p>
 
-      <h2>What State of Survival is</h2>
-      <p><strong>State of Survival</strong> is a mobile base-building strategy game set during a zombie apocalypse, developed by FunPlus/KingsGroup. You rebuild a settlement, train troops, recruit and develop heroes, research technology, and cooperate (or fight) with other players through alliances, while fending off both the "Infected" (PvE zombie content) and rival players (PvP).</p>
+      <h2>Cos'è State of Survival</h2>
+      <p><strong>State of Survival</strong> è uno strategico mobile di base building ambientato durante un'apocalisse zombie, sviluppato da FunPlus/KingsGroup. Ricostruisci un insediamento, addestri truppe, recluti e sviluppi eroi, ricerchi tecnologie e collabori (o combatti) con altri giocatori tramite le alleanze, mentre affronti sia gli "Infetti" (contenuto PvE zombie) sia i giocatori rivali (PvP).</p>
 
-      <h2>Core pillars</h2>
+      <h2>I pilastri del gioco</h2>
       <ul>
-        <li><strong>Base building</strong> around a central <strong>Headquarters (HQ)</strong>, which caps the level of every other building.</li>
-        <li><strong>Resource management</strong>: Food, Wood, Metal and Gas, plus the premium currency <strong>Biocaps</strong>.</li>
-        <li><strong>Troops</strong>: three types (Infantry, Rider, Hunter) trained in dedicated buildings, upgraded through tiers (T1 to T12+).</li>
-        <li><strong>Heroes</strong>: collectible characters that lead marches, boost troops, and fight directly in the PvE "Explorer Trail" mode.</li>
-        <li><strong>Alliances</strong>: cooperative guilds that unlock shared tech, defense, and access to large-scale PvP events.</li>
-        <li><strong>Events</strong>: a dense, rotating calendar of PvE and PvP competitions (Survival of the Fittest, Capital Clash, State vs State, Reservoir Raid, Doomsday Open and more).</li>
+        <li><strong>Costruzione della base</strong> attorno a un <strong>Quartier Generale (HQ)</strong> centrale, che vincola il livello di ogni altro edificio.</li>
+        <li><strong>Gestione delle risorse</strong>: Food, Wood, Metal e Gas, più la valuta premium <strong>Biocaps</strong>.</li>
+        <li><strong>Truppe</strong>: tre tipi (Infanteria, Rider, Hunter) addestrate in edifici dedicati, potenziate attraverso tier (da T1 a T12+).</li>
+        <li><strong>Eroi</strong>: personaggi collezionabili che guidano le marce, potenziano le truppe e combattono direttamente nella modalità PvE "Explorer Trail".</li>
+        <li><strong>Alleanze</strong>: gilde cooperative che sbloccano tecnologia condivisa, difesa e accesso a eventi PvP su larga scala.</li>
+        <li><strong>Eventi</strong>: un calendario denso e ricorrente di competizioni PvE e PvP (Survival of the Fittest, Capital Clash, State vs State, Reservoir Raid, Doomsday Open e altri).</li>
       </ul>
 
-      <h2>How to use this guide</h2>
-      <p>Chapters follow the order you'll likely encounter these systems: base and economy first, then research and Chief progression, then heroes and troops, and finally alliance, events and PvP. The last chapters are quick-reference: F2P strategy, a mistakes checklist, glossary and FAQ.</p>
+      <h2>Come usare questa guida</h2>
+      <p>I capitoli seguono l'ordine in cui probabilmente incontrerai i sistemi di gioco: prima base ed economia, poi ricerca e progressione del Capo, poi eroi e truppe, infine alleanza, eventi e PvP. Gli ultimi capitoli sono di riferimento rapido: strategia F2P, checklist degli errori, glossario e FAQ.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        This guide is written as a general-purpose reference, adaptable to any alliance: wherever the text says "alliance," mentally swap in your own.
+        <span class="box-title">Consiglio Academy</span>
+        Questa guida è scritta come riferimento generico, adattabile a qualsiasi alleanza: dove il testo parla di "alleanza", sostituisci mentalmente il nome della tua.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>The Headquarters gates everything else: always keep it as your top upgrade priority.</li>
-        <li>"SR/SSR" labels don't exist in State of Survival: the real rarity ladder is Rare/Elite, Epic, Legendary, plus the special Resonating Heroes category.</li>
-        <li>Several terms you may know from similar games (Furnace, Embassy, Bank, Explorer Camp...) don't exist here: Chapter 15 (Glossary) clears up any confusion.</li>
+        <li>Il Quartier Generale vincola tutto il resto: tienilo sempre come priorità di potenziamento assoluta.</li>
+        <li>Le sigle "SR/SSR" non esistono in State of Survival: la scala rarità reale è Rare/Elite, Epic, Legendary, più la categoria speciale degli Eroi Risonanti.</li>
+        <li>Diversi termini che senti nominare da altri giochi simili (Furnace, Embassy, Bank, Explorer Camp...) non esistono qui: il capitolo 15 (Glossario) chiarisce ogni possibile confusione.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Introducción y visión general del juego</h1>
       <div class="hazard"></div>

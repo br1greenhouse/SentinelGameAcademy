@@ -1,33 +1,33 @@
 /* Contenuto tradotto del capitolo — Clash of Clans / 12 Clan Capital & Raid Weekends.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Clan Capital & Raid Weekends</h1>
+  it: `
+      <h1>Clan Capital e Raid Weekend</h1>
       <div class="hazard"></div>
-      <p class="lead">The Clan Capital is the game's only truly cooperative mode: you build together and attack together, with rewards going to every participant.</p>
+      <p class="lead">Il Clan Capital è l'unica modalità davvero cooperativa del gioco: si costruisce insieme e si attacca insieme, con ricompense che vanno a tutti i partecipanti.</p>
 
-      <h2>Overview</h2>
-      <p>Clan Capital is a clan-wide cooperative mode unlocked once a clan reaches <strong>Clan Level 2</strong> (individual players need <strong>Town Hall 6+</strong> to participate). The whole clan repairs and upgrades a shared base — <strong>Capital Peak</strong> plus eight surrounding <strong>Districts</strong> — using a currency called <strong>Capital Gold</strong>, earned mainly through Raid Weekends and passively through the <strong>Forge</strong> (a Home Village building that converts Home Village or Builder Base resources into Capital Gold over a fixed 3-day crafting time).</p>
+      <h2>Panoramica</h2>
+      <p>Il Clan Capital è una modalità cooperativa a livello di clan sbloccata quando il clan raggiunge il <strong>Livello Clan 2</strong> (i singoli giocatori devono avere <strong>Municipio 6+</strong> per partecipare). Tutto il clan ripara e potenzia una base condivisa — il <strong>Capital Peak</strong> più otto <strong>Distretti</strong> collegati — usando una valuta chiamata <strong>Capital Gold</strong>, guadagnata soprattutto durante i Raid Weekend e passivamente tramite la <strong>Forgia</strong> (un edificio dell'Home Village che converte risorse dell'Home Village o della Builder Base in Capital Gold in un tempo di lavorazione fisso di 3 giorni).</p>
 
-      <h2>Capital Hall & Districts</h2>
-      <p>The <strong>Capital Hall</strong> is the central progression gate, currently maxing at <strong>level 10</strong>; reaching level 2 unlocks Raid Weekend participation and gives the Hall its own long-range splash defense. Each Capital Hall level from 2 through 9 unlocks one new District, in order: <strong>Barbarian Camp, Wizard Valley, Balloon Lagoon, Builder's Workshop, Dragon Cliffs, Golem Quarry, Skeleton Park, and Goblin Mines</strong> — the last two the most recent expansion of the district roster. Each District has its own District Hall gating its internal building levels, plus fixed non-editable terrain (rivers, cliffs, bridges) shaping deployment during attacks.</p>
+      <h2>Capital Hall e Distretti</h2>
+      <p>Il <strong>Capital Hall</strong> è il gate di progressione centrale, con un massimo attuale di <strong>livello 10</strong>; raggiungere il livello 2 sblocca la partecipazione ai Raid Weekend e dà alla Hall una propria difesa ad area a lungo raggio. Ogni livello di Capital Hall da 2 a 9 sblocca un nuovo Distretto, in ordine: <strong>Barbarian Camp, Wizard Valley, Balloon Lagoon, Builder's Workshop, Dragon Cliffs, Golem Quarry, Skeleton Park e Goblin Mines</strong> — questi ultimi due aggiunti più di recente e, al momento, l'ultima espansione del roster di distretti. Ogni Distretto ha una propria District Hall che regola i livelli interni degli edifici, più un terreno fisso non modificabile (fiumi, dirupi, ponti) che modella lo schieramento durante gli attacchi.</p>
 
-      <h2>Capital Troops & Spells</h2>
-      <p>Troops and spells are trained per-district and shared clan-wide (an individual's Home Village or Builder Base progress doesn't matter here — the clan's own Barracks/Spell Factory levels do). Current roster highlights: Super Barbarian, Sneaky Archers, Super Giant, Battle Ram, and Minion Horde (Barbarian Camp); Super Wizard (Wizard Valley); Rocket Balloons, Skeleton Barrels, and Flying Fortress (Balloon Lagoon); the Raid Cart siege unit and Super/Power P.E.K.K.A (Builder's Workshop); Hog Raiders and Super Dragon (Dragon Cliffs); Mountain Golem (Golem Quarry); Inferno Dragon (Skeleton Park); and Super Miner plus Mega Sparky (Goblin Mines). Capital spells include Healing, Jump, Lightning, Frost (a Clan-Capital-exclusive slow effect, distinct from the Home Village Freeze), Rage, Graveyard, and Endless Haste.</p>
+      <h2>Truppe e incantesimi del Capital</h2>
+      <p>Truppe e incantesimi si addestrano per distretto e sono condivisi a livello di clan (il progresso di Home Village o Builder Base del singolo non conta qui — contano i livelli di Caserma/Fabbrica Incantesimi del clan stesso). Punti salienti del roster attuale: Super Barbaro, Arcieri Furtivi, Super Gigante, Battle Ram e Orda di Minion (Barbarian Camp); Super Mago (Wizard Valley); Palloni Razzo, Barili Scheletro e Fortezza Volante (Balloon Lagoon); il mezzo d'assedio Raid Cart e Super/Power P.E.K.K.A (Builder's Workshop); Hog Raider e Super Drago (Dragon Cliffs); Golem di Montagna (Golem Quarry); Drago Infernale (Skeleton Park); e Super Minatore più Mega Sparky (Goblin Mines). Gli incantesimi del Capital includono Cura, Salto, Fulmine, Frost (un effetto di rallentamento esclusivo del Clan Capital, distinto dal Congelamento dell'Home Village), Furia, Cimitero ed Endless Haste.</p>
 
-      <h2>Raid Weekends</h2>
-      <p>Raid Weekends run weekly, from <strong>Friday 7:00 AM UTC</strong> to <strong>Monday 7:00 AM UTC</strong>. Raiding is one-directional — your clan attacks a matched opponent's Capital without a simultaneous counter-raid — and damage to a district persists between separate attacks on it. Each player gets a baseline of <strong>5 attacks</strong>, with the first successful clear of any district granting <strong>1 bonus attack</strong> (maximum 6 total). Capital Gold is earned per building destroyed and is newly generated, not stolen from the defending clan.</p>
-      <p><strong>Raid Medals</strong> are earned from both offense (districts destroyed, scaled by attacks used and capped per attack) and defense (housing space destroyed by your own clan's district defenses, capped separately), pooled and distributed equally to every participating clan member once the weekend ends. Medals can be spent with the <strong>Trader</strong> or used to reinforce your Clan Castle with strong troops.</p>
+      <h2>Raid Weekend</h2>
+      <p>I Raid Weekend si svolgono ogni settimana, dalle <strong>venerdì 7:00 UTC</strong> al <strong>lunedì 7:00 UTC</strong>. Il raid è unidirezionale — il tuo clan attacca il Clan Capital di un avversario abbinato senza un contro-raid simultaneo — e il danno a un distretto persiste tra attacchi separati su di esso. Ogni giocatore ha una base di <strong>5 attacchi</strong>, con la prima ripulitura completa di qualsiasi distretto che garantisce <strong>1 attacco bonus</strong> (massimo 6 totali). Il Capital Gold si guadagna per ogni edificio distrutto ed è generato nuovo, non rubato al clan difensore.</p>
+      <p>Le <strong>Medaglie Raid</strong> si guadagnano sia dall'attacco (distretti distrutti, scalati in base agli attacchi usati e limitati per attacco) sia dalla difesa (spazio alloggio distrutto dalle difese del proprio distretto di clan, limitato separatamente), messe in comune e distribuite in parti uguali a ogni membro partecipante una volta terminato il weekend. Le medaglie si possono spendere con il <strong>Trader</strong> o usare per rinforzare il proprio Castello del Clan con truppe forti.</p>
 
-      <p class="sentinel-hint">Raid Weekend is only open from Friday to Monday: miss it, and the whole clan is left with medals on the table. <strong>Sentinel</strong> can watch for words like <code>raid weekend</code> or <code>capital</code> and alert you with a real alarm as soon as it opens. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Il Raid Weekend è aperto solo da venerdì a lunedì: se te lo perdi, il clan intero rimane con medaglie sul tavolo. <strong>Sentinel</strong> può vigilare parole come <code>raid weekend</code> o <code>capital</code> e avvisarti con un allarme reale non appena si apre. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Use all 6 available attacks every weekend: medals scale directly with attacks used, so partial participation directly costs the whole clan medals. Coordinate in clan chat so a district's finishing blow isn't wasted on overkill once it's already close to destroyed — only the first clear grants the bonus attack.
+        <span class="box-title">Consiglio Academy</span>
+        Usa tutti i 6 attacchi disponibili ogni weekend: le medaglie scalano direttamente con gli attacchi usati, quindi una partecipazione parziale costa medaglie a tutto il clan. Coordinati in chat di clan così il colpo finale di un distretto non viene sprecato per overkill una volta che è già quasi distrutto — solo la prima ripulitura garantisce l'attacco bonus.
       </div>
-`,
+    `,
   es: `
       <h1>Clan Capital y Raid Weekend</h1>
       <div class="hazard"></div>

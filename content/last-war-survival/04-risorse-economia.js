@@ -1,48 +1,48 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 04 Resources & Economy.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Resources & economy</h1>
+  it: `
+      <h1>Risorse ed economia</h1>
       <div class="hazard"></div>
 
-      <h2>Core resources</h2>
+      <h2>Le risorse principali</h2>
       <ul>
-        <li><strong>Food</strong> — consumed by troop upkeep and used in building upgrades.</li>
-        <li><strong>Iron / Steel</strong> — used for building and troop upgrades.</li>
-        <li><strong>Gold / Coins</strong> — the backbone economic resource; needed for nearly every upgrade, troop training step and progression system. Produced passively by the Coin Vault.</li>
-        <li><strong>Gems / Diamonds / Crystals</strong> — the premium currency; used to enhance weapons/gear, buy special chests, activate VIP status and unlock high-tier upgrades. Earned free via daily quests, achievements, gathering, combat and login rewards.</li>
+        <li><strong>Cibo</strong> — consumato dal mantenimento delle truppe e usato negli upgrade degli edifici.</li>
+        <li><strong>Ferro / Acciaio</strong> — usato per upgrade di edifici e truppe.</li>
+        <li><strong>Oro / Monete</strong> — la risorsa economica portante; serve per quasi ogni upgrade, passo di addestramento truppe e sistema di progressione. Prodotto passivamente dal Deposito Monete.</li>
+        <li><strong>Gemme / Diamanti / Cristalli</strong> — la valuta premium; usata per potenziare armi/equip, comprare forzieri speciali, attivare lo stato VIP e sbloccare upgrade di alto livello. Si guadagna gratis tramite missioni giornaliere, obiettivi, raccolta, combattimento e premi di login.</li>
       </ul>
 
-      <h2>Resource protection & management</h2>
+      <h2>Protezione e gestione delle risorse</h2>
       <ul>
-        <li>Upgrade warehouses (Coin Vault, Food and Iron warehouses) to raise the amount of each resource protected from plunder.</li>
-        <li>Keep stockpiles below the protection threshold when offline or during active wars, to avoid being farmed by rival players.</li>
-        <li>Prioritize <strong>Farmland and Iron Mine upgrades</strong> in the early game to secure Food and Iron income before branching into secondary economic buildings.</li>
+        <li>Potenzia i magazzini (Deposito Monete, magazzini Cibo e Ferro) per alzare la quantità di ogni risorsa protetta dal saccheggio.</li>
+        <li>Tieni le scorte sotto la soglia di protezione quando sei offline o durante guerre attive, per non farti saccheggiare da giocatori rivali.</li>
+        <li>Dai priorità agli upgrade di <strong>Terreno agricolo e Miniera di Ferro</strong> nel gioco iniziale, per assicurarti l'entrata di Cibo e Ferro prima di diramarti verso edifici economici secondari.</li>
       </ul>
 
-      <h2>Getting resources</h2>
+      <h2>Come ottenere risorse</h2>
       <ul>
-        <li>Base production buildings (passive income).</li>
-        <li>Sending troops to gather from resource tiles on the world map.</li>
-        <li>Radar Missions, daily quests and achievements.</li>
-        <li>Alliance gifts/helps and alliance shop.</li>
-        <li>Events (Arms Race, Doomsday, Capitol, Bear Hunt, Fishing, etc.).</li>
+        <li>Edifici di produzione base (entrata passiva).</li>
+        <li>Invio di truppe a raccogliere dalle caselle di risorse sulla mappa del mondo.</li>
+        <li>Missioni Radar, missioni giornaliere e obiettivi.</li>
+        <li>Doni/aiuti di alleanza e negozio di alleanza.</li>
+        <li>Eventi (Arms Race, Doomsday, Capitol, Bear Hunt, Fishing, ecc.).</li>
       </ul>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P note</span>
-        Free Gems mostly accumulate through daily quests, achievements and login rewards: as a free-to-play player, aim for VIP progression first (see Chapter 10) before spending them on impulse purchases in the shop.
+        <span class="box-title">Nota F2P</span>
+        Le Gemme gratuite si accumulano soprattutto tramite missioni giornaliere, obiettivi e premi di login: da free to play, punta prima alla progressione VIP (vedi capitolo 10) prima di spenderle in acquisti d'impulso nel negozio.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never leave resources above the warehouse protection threshold, especially offline or during wars.</li>
-        <li>Daily quests are the most reliable income source: never skip them.</li>
-        <li>Helping allies and contributing to alliance research is free and often the game's best return on investment.</li>
+        <li>Non lasciare mai le risorse sopra la soglia protetta del magazzino, specialmente offline o durante guerre.</li>
+        <li>Le missioni giornaliere sono la fonte di reddito più affidabile: non saltarle mai.</li>
+        <li>Aiutare gli alleati e contribuire alla ricerca di alleanza è gratuito e spesso il miglior ritorno sull'investimento del gioco.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Recursos y economía</h1>
       <div class="hazard"></div>

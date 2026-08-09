@@ -1,36 +1,36 @@
 var PAGE_I18N = {
-  en: `
-      <h1>PvP & Battle Mechanics</h1>
+  it: `
+      <h1>PvP e meccaniche di combattimento</h1>
       <div class="hazard"></div>
-      <p class="lead">How a battle really works behind the scenes: counters, range and damage calculation.</p>
+      <p class="lead">Come funziona davvero una battaglia dietro le quinte: contromosse, range e calcolo del danno.</p>
 
-      <h2>The troop counter system</h2>
-      <p>At roughly equal tier/buffs: <strong>Mounted &gt; Ground &gt; Ranged &gt; Mounted</strong>, with Siege generally outranging and countering Ranged, and Ground able to defend against Ranged. Think rock-paper-scissors, then let range and buffs tip the actual outcome.</p>
+      <h2>Il sistema di contromosse</h2>
+      <p>A parità circa di tier/buff: <strong>Cavalleria &gt; Fanteria &gt; A distanza &gt; Cavalleria</strong>, con l'Assedio che generalmente supera in range e contromuove le truppe a distanza, e la Fanteria capace di difendersi dalle truppe a distanza. Pensala come un sasso-carta-forbici, poi lascia che range e buff determinino l'esito reale.</p>
 
-      <h2>Range decides who hits first</h2>
-      <p>Combat plays out behind the scenes in rounds based on range — battle starts roughly two tile-lengths beyond the longest-range unit involved (e.g., ~352 vs. 350-range Ranged troops, ~502 vs. 500-range Siege), so higher-range troops (Siege, then Ranged) get to act before slower/shorter-range troops close the distance.</p>
+      <h2>Il range decide chi colpisce per primo</h2>
+      <p>Il combattimento si svolge dietro le quinte a round basati sul range — la battaglia inizia circa due lunghezze di tile oltre l'unità con il range più lungo coinvolta (es. ~352 contro truppe a distanza con range 350, ~502 contro Assedio con range 500), quindi le truppe con range più alto (Assedio, poi a distanza) agiscono prima delle truppe più lente/a corto raggio che devono avvicinarsi.</p>
 
-      <h2>The core damage concept</h2>
-      <p>Total damage dealt scales with (Attacker's Attack stat × number of attacking troops) minus (Defender's Defense stat × number of defending troops) — buffs (from research, gear, Generals, Dragons) multiply directly into these numbers, so stacking the right buffs matters as much as raw troop count.</p>
+      <h2>Il concetto centrale di danno</h2>
+      <p>Il danno totale inflitto scala con (statistica di Attacco dell'attaccante × numero di truppe attaccanti) meno (statistica di Difesa del difensore × numero di truppe difensori) — i buff (da ricerca, equipaggiamento, Generali, Draghi) si moltiplicano direttamente in questi numeri, quindi accumulare i buff giusti conta quanto il numero grezzo di truppe.</p>
 
-      <h2>The five combat-relevant troop attributes</h2>
-      <p>Attack, Defense, HP, Speed and Range.</p>
+      <h2>Le cinque statistiche di combattimento</h2>
+      <p>Attacco, Difesa, HP, Velocità e Range.</p>
 
       <h2>Layering</h2>
-      <p>Running multiple troop tiers/types together (in an attack march or, especially, in city defense) forces the enemy to burn combat rounds against each layer in turn — a well-layered defense meaningfully outperforms a single-tier stack of the same total troop count.</p>
+      <p>Usare più tier/tipi di truppa insieme (in una marcia d'attacco o, soprattutto, nella difesa della città) costringe il nemico a bruciare round di combattimento contro ogni strato a turno — una difesa ben stratificata supera nettamente uno stack di un solo tier con lo stesso numero totale di truppe.</p>
 
       <div class="box box-adv">
-        <span class="box-title">For advanced players</span>
-        Before any major PvP event, check that your active buffs (research, Generals, Dragons, Monarch Talents) match the role of the march you're about to send: perfect layering with the wrong buffs still underperforms.
+        <span class="box-title">Per giocatori avanzati</span>
+        Prima di ogni grande evento PvP, verifica che i tuoi buff attivi (ricerca, Generali, Draghi, Talenti del Monarca) siano coerenti con il ruolo della marcia che stai per inviare: un layering perfetto con i buff sbagliati rende comunque poco.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't rely on troop count alone: buffs multiply real damage more than you'd expect.</li>
-        <li>Plan your layering before the event, not during the battle.</li>
-        <li>Study your troops' range against the enemy's before engaging.</li>
+        <li>Non affidarti solo al numero di truppe: i buff moltiplicano il danno reale più di quanto pensi.</li>
+        <li>Pianifica il layering prima dell'evento, non durante la battaglia.</li>
+        <li>Studia il range delle tue truppe rispetto a quelle avversarie prima di ingaggiare.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>PvP y mecánicas de combate</h1>
       <div class="hazard"></div>

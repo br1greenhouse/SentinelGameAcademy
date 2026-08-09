@@ -1,38 +1,38 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 11 Legendary commander acquisition.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Legendary commanders: sculptures & keys</h1>
+  it: `
+      <h1>Comandanti Leggendari: sculture e chiavi</h1>
       <div class="hazard"></div>
-      <p class="lead">Where commander sculptures come from and how to invest them without wasting resources.</p>
+      <p class="lead">Da dove arrivano le sculture dei comandanti e come investirle senza sprecarle.</p>
 
-      <p>Commander Sculptures come in the same four rarities as commanders (Legendary/Epic/Elite/Advanced) and two types: <strong>Universal</strong> (usable on any commander of that rarity) and <strong>Specific</strong> (tied to one named commander).</p>
+      <p>Le Commander Sculptures esistono nelle stesse quattro rarità dei comandanti (Legendary/Epic/Elite/Advanced) e in due tipi: <strong>Universali</strong> (utilizzabili su qualsiasi comandante di quella rarità) e <strong>Specifiche</strong> (legate a un comandante nominato).</p>
 
-      <h2>Where sculptures come from</h2>
+      <h2>Da dove arrivano le sculture</h2>
       <ul>
-        <li><strong>Tavern Gold Keys</strong> — open Golden Chests containing Legendary/Epic/Elite commanders and sculptures; you get roughly one free Golden Chest every 2 days, improvable by upgrading the Tavern. Older legendaries rotate into the Gold Key pool once superseded by newer releases.</li>
-        <li><strong>Sovereign/Mythic Keys</strong> — drop only Legendary commanders, including the newest ones not yet in Gold Keys. Obtained via gem bundles or through event quests (barbarian hunting, gathering, troop training); a free one is also given out periodically.</li>
-        <li><strong>VIP daily chest bonus</strong> — VIP 10 grants 1 free legendary sculpture/gold key daily; VIP 12 grants 2/day; VIP 14 grants 3/day.</li>
-        <li><strong>VIP Shop</strong> — roughly 2,000 gems per legendary sculpture, capped around 20/week; guides describe this as an inefficient use of gems compared with events.</li>
-        <li><strong>Events</strong> — Mightiest Governor (chapter 17), Wheel of Fortune, Card King (lets you pick a specific commander's sculpture), Ark of Osiris, and other recurring events regularly offer sculptures as rewards.</li>
+        <li><strong>Chiavi Oro della Taverna</strong> — aprono forzieri dorati contenenti comandanti Legendary/Epic/Elite e sculture; ottieni circa un forziere dorato gratuito ogni 2 giorni, migliorabile potenziando la Taverna. I leggendari più vecchi ruotano nel pool delle chiavi Oro una volta superati da nuove uscite.</li>
+        <li><strong>Chiavi Sovereign/Mythic</strong> — fanno cadere solo comandanti Legendary, inclusi quelli più recenti non ancora presenti nelle chiavi Oro. Si ottengono tramite pacchetti gemme o attraverso missioni evento (caccia ai barbari, raccolta, addestramento truppe); periodicamente ne viene regalata una gratis.</li>
+        <li><strong>Bonus forziere giornaliero VIP</strong> — VIP 10 concede 1 scultura leggendaria/chiave oro gratis al giorno; VIP 12 ne concede 2/giorno; VIP 14 ne concede 3/giorno.</li>
+        <li><strong>Negozio VIP</strong> — circa 2.000 gemme per scultura leggendaria, con un tetto di circa 20/settimana; le guide lo descrivono come un uso inefficiente delle gemme rispetto agli eventi.</li>
+        <li><strong>Eventi</strong> — Mightiest Governor (capitolo 17), Wheel of Fortune, Card King (permette di scegliere la scultura di un comandante specifico), Ark of Osiris, e altri eventi ricorrenti offrono regolarmente sculture come ricompensa.</li>
       </ul>
 
-      <p class="sentinel-hint">The free Tavern chest arrives every 2 days and doesn't wait around: set up <strong>Sentinel</strong> on words like <code>tavern</code> or <code>chest</code> for a real alarm when it's ready, even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Il forziere gratuito della Taverna arriva ogni 2 giorni e non aspetta: imposta <strong>Sentinel</strong> su parole come <code>tavern</code> o <code>chest</code> per un allarme reale quando è pronto, anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Commit sculptures to one commander at a time rather than spreading them thin across many — the goal is unlocking a commander's full skill set (and its Expertise skill) quickly, not owning a wide roster of half-built commanders.
+        <span class="box-title">Priorità</span>
+        Concentra le sculture su un comandante alla volta invece di spargerle su molti — l'obiettivo è sbloccare rapidamente il set completo di skill di un comandante (e la sua skill Expertise), non possedere un roster ampio di comandanti a metà costruiti.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never leave the free Tavern chest unclaimed for too long.</li>
-        <li>Sovereign/Mythic Keys are the only reliable source for the newest legendaries.</li>
-        <li>The VIP Shop is a backup option, not your primary sculpture source.</li>
+        <li>Non lasciare mai il forziere gratuito della Taverna non riscattato per troppo tempo.</li>
+        <li>Le chiavi Sovereign/Mythic sono l'unica fonte affidabile per i leggendari più recenti.</li>
+        <li>Il Negozio VIP è un'opzione di riserva, non la tua fonte primaria di sculture.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Comandantes Legendarios: esculturas y llaves</h1>
       <div class="hazard"></div>

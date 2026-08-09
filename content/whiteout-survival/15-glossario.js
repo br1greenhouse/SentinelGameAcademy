@@ -1,61 +1,61 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 15 Glossary & Quick Reference.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary & quick reference</h1>
+  it: `
+      <h1>Glossario e riferimento rapido</h1>
       <div class="hazard"></div>
 
-      <h2>Glossary</h2>
+      <h2>Glossario</h2>
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td>Furnace</td><td>The central city building, equivalent to a "Town Hall" — gates population, other buildings and troop tiers.</td></tr>
-        <tr><td>FC</td><td>Fire Crystal — both the post-Furnace-30 tier naming (FC1-FC10) and the resource used to fund it.</td></tr>
-        <tr><td>RFC</td><td>Refined Fire Crystal — a further-refined resource needed for later FC tiers and T12 troops.</td></tr>
-        <tr><td>State</td><td>The server a player belongs to; follows its own age-based content unlock calendar.</td></tr>
-        <tr><td>Chief</td><td>The player's own avatar/profile, distinct from any recruited Hero — levels via Chief XP and equips Chief Gear/Charms.</td></tr>
-        <tr><td>Hero</td><td>A named character providing passive city/troop bonuses and active combat skills; distinct rarity/class/sub-class.</td></tr>
-        <tr><td>Exploration Skill</td><td>A hero-only active skill used in hero-vs-hero battles (Exploration tab, Arena, Hero's Journey).</td></tr>
-        <tr><td>Expedition Skill</td><td>A hero skill active only when leading troops (marches, rallies, gathering, state events).</td></tr>
-        <tr><td>Hero Gear</td><td>Equipment tied to an individual hero, crafted with Widgets — distinct from Chief Gear.</td></tr>
-        <tr><td>Chief Gear / Chief Charms</td><td>Equipment worn by the player's own Chief avatar, buffing all troops regardless of hero.</td></tr>
-        <tr><td>T1-T12</td><td>Troop tiers, from basic (T1) to the current top tiers T11 "Helios" and T12 "Exalted."</td></tr>
-        <tr><td>Promotion</td><td>Converting existing lower-tier troops into the current highest-trainable tier.</td></tr>
-        <tr><td>Rally</td><td>Multiple players' marches combined against one powerful target (boss, city, or fortress).</td></tr>
-        <tr><td>Garrison</td><td>Troops (plus ally reinforcements) defending a city under attack.</td></tr>
-        <tr><td>R5 / R4 / R3 / R2 / R1 / R0</td><td>Alliance ranks, from Leader (R5) down to unranked new member (R0).</td></tr>
-        <tr><td>Alliance Tech</td><td>The alliance's shared research tree, funded by member resource donations.</td></tr>
-        <tr><td>SvS</td><td>State vs State — the major cross-state war event.</td></tr>
-        <tr><td>VIP</td><td>A permanent level (from cumulative VIP XP) plus a separate, renewable "active status" needed to receive that level's benefits.</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td>Fornace</td><td>L'edificio centrale della città, equivalente a un "Municipio" — regola popolazione, altri edifici e tier delle truppe.</td></tr>
+        <tr><td>FC</td><td>Cristallo di Fuoco — sia la denominazione dei tier post-Fornace-30 (FC1-FC10) sia la risorsa usata per finanziarli.</td></tr>
+        <tr><td>RFC</td><td>Cristallo di Fuoco Raffinato — una risorsa ulteriormente raffinata necessaria per i tier FC più avanzati e le truppe T12.</td></tr>
+        <tr><td>Stato</td><td>Il server a cui appartiene un giocatore; segue un proprio calendario di sblocchi legato all'età.</td></tr>
+        <tr><td>Capo</td><td>L'avatar/profilo del giocatore stesso, distinto da qualsiasi Eroe reclutato — sale di livello tramite Chief XP ed equipaggia Equip/Amuleti del Capo.</td></tr>
+        <tr><td>Eroe</td><td>Un personaggio con nome proprio che fornisce bonus passivi a città/truppe e abilità attive in combattimento; rarità/classe/sotto-classe distinte.</td></tr>
+        <tr><td>Abilità Esplorazione</td><td>Un'abilità attiva solo-eroe usata in battaglie eroe-contro-eroe (scheda Esplorazione, Arena, Viaggio dell'Eroe).</td></tr>
+        <tr><td>Abilità Spedizione</td><td>Un'abilità eroe attiva solo quando guida truppe (marce, rally, raccolta, eventi di Stato).</td></tr>
+        <tr><td>Equip Eroe</td><td>Equipaggiamento legato a un singolo eroe, creato con i Widget — distinto dall'Equip del Capo.</td></tr>
+        <tr><td>Equip del Capo / Amuleti del Capo</td><td>Equipaggiamento indossato dall'avatar del proprio Capo, che potenzia tutte le truppe indipendentemente dall'eroe.</td></tr>
+        <tr><td>T1-T12</td><td>Tier delle truppe, dal base (T1) agli attuali tier più alti T11 "Helios" e T12 "Exalted".</td></tr>
+        <tr><td>Promozione</td><td>Convertire truppe di tier più basso esistenti nel tier più alto attualmente addestrabile.</td></tr>
+        <tr><td>Rally</td><td>Le marce di più giocatori combinate contro un unico bersaglio potente (boss, città o fortezza).</td></tr>
+        <tr><td>Guarnigione</td><td>Truppe (più rinforzi alleati) che difendono una città sotto attacco.</td></tr>
+        <tr><td>R5 / R4 / R3 / R2 / R1 / R0</td><td>Gradi di alleanza, da Leader (R5) fino a membro nuovo senza grado (R0).</td></tr>
+        <tr><td>Tecnologia di alleanza</td><td>L'albero di ricerca condiviso dell'alleanza, finanziato dalle donazioni di risorse dei membri.</td></tr>
+        <tr><td>SvS</td><td>State vs State — il grande evento di guerra cross-Stato.</td></tr>
+        <tr><td>VIP</td><td>Un livello permanente (da XP VIP cumulativa) più uno "stato attivo" separato e rinnovabile necessario per ricevere i benefici di quel livello.</td></tr>
       </table></div>
 
-      <h2>Quick reference: key unlock levels (Furnace)</h2>
+      <h2>Riferimento rapido: livelli chiave di sblocco (Fornace)</h2>
       <div class="table-wrap"><table>
-        <tr><th>Content</th><th>Unlocks at</th></tr>
-        <tr><td>Alliance panel, Lighthouse</td><td>Furnace 7</td></tr>
-        <tr><td>Embassy gating begins</td><td>Furnace 8</td></tr>
-        <tr><td>Research Center</td><td>Furnace 9</td></tr>
-        <tr><td>Enlistment Office</td><td>Furnace 10</td></tr>
-        <tr><td>Pet system (Beast Cage)</td><td>Furnace 18</td></tr>
-        <tr><td>Hero Gear Mastery</td><td>Furnace 20</td></tr>
-        <tr><td>Chief Gear</td><td>Furnace 22</td></tr>
-        <tr><td>Chief Charms, Dawn Academy</td><td>Furnace 25</td></tr>
-        <tr><td>Tier 9 troops</td><td>Furnace 26</td></tr>
-        <tr><td>Fire Crystal Age begins</td><td>Furnace 30</td></tr>
+        <tr><th>Contenuto</th><th>Sblocco a</th></tr>
+        <tr><td>Pannello Alleanza, Faro</td><td>Fornace 7</td></tr>
+        <tr><td>Inizia il limite dell'Ambasciata</td><td>Fornace 8</td></tr>
+        <tr><td>Centro Ricerche</td><td>Fornace 9</td></tr>
+        <tr><td>Ufficio Arruolamento</td><td>Fornace 10</td></tr>
+        <tr><td>Sistema Pet (Gabbia delle Bestie)</td><td>Fornace 18</td></tr>
+        <tr><td>Maestria Equip Eroe</td><td>Fornace 20</td></tr>
+        <tr><td>Equip del Capo</td><td>Fornace 22</td></tr>
+        <tr><td>Amuleti del Capo, Accademia dell'Alba</td><td>Fornace 25</td></tr>
+        <tr><td>Truppe di Tier 9</td><td>Fornace 26</td></tr>
+        <tr><td>Inizia l'Era dei Cristalli di Fuoco</td><td>Fornace 30</td></tr>
       </table></div>
 
-      <h2>Quick reference: event cadence</h2>
+      <h2>Riferimento rapido: cadenza degli eventi</h2>
       <div class="table-wrap"><table>
-        <tr><th>Event</th><th>Frequency</th></tr>
-        <tr><td>Bear Hunt</td><td>~Every 47 hours</td></tr>
-        <tr><td>Alliance Championship</td><td>Weekly</td></tr>
-        <tr><td>Fortress Battles</td><td>Weekly (Friday)</td></tr>
-        <tr><td>Frostfire Mine / Foundry Battle</td><td>Alternating, every 2 weeks</td></tr>
-        <tr><td>SvS / King of Icefield</td><td>Alternating, every 4 weeks</td></tr>
-        <tr><td>Crazy Joe, Alliance Mobilization, Frostdragon Tyrant, Alliance Showdown</td><td>Monthly</td></tr>
+        <tr><th>Evento</th><th>Frequenza</th></tr>
+        <tr><td>Bear Hunt</td><td>~Ogni 47 ore</td></tr>
+        <tr><td>Campionato di Alleanza</td><td>Settimanale</td></tr>
+        <tr><td>Fortress Battles</td><td>Settimanale (venerdì)</td></tr>
+        <tr><td>Frostfire Mine / Foundry Battle</td><td>Alternati, ogni 2 settimane</td></tr>
+        <tr><td>SvS / King of Icefield</td><td>Alternati, ogni 4 settimane</td></tr>
+        <tr><td>Crazy Joe, Mobilitazione di Alleanza, Frostdragon Tyrant, Alliance Showdown</td><td>Mensile</td></tr>
       </table></div>
-`,
+    `,
   es: `
       <h1>Glosario y referencia rápida</h1>
       <div class="hazard"></div>

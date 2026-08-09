@@ -1,53 +1,53 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 12 Familiars.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Familiars</h1>
+  it: `
+      <h1>Famigli</h1>
       <div class="hazard"></div>
-      <p class="lead">The Familiar system (formerly "Beast Keeper"): growth stages, Pacts, and the Monsterhold at the heart of it all.</p>
+      <p class="lead">Il sistema Familiars (l'ex "Beast Keeper"): stadi di crescita, Patti e la Monsterhold, il cuore del sistema.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        The community name "Beast Keeper" is now outdated: the current system is officially called <strong>Familiars</strong>, and it's built around the <strong>Monsterhold</strong> building.
+        <span class="box-title">Nota sulla terminologia</span>
+        Il nome community "Beast Keeper" è ormai superato: il sistema attuale si chiama ufficialmente <strong>Familiars</strong> (Famigli), ed è costruito attorno all'edificio <strong>Monsterhold</strong>.
       </div>
 
-      <h2>Growth stages</h2>
+      <h2>Stadi di crescita</h2>
       <div class="table-wrap"><table>
-        <tr><th>Stage</th><th>Max level</th><th>Unlocks</th></tr>
-        <tr><td>Hatchling</td><td>20</td><td>1st skill</td></tr>
-        <tr><td>Adult</td><td>50</td><td>2nd skill</td></tr>
-        <tr><td>Elder</td><td>60</td><td>3rd (final) skill</td></tr>
+        <tr><th>Stadio</th><th>Livello massimo</th><th>Sblocca</th></tr>
+        <tr><td>Cucciolo (Hatchling)</td><td>20</td><td>1ª skill</td></tr>
+        <tr><td>Adulto (Adult)</td><td>50</td><td>2ª skill</td></tr>
+        <tr><td>Anziano (Elder)</td><td>60</td><td>3ª skill (finale)</td></tr>
       </table></div>
-      <p>A Familiar's level cannot exceed your own player level.</p>
+      <p>Il livello di un Famiglio non può superare il tuo livello personaggio.</p>
 
-      <h2>Key buildings</h2>
-      <p>Monsterhold (central hub), Spring (produces Anima), Mystic Spire (merges Anima and items into Pacts/Skillstones), Gym (co-trains Heroes and Familiars).</p>
+      <h2>Edifici chiave</h2>
+      <p>Monsterhold (hub centrale), Fonte/Spring (produce Anima), Guglia Mistica/Mystic Spire (fonde Anima e oggetti in Patti/Skillstone), Palestra/Gym (allena insieme Eroi e Famigli).</p>
 
-      <h2>Pacts</h2>
-      <p>The mechanism for summoning/enhancing Familiars, informally tiered by the community:</p>
+      <h2>Patti</h2>
+      <p>Il meccanismo per evocare/potenziare i Famigli, informalmente classificato dalla community:</p>
       <ul>
-        <li><strong>Pact 1B</strong>: notable for producing <strong>Aquiris</strong>, widely considered the best Familiar — reportedly worth ~180 Stamina/day at max strength (roughly 3,000 Gems/day of equivalent value).</li>
-        <li><strong>Pact 3</strong>: many good general-growth passive/skill options.</li>
-        <li><strong>Pact 4</strong>: very powerful, but with a significant resource and time cost.</li>
+        <li><strong>Patto 1B</strong>: noto per produrre <strong>Aquiris</strong>, considerato ampiamente il miglior Famiglio — a piena forza vale circa 180 Stamina/giorno (all'incirca 3.000 Gemme/giorno di valore equivalente).</li>
+        <li><strong>Patto 3</strong>: molte buone opzioni passive/skill per la crescita generale.</li>
+        <li><strong>Patto 4</strong>: molto potente, ma con un costo significativo in risorse e tempo.</li>
       </ul>
 
-      <h2>Events</h2>
-      <p>The <strong>Familiar Workout</strong> event grants a +50% EXP boost for leveling Familiars — the best window to invest heavily in pet progression.</p>
+      <h2>Eventi</h2>
+      <p>L'evento <strong>Familiar Workout</strong> garantisce un bonus del +50% EXP per far salire di livello i Famigli — la finestra migliore per investire pesantemente nella loro progressione.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Save Familiar EXP items/resources for Familiar Workout events instead of spending them at random — the +50% boost effectively doubles your investment's value.
+        <span class="box-title">Priorità</span>
+        Conserva oggetti/risorse EXP per i Famigli in vista degli eventi Familiar Workout invece di spenderli a caso — il bonus del +50% raddoppia di fatto il valore del tuo investimento.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't neglect the Familiar system just because it kicks in mid-game: Aquiris in particular is worth prioritizing.</li>
-        <li>Plan heavy investment around the Familiar Workout calendar, not randomly during the week.</li>
-        <li>Double-check your player level before trying to push a Familiar past that cap: it would be wasted effort.</li>
+        <li>Non trascurare il sistema Famigli solo perché arriva a metà partita: Aquiris in particolare vale la priorità.</li>
+        <li>Pianifica gli investimenti pesanti attorno al calendario del Familiar Workout, non a caso durante la settimana.</li>
+        <li>Ricontrolla il livello del tuo personaggio prima di puntare a far salire un Famiglio oltre quel tetto: sarebbe tempo sprecato.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Familiares</h1>
       <div class="hazard"></div>

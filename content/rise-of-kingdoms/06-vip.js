@@ -1,54 +1,54 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 06 VIP system.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>VIP system</h1>
+  it: `
+      <h1>Sistema VIP</h1>
       <div class="hazard"></div>
-      <p class="lead">How to earn VIP Points and the key milestones, from VIP 5 all the way to VIP 18.</p>
+      <p class="lead">Come si guadagnano i punti VIP e i traguardi chiave, da VIP 5 fino a VIP 18.</p>
 
-      <p>VIP is a permanent stat-buff and daily-rewards system, not a pure pay-wall — it has a genuine free-to-play path, though spending accelerates it substantially.</p>
+      <p>Il VIP è un sistema permanente di bonus statistici e ricompense giornaliere, non un puro pay-wall — ha un percorso F2P genuino, anche se spendere lo accelera in modo sostanziale.</p>
 
-      <h2>Earning VIP Points</h2>
+      <h2>Guadagnare punti VIP</h2>
       <ul>
-        <li>The daily login chest starts at 40 VIP Points and increases by 20/day up to a cap of 200/day, as long as you claim it every day — missing a day resets the streak back to 40.</li>
-        <li>1 gem = 1 VIP Point when buying directly.</li>
-        <li>The Alliance Shop sells VIP-point items for Alliance Credits — a genuine F2P route.</li>
-        <li>The VIP Shop unlocks once you build the Shop at City Hall level 5.</li>
+        <li>Il forziere di login giornaliero parte da 40 Punti VIP e aumenta di 20/giorno fino a un tetto di 200/giorno, a patto di riscattarlo ogni giorno — saltare un giorno riporta la serie a 40.</li>
+        <li>1 gemma = 1 Punto VIP quando acquistati direttamente.</li>
+        <li>Il Negozio dell'Alleanza vende oggetti punti VIP in cambio di Crediti Alleanza — una vera via F2P.</li>
+        <li>Il Negozio VIP si sblocca dopo aver costruito lo Shop a City Hall livello 5.</li>
       </ul>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        Reaching VIP 12 without spending is achievable with consistent daily play; pushing past VIP 12 F2P is slow. Save gems rather than spending them piecemeal, and dump them during the recurring "More Than Gems"-style event (roughly every two weeks), which gives noticeably better VIP-point value per gem than a normal purchase.
+        <span class="box-title">Per giocatori F2P</span>
+        Raggiungere VIP 12 senza spendere è raggiungibile con un gioco quotidiano costante; superare VIP 12 da F2P è lento. Risparmia le gemme invece di spenderle a piccole dosi, e scaricale durante l'evento ricorrente stile "More Than Gems" (circa ogni due settimane), che dà un valore in punti VIP per gemma notevolmente migliore di un acquisto normale.
       </div>
 
-      <h2>Key VIP milestones</h2>
+      <h2>Traguardi VIP chiave</h2>
       <div class="table-wrap"><table>
-        <tr><th>VIP level</th><th>Notable unlock</th></tr>
-        <tr><td>VIP 5</td><td>First Hospital Capacity bonus; +1 free Sunset Canyon attempt</td></tr>
-        <tr><td><strong>VIP 6</strong></td><td><strong>Permanently unlocks the 2nd building queue</strong> — the single most commonly cited early "rush" target</td></tr>
-        <tr><td>VIP 10</td><td>~1.29x resource production; 1 free legendary commander sculpture daily</td></tr>
-        <tr><td>VIP 11</td><td>First Troop Attack bonus</td></tr>
-        <tr><td>VIP 12</td><td>First Troop Defense bonus; 2 free legendary sculptures daily</td></tr>
-        <tr><td>VIP 13</td><td>First Troop Health bonus</td></tr>
-        <tr><td>VIP 14</td><td>3 free legendary sculptures daily — commonly cited as the clearest dividing line between accounts that can keep commanders maxed and accounts that fall behind</td></tr>
-        <tr><td>VIP 15</td><td>~1.5x resource production; first March Speed and Healing Speed bonuses; +100 Action Point limit</td></tr>
-        <tr><td>VIP 16-18</td><td>Top bracket: up to ~1.65x resource production, +5% all damage (VIP 17-18), -15% healing resource cost, +400 Action Point limit</td></tr>
+        <tr><th>Livello VIP</th><th>Sblocco notevole</th></tr>
+        <tr><td>VIP 5</td><td>Primo bonus alla Capacità Ospedale; +1 tentativo gratuito di Sunset Canyon</td></tr>
+        <tr><td><strong>VIP 6</strong></td><td><strong>Sblocca in modo permanente la 2ª coda di costruzione</strong> — l'obiettivo "rincorri per primo" più citato tra i primi traguardi</td></tr>
+        <tr><td>VIP 10</td><td>~1,29x produzione risorse; 1 scultura di comandante leggendario gratis al giorno</td></tr>
+        <tr><td>VIP 11</td><td>Primo bonus all'Attacco Truppe</td></tr>
+        <tr><td>VIP 12</td><td>Primo bonus alla Difesa Truppe; 2 sculture leggendarie gratis al giorno</td></tr>
+        <tr><td>VIP 13</td><td>Primo bonus alla Salute Truppe</td></tr>
+        <tr><td>VIP 14</td><td>3 sculture leggendarie gratis al giorno — citato comunemente come la linea di demarcazione più chiara tra account che riescono a tenere i comandanti al massimo e account che restano indietro</td></tr>
+        <tr><td>VIP 15</td><td>~1,5x produzione risorse; primi bonus a Velocità di Marcia e Velocità di Cura; +100 limite Punti Azione</td></tr>
+        <tr><td>VIP 16-18</td><td>Fascia top: fino a ~1,65x produzione risorse, +5% a tutto il danno (VIP 17-18), -15% costo risorse di cura, +400 limite Punti Azione</td></tr>
       </table></div>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Treat VIP progression as your single highest-priority permanent gem sink. Spend in this order: VIP 6 → VIP 10 → Books of Covenant (City Hall upgrades) → VIP 12 → Wheel of Fortune (once you have a real gem stockpile) → VIP 14.
+        <span class="box-title">Priorità</span>
+        Tratta la progressione VIP come il tuo singolo pozzo di gemme permanente a priorità più alta. Spendi in quest'ordine: VIP 6 → VIP 10 → Books of Covenant (upgrade City Hall) → VIP 12 → Wheel of Fortune (una volta accumulata una vera scorta di gemme) → VIP 14.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never skip the login chest: missing a day resets your daily point progression.</li>
-        <li>VIP 6 is worth a permanent second building queue: it's the first real target to rush.</li>
-        <li>Wait for the "More Than Gems" event to spend gems saved up for VIP: the points-per-gem ratio is much better.</li>
+        <li>Non saltare mai il forziere di login: perdere un giorno azzera la progressione dei punti giornalieri.</li>
+        <li>VIP 6 vale una seconda coda di costruzione permanente: è il primo vero traguardo da rincorrere.</li>
+        <li>Aspetta l'evento "More Than Gems" per spendere gemme accumulate sul VIP: il rapporto punti/gemma è molto migliore.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Sistema VIP</h1>
       <div class="hazard"></div>

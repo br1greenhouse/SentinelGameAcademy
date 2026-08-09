@@ -1,40 +1,40 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 07 Research (Academy).
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Research tree</h1>
+  it: `
+      <h1>Albero della ricerca</h1>
       <div class="hazard"></div>
-      <p class="lead">The Academy's seven research categories, and why Economy comes before Defense — and Defense long before Military.</p>
+      <p class="lead">Le sette categorie dell'Accademia e perché l'Economia viene prima della Difesa, e la Difesa molto prima del Militare.</p>
 
-      <h2>The seven categories</h2>
-      <p>The Academy's research tree has seven top-level categories: <strong>Economy, Defense</strong> (with an Upgrade Defenses sub-branch), <strong>Military</strong> (with Upgrade Military / Army Leadership / Military Command / Mana Awakening sub-branches), <strong>Monster Hunt, Familiars</strong> (with a Familiar Battles sub-branch), <strong>Wonder Battles</strong> (with Advanced Wonder Battles / Sigils sub-branches), and <strong>Gear</strong>.</p>
+      <h2>Le sette categorie</h2>
+      <p>L'albero di ricerca dell'Accademia ha sette categorie principali: <strong>Economia, Difesa</strong> (con un sotto-ramo Upgrade Defenses), <strong>Militare</strong> (con sotto-rami Upgrade Military / Army Leadership / Military Command / Mana Awakening), <strong>Caccia ai mostri, Famigli</strong> (con un sotto-ramo Familiar Battles), <strong>Wonder Battles</strong> (con sotto-rami Advanced Wonder Battles / Sigilli), ed <strong>Equipaggiamento</strong>.</p>
 
-      <h2>Priority order</h2>
-      <p>Community consensus, repeated across nearly every guide: <strong>Development/Economy research first, Military research a distant third priority.</strong></p>
-      <p>Rationale: Economy research boosts Construction Speed, Resource Production, Army Capacity, Gem Gathering Speed, and Resource Gathering Speed — all of which compound over time, unlike one-off Military stat bumps.</p>
+      <h2>Ordine di priorità</h2>
+      <p>Consenso della community, ripetuto in quasi ogni guida: <strong>prima la ricerca Sviluppo/Economia, il Militare un lontano terzo posto.</strong></p>
+      <p>Motivazione: la ricerca economica potenzia Velocità di Costruzione, Produzione di Risorse, Capacità dell'Esercito, Velocità di Raccolta Gemme e Velocità di Raccolta Risorse — tutti bonus che si accumulano nel tempo, a differenza dei bonus militari una tantum.</p>
 
       <ul>
-        <li><strong>Defense research</strong> improves trap attributes, Wall repair speed, and trap-building speed, and unlocks the ability to repair (rather than rebuild) traps destroyed in battle.</li>
-        <li><strong>Research Speed</strong> bonuses are especially valuable because they apply to every future project — small percentage boosts pay off enormously over the game's very long research tree (some late-game projects take well over 100 days at base speed).</li>
-        <li><strong>Breakthrough</strong> research is the specific unlock required to raise gear to Mythic grade.</li>
+        <li>La <strong>ricerca Difesa</strong> migliora gli attributi delle trappole, la velocità di riparazione delle Mura e la velocità di costruzione delle trappole, e sblocca la possibilità di riparare (invece di ricostruire) le trappole distrutte in battaglia.</li>
+        <li>I bonus di <strong>Velocità Ricerca</strong> sono particolarmente preziosi perché si applicano a ogni progetto futuro — piccoli bonus percentuali ripagano enormemente lungo l'albero di ricerca molto lungo del gioco (alcuni progetti di fine partita richiedono oltre 100 giorni a velocità base).</li>
+        <li>La ricerca <strong>Breakthrough</strong> è lo sblocco specifico richiesto per portare l'equipaggiamento a qualità Mitica.</li>
       </ul>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Recommended overall order — <strong>Development → Economy → (much later) Military.</strong> Pulling resources into Military research too early is one of the most commonly cited beginner mistakes.
+        <span class="box-title">Priorità</span>
+        Ordine generale consigliato — <strong>Sviluppo → Economia → (molto più avanti) Militare.</strong> Riversare risorse nella ricerca Militare troppo presto è uno degli errori da principiante più citati.
       </div>
 
-      <p class="sentinel-hint">When a research project finishes, the Academy fires a notification — <strong>Sentinel</strong> can turn it into a real alarm even with your phone on silent: set keywords like <code>research</code> or <code>research complete</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Quando un progetto di ricerca finisce, l'Accademia manda una notifica — <strong>Sentinel</strong> può trasformarla in un allarme reale anche col telefono in silenzioso: imposta parole come <code>research</code> o <code>ricerca completata</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Never leave the research queue empty, not even for a minor economy project.</li>
-        <li>Always prioritize Research Speed itself: every percentage point gained today pays off across the rest of the tree.</li>
-        <li>Only shift resources into Defense when you genuinely need to withstand targeted attacks, not just "to be safe".</li>
+        <li>Non lasciare mai la coda di ricerca vuota, nemmeno per un progetto economico minore.</li>
+        <li>Prioritizza sempre la Velocità di Ricerca stessa: ogni punto percentuale guadagnato oggi paga su tutto il resto dell'albero.</li>
+        <li>Sposta risorse sulla Difesa solo quando ti serve davvero resistere ad attacchi mirati, non "per sicurezza".</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Árbol de investigación</h1>
       <div class="hazard"></div>

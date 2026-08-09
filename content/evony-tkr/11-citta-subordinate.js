@@ -1,32 +1,32 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Subordinate Cities</h1>
+  it: `
+      <h1>Città Subordinate</h1>
       <div class="hazard"></div>
-      <p class="lead">Unlocked at Keep Level 11, they add a passive city-wide buff simply by owning them.</p>
+      <p class="lead">Si sbloccano al livello 11 del Keep e aggiungono un buff passivo per tutta la città, semplicemente possedendole.</p>
 
-      <p>Subordinate Cities are captured/assigned cities that add to your total power, produce gold and materials, and — crucially — grant a <strong>passive city-wide buff</strong> simply for owning them (buffs stack if you own multiple of the same Culture).</p>
+      <p>Le Città Subordinate sono città catturate/assegnate che contribuiscono alla tua potenza totale, producono oro e materiali e — soprattutto — garantiscono un <strong>buff passivo per tutta la città</strong> semplicemente possedendole (i buff si sommano se possiedi più città della stessa Cultura).</p>
 
-      <h2>Rarity tiers</h2>
-      <p>Common (White) → Uncommon (Green) → Excellent (Blue) → Legendary (Purple) → Epic (Gold); higher rarity = stronger buff percentage.</p>
+      <h2>Livelli di rarità</h2>
+      <p>Comune (Bianco) → Non comune (Verde) → Eccellente (Blu) → Leggendario (Viola) → Epico (Oro); rarità più alta = percentuale di buff più forte.</p>
 
       <h2>Policy</h2>
-      <p>Each Subordinate City can be set to a policy focused on troop training (war-oriented), gold production (economy-oriented), or a balance of both.</p>
+      <p>Ogni Città Subordinata può essere impostata su una policy focalizzata sull'addestramento truppe (orientata alla guerra), sulla produzione d'oro (orientata all'economia), o su un equilibrio tra le due.</p>
 
-      <h2>Mayor</h2>
-      <p>Assigning a General as mayor lets that General's <em>debuff</em> skills apply against anyone attacking that Subordinate City — one of the best uses for Generals you wouldn't otherwise develop, since debuff strength isn't tied to the General's own stats.</p>
+      <h2>Sindaco</h2>
+      <p>Assegnare un Generale come sindaco permette alle sue skill di <em>debuff</em> di applicarsi contro chiunque attacchi quella Città Subordinata — uno dei migliori usi per Generali che altrimenti non svilupperesti, dato che la forza del debuff non è legata alle statistiche proprie del Generale.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Never leave a Subordinate City without an assigned mayor: even a weak General in that role is worth more than an empty slot.
+        <span class="box-title">Priorità</span>
+        Non lasciare mai una Città Subordinata senza un sindaco assegnato: anche un Generale scarso in quel ruolo vale più di uno slot vuoto.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Aim to own multiple Subordinate Cities of the same Culture so their buffs stack.</li>
-        <li>Choose the policy based on your account's role (war vs. economy), not at random.</li>
-        <li>Periodically revisit rarity and policy as you capture better cities.</li>
+        <li>Punta a possedere più Città Subordinate della stessa Cultura, così i buff si sommano.</li>
+        <li>Scegli la policy in base al ruolo del tuo account (guerra vs. economia), non a caso.</li>
+        <li>Rivedi periodicamente rarità e policy man mano che ne conquisti di migliori.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Ciudades Subordinadas</h1>
       <div class="hazard"></div>

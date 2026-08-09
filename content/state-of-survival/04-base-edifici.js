@@ -1,83 +1,83 @@
 /* Contenuto tradotto del capitolo — State of Survival / 04 Base & buildings.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Base & buildings</h1>
+  it: `
+      <h1>Base ed edifici</h1>
       <div class="hazard"></div>
 
-      <h2>Headquarters (HQ)</h2>
-      <p>The HQ is the central building; its level hard-caps every other building's level. As it grows, its interface unlocks tabs for Skins, Collection Sets, Settlement Bonus, Hero Appointment, Plasma Level, and Defense System.</p>
+      <h2>Quartier Generale (HQ)</h2>
+      <p>Il QG è l'edificio centrale; il suo livello vincola rigidamente il livello di ogni altro edificio. Man mano che cresce, la sua interfaccia sblocca schede per Skin, Set di Collezione, Bonus dell'Insediamento, Assegnazione Eroi, Livello Plasma e Sistema di Difesa.</p>
 
       <div class="table-wrap"><table>
-        <tr><th>HQ Level</th><th>Notes</th><th>March Capacity</th></tr>
-        <tr><td>1</td><td>Starting level</td><td>350</td></tr>
-        <tr><td>10</td><td>Requires Hero Precinct 9 + Garage 9</td><td>7,720</td></tr>
-        <tr><td>20</td><td>Requires Hero Precinct 19 + Range 19</td><td>38,000</td></tr>
-        <tr><td>30</td><td>Requires Hero Precinct 29 + Barracks 29; ~39.5 days base build time pre-speedups</td><td>67,000</td></tr>
-        <tr><td>31+</td><td>Becomes "Plasma Level" (HQ P1, P2…), requires the Institute of Plasma and a new resource, Plasma Cores</td><td>—</td></tr>
+        <tr><th>Livello QG</th><th>Note</th><th>Capacità di marcia</th></tr>
+        <tr><td>1</td><td>Livello di partenza</td><td>350</td></tr>
+        <tr><td>10</td><td>Richiede Hero Precinct 9 + Garage 9</td><td>7.720</td></tr>
+        <tr><td>20</td><td>Richiede Hero Precinct 19 + Range 19</td><td>38.000</td></tr>
+        <tr><td>30</td><td>Richiede Hero Precinct 29 + Barracks 29; ~39,5 giorni di build base pre-speedup</td><td>67.000</td></tr>
+        <tr><td>31+</td><td>Diventa "Livello Plasma" (HQ P1, P2...), richiede l'Institute of Plasma e una nuova risorsa, i Plasma Core</td><td>—</td></tr>
       </table></div>
 
-      <p>Total cost from level 1 to 30 is roughly 1.26 billion Food, 1.26 billion Wood, 343 million Metal, and 93 million Gas — useful context for explaining why the game is a very long-term investment.</p>
+      <p>Il costo totale dal livello 1 al 30 è di circa 1,26 miliardi di Food, 1,26 miliardi di Wood, 343 milioni di Metal e 93 milioni di Gas — un buon contesto per spiegare perché il gioco è un investimento a lunghissimo termine.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        Levels beyond 30 are called "Plasma Levels," not a renamed HQ tier — Plasma Level 1 unlocks expanded March Capacity, Plasma Level 4 unlocks Rally Capacity, and Plasma Level 5 unlocks "Special Forces" (T11) troops.
+        <span class="box-title">Nota sulla terminologia</span>
+        I livelli oltre il 30 si chiamano "Livelli Plasma", non un tier di QG rinominato — il Livello Plasma 1 sblocca una Capacità di Marcia estesa, il Livello Plasma 4 sblocca la Capacità di Rally, e il Livello Plasma 5 sblocca le truppe "Special Forces" (T11).
       </div>
 
-      <h2>Key buildings (confirmed State of Survival roster)</h2>
+      <h2>Edifici chiave (roster confermato di State of Survival)</h2>
       <ul>
-        <li><strong>Headquarters (HQ)</strong> — central building, unlocks higher-level structures, increases march capacity.</li>
-        <li><strong>Hero Precinct</strong> — upgrades heroes, hosts Hero Explore/Search, grants troop attack bonuses. (Functionally similar to a "hero academy" — don't confuse it with the Barracks below.)</li>
-        <li><strong>Barricade</strong> — the wall/defense structure; slows enemy breach time and hosts assigned defending heroes.</li>
-        <li><strong>Warehouse</strong> — protects resources from looting; also raises Trading Post listing capacity.</li>
-        <li><strong>Event Billboard</strong> — collects event rewards, daily rewards, daily drop cards.</li>
-        <li><strong>Lookout Tower</strong> — early warning for incoming marches; shows march size, ETA, and whether it's a rally or solo attack (max level ~22 for full detail).</li>
-        <li><strong>Trading Post</strong> — spend Biocaps on items, or barter resources via a Market Stall.</li>
-        <li><strong>Workshop</strong> — upgrade Chief Gear and Hero Gear.</li>
-        <li><strong>Assembly Point</strong> — governs reinforcements received and "Timer Help" from allies; upgrades raise reinforcement capacity and timer-help duration/limits.</li>
-        <li><strong>Hospital</strong> — heals wounded troops; capacity scales with level (see Chapter 3).</li>
-        <li><strong>Enlistment Office</strong> — the overflow safety net for troops that would die once the Hospital is full (see Chapter 3).</li>
-        <li><strong>Research Lab</strong> — houses Development, Battle and Economic research; can also incubate Biocaps.</li>
-        <li><strong>Command Station</strong> — needed to launch rallies; upgrades increase rally capacity.</li>
-        <li><strong>Blast Shelter</strong> — hides a march of troops for 15 min / 1h / 4h / 8h; sheltered troops can't be attacked or lost.</li>
-        <li><strong>Range</strong> (trains Hunters), <strong>Garage</strong> (trains Riders), <strong>Barracks</strong> (trains Infantry).</li>
-        <li><strong>Training Camps</strong> — boost training capacity and speed across all three troop-training buildings.</li>
-        <li><strong>Institute of Plasma</strong> — unlocks advanced tech/troops at HQ level 31+.</li>
-        <li><strong>M.I.G.O. Center</strong> — event hub, rankings, and related info.</li>
+        <li><strong>Headquarters (HQ)</strong> — edificio centrale, sblocca strutture di livello più alto, aumenta la capacità di marcia.</li>
+        <li><strong>Hero Precinct</strong> — potenzia gli eroi, ospita Hero Explore/Search, concede bonus di attacco alle truppe. (Funzionalmente simile a un'"accademia eroi": non va confuso con la Barracks qui sotto.)</li>
+        <li><strong>Barricade</strong> — la struttura di muro/difesa; rallenta il tempo di sfondamento nemico e ospita gli eroi difensori assegnati.</li>
+        <li><strong>Warehouse</strong> — protegge le risorse dal saccheggio; aumenta anche la capacità di listing al Trading Post.</li>
+        <li><strong>Event Billboard</strong> — raccoglie le ricompense degli eventi, le ricompense giornaliere e le carte drop giornaliere.</li>
+        <li><strong>Lookout Tower</strong> — allarme anticipato per le marce in arrivo; mostra dimensione della marcia, ETA, e se è un rally o un attacco solitario (livello massimo ~22 per il dettaglio completo).</li>
+        <li><strong>Trading Post</strong> — spendi Biocaps in oggetti, o barattare risorse tramite un Market Stall.</li>
+        <li><strong>Workshop</strong> — potenzia l'equip del Capo e l'equip degli eroi.</li>
+        <li><strong>Assembly Point</strong> — regola i rinforzi ricevuti e il "Timer Help" dagli alleati; i potenziamenti aumentano la capacità di rinforzo e la durata/limiti del timer help.</li>
+        <li><strong>Hospital</strong> — cura le truppe ferite; la capacità scala col livello (vedi capitolo 3).</li>
+        <li><strong>Enlistment Office</strong> — la rete di sicurezza per l'eccedenza di truppe che altrimenti morirebbero quando l'Hospital è pieno (vedi capitolo 3).</li>
+        <li><strong>Research Lab</strong> — ospita la ricerca Development, Battle ed Economic; può anche incubare Biocaps.</li>
+        <li><strong>Command Station</strong> — necessaria per lanciare i rally; i potenziamenti aumentano la capacità di rally.</li>
+        <li><strong>Blast Shelter</strong> — nasconde una marcia di truppe per 15 min / 1h / 4h / 8h; le truppe al riparo non possono essere attaccate né perse.</li>
+        <li><strong>Range</strong> (addestra gli Hunter), <strong>Garage</strong> (addestra i Rider), <strong>Barracks</strong> (addestra la Fanteria).</li>
+        <li><strong>Training Camps</strong> — potenziano capacità e velocità di addestramento in tutti e tre gli edifici di addestramento truppe.</li>
+        <li><strong>Institute of Plasma</strong> — sblocca tecnologia/truppe avanzate al livello QG 31+.</li>
+        <li><strong>M.I.G.O. Center</strong> — hub degli eventi, classifiche e informazioni correlate.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        No Embassy, Bank, "Furnace," Infirmary, or "Chief Charm" exists in State of Survival under those names — these belong to other games in the genre (Whiteout Survival, Last Shelter: Survival). Omit them or clearly relabel with SoS's real equivalents (Warehouse ≈ storage-protection, Hospital ≈ infirmary).
+        <span class="box-title">Nota sulla terminologia</span>
+        Non esiste alcuna Embassy, Bank, "Furnace", Infirmary o "Chief Charm" in State of Survival sotto questi nomi — appartengono ad altri giochi del genere (Whiteout Survival, Last Shelter: Survival). Ometti questi termini o rimappali chiaramente sull'equivalente reale di SoS (Warehouse ≈ protezione risorse, Hospital ≈ infermeria).
       </div>
 
-      <h2>Recommended building priority order</h2>
+      <h2>Ordine di priorità consigliato per la costruzione</h2>
       <ol>
-        <li><strong>HQ first, always</strong> — it caps everything else.</li>
-        <li><strong>Hero Precinct second</strong> — heroes contribute more combat value than raw troop stats, and its level gates hero level caps.</li>
-        <li>Balance <strong>Barracks / Range / Garage together</strong> rather than maxing one troop type; many guides recommend pushing all three to level 16 relatively early to unlock Tier 6 troops.</li>
-        <li>Keep <strong>Warehouse</strong> and <strong>Research Lab</strong> upgraded in parallel so resource protection and passive research bonuses don't fall behind.</li>
+        <li><strong>QG per primo, sempre</strong> — vincola tutto il resto.</li>
+        <li><strong>Hero Precinct al secondo posto</strong> — gli eroi contribuiscono più valore in combattimento delle statistiche grezze delle truppe, e il suo livello vincola il tetto massimo di livello degli eroi.</li>
+        <li>Bilancia <strong>Barracks / Range / Garage insieme</strong> invece di massarne uno solo; molte guide raccomandano di portare tutti e tre al livello 16 relativamente presto per sbloccare le truppe di Tier 6.</li>
+        <li>Tieni <strong>Warehouse</strong> e <strong>Research Lab</strong> potenziati in parallelo così che protezione delle risorse e bonus di ricerca passivi non restino indietro.</li>
       </ol>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Never leave a build queue empty, even overnight — this is the single biggest avoidable efficiency loss for F2P/low-spend accounts.
+        <span class="box-title">Priorità</span>
+        Non lasciare mai una coda di costruzione vuota, nemmeno di notte — questa è la singola perdita di efficienza più evitabile per account F2P/basso spesa.
       </div>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        Rushing HQ to level 6 in the first 8 hours to unlock the second free build queue is one of the best-value early goals in the entire game.
+        <span class="box-title">Per giocatori F2P</span>
+        Portare il QG al livello 6 nelle prime 8 ore per sbloccare la seconda coda di costruzione gratuita è uno degli obiettivi con il miglior rapporto qualità/prezzo di tutto il gioco.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>HQ first, then Hero Precinct, then the three troop-training structures in balance.</li>
-        <li>Don't chase just one troop type: pushing all three structures to level 16 unlocks Tier 6 for all of them.</li>
-        <li>Warehouse and Research Lab grow in parallel with everything else, not afterward.</li>
+        <li>QG prima di tutto, poi Hero Precinct, poi le tre strutture di addestramento truppe in equilibrio.</li>
+        <li>Non correre dietro solo a un tipo di truppa: portare tutte e tre le strutture al livello 16 sblocca il Tier 6 per tutte.</li>
+        <li>Warehouse e Research Lab crescono in parallelo con il resto, non dopo.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Base y edificios</h1>
       <div class="hazard"></div>

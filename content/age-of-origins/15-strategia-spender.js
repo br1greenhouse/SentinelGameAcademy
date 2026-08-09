@@ -1,59 +1,59 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 15 Spender strategy. */
 var PAGE_I18N = {
-  en: `
-      <h1>Spender strategy</h1>
+  it: `
+      <h1>Strategia per spender</h1>
       <div class="hazard"></div>
-      <p class="lead">Spending doesn't automatically make you strong: spending <strong>well</strong> does. Same amount, completely different results.</p>
+      <p class="lead">Spendere non rende automaticamente forti: rende forti spendere <strong>bene</strong>. Stessa cifra, risultati completamente diversi.</p>
 
       <div class="box box-err">
-        <span class="box-title">First of all</span>
-        Only spend what you can afford without thinking twice. It's a game: no event is worth a real problem. Set yourself a monthly budget and stick to it.
+        <span class="box-title">Prima di tutto</span>
+        Spendi solo ciò che puoi permetterti senza pensarci due volte. È un gioco: nessun evento vale un problema reale. Datti un budget mensile e rispettalo.
       </div>
 
-      <h2>Light spender</h2>
+      <h2>Spender leggero</h2>
       <ul>
-        <li>Small, regular budget: favor <strong>monthly subscriptions/passes</strong> and high-value "one-off" packs (first purchases often have far better value/price ratios).</li>
-        <li>Goal: convenience and consistency (queues, VIP, daily gold), not the leaderboard.</li>
+        <li>Budget piccolo e regolare: privilegia <strong>abbonamenti/pass mensili</strong> e i pacchetti "una tantum" ad alto valore (spesso i primi acquisti hanno rapporti valore/prezzo molto superiori).</li>
+        <li>Obiettivo: comodità e costanza (code, VIP, oro giornaliero), non la classifica.</li>
       </ul>
 
-      <h2>Medium spender</h2>
+      <h2>Spender medio</h2>
       <ul>
-        <li>Buy <strong>on theme</strong>: if your bottleneck is titan materials, buy those, not the generic pack of the day.</li>
-        <li>Sync purchases with <strong>events</strong>: the same items bought and used on the right day also earn points and rewards.</li>
-        <li>Build a backbone: key officers at full stars &gt; ten half-built things.</li>
+        <li>Compra <strong>a tema</strong>: se il tuo collo di bottiglia sono i materiali titano, compra quelli, non il pacchetto generico del giorno.</li>
+        <li>Sincronizza gli acquisti con gli <strong>eventi</strong>: gli stessi oggetti comprati e usati nel giorno giusto fruttano anche punti e premi.</li>
+        <li>Costruisci una spina dorsale: ufficiali chiave a stelle piene &gt; dieci cose a metà.</li>
       </ul>
 
       <h2>Whale</h2>
       <div class="box box-adv">
-        <span class="box-title">For advanced players</span>
-        The whale buys other people's time. At this level what counts is: the ability to be a <strong>rally leader</strong> (officers, titan, warplane maxed), availability in wars and leadership. A whale who plays only for personal ranking gives their alliance far less than one who coordinates.
+        <span class="box-title">Per giocatori avanzati</span>
+        Il whale compra il tempo degli altri. A questo livello contano: capacità di fare da <strong>capo rally</strong> (ufficiali, titano, warplane al massimo), disponibilità nelle guerre e leadership. Un whale che gioca solo per la classifica personale rende alla sua alleanza molto meno di uno che coordina.
       </div>
 
-      <h2>Generally more useful packs</h2>
+      <h2>Pacchetti generalmente più utili</h2>
       <div class="table-wrap"><table>
-        <tr><th>Category</th><th>Why it's worth it</th></tr>
-        <tr><td>First purchases / one-off promos</td><td>The best value/price ratio in the game</td></tr>
-        <tr><td>Passes and progression events</td><td>Value spread out and tied to activities you do anyway</td></tr>
-        <tr><td>Packs targeting your bottleneck</td><td>They solve the real problem (materials, specific shards)</td></tr>
-        <tr><td>Growth packs (speed-ups + resources)</td><td>Good when used on the right event days</td></tr>
+        <tr><th>Categoria</th><th>Perché conviene</th></tr>
+        <tr><td>Primi acquisti / promo una tantum</td><td>Rapporto valore/prezzo più alto del gioco</td></tr>
+        <tr><td>Pass ed eventi a progressione</td><td>Valore distribuito e legato alle attività che fai comunque</td></tr>
+        <tr><td>Pacchetti mirati al collo di bottiglia</td><td>Risolvono il problema vero (materiali, frammenti specifici)</td></tr>
+        <tr><td>Pacchetti crescita (speed-up + risorse)</td><td>Buoni se usati nei giorni evento giusti</td></tr>
       </table></div>
 
-      <h2>Typical mistakes of those who spend badly</h2>
+      <h2>Errori tipici di chi spende male</h2>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
+        <span class="box-title">Errore da evitare</span>
         <ul>
-          <li>Impulse-buying the popup pack without looking at the contents.</li>
-          <li>Spending to raise BP and then losing it all in badly played wars: spending doesn't replace mechanics.</li>
-          <li>Spreading across everything: officers, titans, warplane all half-done.</li>
-          <li>Buying resources when the bottleneck is timers (or vice versa).</li>
+          <li>Comprare d'impulso il pacchetto del popup senza guardare il contenuto.</li>
+          <li>Spendere per salire di BP e poi perdere tutto in guerre giocate male: la spesa non sostituisce le meccaniche.</li>
+          <li>Disperdere su tutto: ufficiali, titani, warplane tutti a metà.</li>
+          <li>Comprare risorse quando il collo di bottiglia sono i tempi (o viceversa).</li>
         </ul>
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        Before a major purchase, ask in the alliance: someone has probably already bought that pack and can tell you if it's worth it. In-game sellers are everywhere, honest advice isn't.
+        <span class="box-title">Consiglio NRC</span>
+        Prima di un acquisto importante chiedi in alleanza: qualcuno ha già comprato quel pacchetto e sa dirti se vale. I venditori nel gioco non mancano, i consigli onesti sì.
       </div>
-`,
+    `,
   es: `
       <h1>Estrategia para spender</h1>
       <div class="hazard"></div>

@@ -1,61 +1,61 @@
 /* Contenuto tradotto del capitolo — State of Survival / 14 Common mistakes checklist.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Common mistakes checklist</h1>
+  it: `
+      <h1>Checklist degli errori comuni</h1>
       <div class="hazard"></div>
-      <p class="lead">A consolidated "mistakes to avoid" list, useful either as its own page or as a summary of the boxes scattered across the previous chapters.</p>
+      <p class="lead">Un elenco consolidato di "errori da evitare", utile come pagina a sé o come sintesi dei box sparsi nei capitoli precedenti.</p>
 
-      <h2>Economy/base</h2>
+      <h2>Economia e base</h2>
       <ul>
-        <li>Leaving a builder queue idle, including overnight.</li>
-        <li>Missing the free second-queue unlock window (HQ to level 6 within 8 hours).</li>
-        <li>Over-focusing combat/troop stats before the economy is stable.</li>
-        <li>Spending Biocaps on resources or routine speedups instead of farming/earning them.</li>
+        <li>Lasciare una coda dei costruttori inattiva, anche di notte.</li>
+        <li>Perdere la finestra di sblocco gratuito della seconda coda (QG al livello 6 entro 8 ore).</li>
+        <li>Concentrarsi troppo sulle statistiche di combattimento/truppe prima che l'economia sia stabile.</li>
+        <li>Spendere Biocaps in risorse o speedup di routine invece di farmarli/guadagnarli.</li>
       </ul>
 
-      <h2>Heroes</h2>
+      <h2>Eroi</h2>
       <ul>
-        <li>Over-investing in starter heroes (Ghost, Rusty, Sarge) instead of using them only for cheap early utility.</li>
-        <li>Spreading Hero Fragments across too many heroes instead of focusing on 3–4.</li>
-        <li>Confusing gathering/utility heroes with combat heroes (never burn premium fragments on their combat stats).</li>
-        <li>Misusing or ignoring Resonating Heroes (resonating with a weak hero instead of your best one of that type).</li>
-        <li>Spreading gear upgrades evenly across all slots instead of concentrating on 1–2 priority pieces per hero.</li>
+        <li>Investire troppo negli eroi iniziali (Ghost, Rusty, Sarge) invece di usarli solo per utilità economica a basso costo.</li>
+        <li>Spargere i Frammenti Eroe su troppi eroi invece di concentrarsi su 3-4.</li>
+        <li>Confondere eroi di raccolta/utilità con eroi da combattimento (mai bruciare frammenti premium sulle loro statistiche di combattimento).</li>
+        <li>Usare male o ignorare gli Eroi Risonanti (risuonare con un eroe debole invece del tuo migliore di quel tipo).</li>
+        <li>Spargere i potenziamenti equip in modo uniforme su tutti gli slot invece di concentrarsi su 1-2 pezzi prioritari per eroe.</li>
       </ul>
 
-      <h2>Troops</h2>
+      <h2>Truppe</h2>
       <ul>
-        <li>Training the newest unlocked tier immediately, before tech/gear/hero levels can actually use the higher stats.</li>
-        <li>Going 100% top-tier with zero reserve depth (or the opposite: never reaching the top tier at all).</li>
-        <li>Using the wrong troop ratio for context (mono comps are efficient for PvE/rallies but risky for open PvP without diversification).</li>
-        <li>Losing sub-type specialization by upgrading an entire stack without checking what the new tier keeps or loses.</li>
+        <li>Addestrare subito il tier appena sbloccato, prima che tech/equip/livelli eroe possano davvero sfruttare le statistiche più alte.</li>
+        <li>Andare al 100% top-tier senza profondità di riserva (o l'opposto: non raggiungere mai il tier più alto).</li>
+        <li>Usare il rapporto di truppa sbagliato per il contesto (le composizioni mono sono efficienti per PvE/rally ma rischiose in PvP aperto senza diversificazione).</li>
+        <li>Perdere la specializzazione di sotto-tipo promuovendo un intero stock senza controllare cosa il nuovo tier mantiene o perde.</li>
       </ul>
 
-      <h2>Combat/PvP</h2>
+      <h2>Combattimento/PvP</h2>
       <ul>
-        <li>Attacking without scouting (reconning) first.</li>
-        <li>Retaliating impulsively after being attacked, without checking whether troops are already degraded.</li>
-        <li>Neglecting the Lookout Tower and not requesting reinforcements from the strongest available allies.</li>
-        <li>Default (non-curated) garrison hero ordering instead of manually assigning Patrol-skilled heroes to defense.</li>
-        <li>Poor march-speed/ordering in rallies (not sequencing marchers by speed/distance).</li>
-        <li>Sending troops to exposed resource tiles during Kill Stage or State Warfare.</li>
+        <li>Attaccare senza fare prima scouting (recon).</li>
+        <li>Reagire impulsivamente dopo essere stati attaccati, senza controllare se le truppe sono già degradate.</li>
+        <li>Trascurare la Lookout Tower e non chiedere rinforzi agli alleati più forti disponibili.</li>
+        <li>Ordine di guarnigione eroi predefinito (non curato) invece di assegnare manualmente eroi con skill Patrol alla difesa.</li>
+        <li>Scarso ordinamento della velocità di marcia nei rally (non sequenziare i marciatori per velocità/distanza).</li>
+        <li>Inviare truppe su tile di risorse esposte durante Kill Stage o State Warfare.</li>
       </ul>
 
-      <h2>Alliance</h2>
+      <h2>Alleanza</h2>
       <ul>
-        <li>Not joining an active alliance early.</li>
-        <li>Overextending alliance territory without enough troops to defend it.</li>
-        <li>Treating Capital Clash purely as combat and ignoring its political/Governor-appointment consequences.</li>
+        <li>Non entrare in un'alleanza attiva presto.</li>
+        <li>Espandere eccessivamente il territorio di alleanza senza abbastanza truppe per difenderlo.</li>
+        <li>Trattare il Capital Clash come puro combattimento ignorandone le conseguenze politiche/di nomina del Governatore.</li>
       </ul>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>If you're reading this list after a mistake, you're not the first: they're all common, not permanent disasters.</li>
-        <li>Reread this checklist every time you start a new game system (heroes, troops, alliance): prevention costs less than a fix.</li>
+        <li>Se stai leggendo questa lista dopo un errore, non sei il primo: sono tutti errori comuni, non catastrofi permanenti.</li>
+        <li>Rileggi questa checklist ogni volta che avvii un nuovo sistema di gioco (eroi, truppe, alleanza): prevenire costa meno che rimediare.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Checklist de errores comunes</h1>
       <div class="hazard"></div>

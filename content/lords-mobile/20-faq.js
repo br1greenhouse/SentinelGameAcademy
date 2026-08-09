@@ -1,45 +1,45 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 20 FAQ.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to the chapters for more detail.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>Where do I start if I'm brand new?</strong><br>
-      Take your time with the tutorial, keep your queues always full, and join an active guild as early as possible. See <a href="02-primi-passi.html">First steps</a>.</p>
-      <p><strong>Should I switch Kingdoms if I don't like the one I got assigned?</strong><br>
-      Yes, but only within the first 7 days and with Castle ≤5, using the free Novice Relocator. After that it costs much more. See <a href="02-primi-passi.html">First steps</a>.</p>
-      <p><strong>What should I upgrade first in my city?</strong><br>
-      Push resource buildings to Level 24 before rushing Castle 25, which permanently unlocks them. See <a href="03-citta-edifici.html">City & buildings</a>.</p>
-      <p><strong>Should I join a guild right away?</strong><br>
-      Yes: any active guild speeds up almost everything through help, speed-ups and protection. See <a href="08-gilda.html">Guild</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Da dove comincio se sono appena arrivato?</strong><br>
+      Completa il tutorial con calma, tieni sempre le code piene e unisciti a una gilda attiva il prima possibile. Vedi <a href="02-primi-passi.html">Primi passi</a>.</p>
+      <p><strong>Conviene cambiare Regno se non mi piace quello assegnato?</strong><br>
+      Sì, ma solo entro i primi 7 giorni e con Castello ≤5, usando il Novice Relocator gratuito. Dopo costa molto di più. Vedi <a href="02-primi-passi.html">Primi passi</a>.</p>
+      <p><strong>Cosa devo potenziare per primo in città?</strong><br>
+      Porta gli edifici risorsa al livello 24 prima di correre verso il Castello 25, che li sblocca definitivamente. Vedi <a href="03-citta-edifici.html">Città ed edifici</a>.</p>
+      <p><strong>Conviene entrare subito in una gilda?</strong><br>
+      Sì: qualsiasi gilda attiva velocizza quasi tutto tramite aiuti, speed-up e protezione. Vedi <a href="08-gilda.html">Gilda</a>.</p>
 
-      <h2>On Heroes & troops</h2>
-      <p><strong>Which Heroes should F2P players upgrade first?</strong><br>
-      Administrative Heroes like Trickster (Research Speed) and Sage of Storms (Construction Speed) pay off every day, even before pure damage-dealers. See <a href="05-eroi.html">Heroes</a>.</p>
-      <p><strong>Are there T10 or T11 troops in Lords Mobile?</strong><br>
-      No: the current system only reaches Tier 5 (the Luminary line). That kind of numbering belongs to other games. See <a href="06-truppe-combattimento.html">Troops & combat</a>.</p>
-      <p><strong>Should I train all four troop types in equal amounts?</strong><br>
-      No: decide your account's role first (attacker, trap, gatherer) and weight training accordingly. See <a href="06-truppe-combattimento.html">Troops & combat</a>.</p>
+      <h2>Su Eroi e truppe</h2>
+      <p><strong>Quali Eroi conviene potenziare per primi da F2P?</strong><br>
+      Gli Eroi amministrativi come Trickster (Velocità Ricerca) e Sage of Storms (Velocità Costruzione) pagano ogni giorno, prima ancora dei danneggiatori puri. Vedi <a href="05-eroi.html">Eroi</a>.</p>
+      <p><strong>Esistono truppe T10 o T11 in Lords Mobile?</strong><br>
+      No: il sistema attuale arriva solo fino al Tier 5 (la linea Luminary). Quel tipo di numerazione appartiene ad altri giochi. Vedi <a href="06-truppe-combattimento.html">Truppe e combattimento</a>.</p>
+      <p><strong>Conviene addestrare tutti e quattro i tipi di truppa in parti uguali?</strong><br>
+      No: decidi prima il ruolo del tuo account (attaccante, trappola, raccoglitore) e pesa l'addestramento di conseguenza. Vedi <a href="06-truppe-combattimento.html">Truppe e combattimento</a>.</p>
 
-      <h2>On Guild & KvK</h2>
-      <p><strong>What happens if I don't claim a Guild Gift in time?</strong><br>
-      It expires after 24 hours and you lose it for good: check your guild often or rely on an alert. See <a href="08-gilda.html">Guild</a>.</p>
-      <p><strong>How often does KvK happen?</strong><br>
-      Historically roughly every three weeks, just before Guild Fest, but always confirm the current cadence on your server. See <a href="09-kvk.html">Kingdom vs Kingdom (KvK)</a>.</p>
-      <p><strong>What's the risk if my Shield expires during KvK?</strong><br>
-      Your city stays exposed to attacks during the game's most intense moment: renew it before it expires or make sure you have adequate coverage. See <a href="09-kvk.html">Kingdom vs Kingdom (KvK)</a>.</p>
+      <h2>Su gilda e KvK</h2>
+      <p><strong>Cosa succede se non riscatto un Guild Gift in tempo?</strong><br>
+      Scade dopo 24 ore e lo perdi definitivamente: conviene controllare la gilda spesso o affidarsi a un allarme. Vedi <a href="08-gilda.html">Gilda</a>.</p>
+      <p><strong>Ogni quanto arriva il KvK?</strong><br>
+      Storicamente circa ogni tre settimane, poco prima del Guild Fest, ma verifica sempre la cadenza attuale sul tuo server. Vedi <a href="09-kvk.html">Kingdom vs Kingdom (KvK)</a>.</p>
+      <p><strong>Cosa rischio se il mio Scudo scade durante il KvK?</strong><br>
+      La tua città resta esposta ad attacchi nel momento più intenso del gioco: rinnovalo prima che scada o assicurati di avere una copertura adeguata. Vedi <a href="09-kvk.html">Kingdom vs Kingdom (KvK)</a>.</p>
 
-      <h2>On terminology</h2>
-      <p><strong>Is it called "Alliance" or "Guild" in Lords Mobile?</strong><br>
-      Officially "Guild": the term "Alliance" belongs to other similar strategy games, not this one. See <a href="19-glossario.html">Glossary & quick reference</a>.</p>
-      <p><strong>What happened to the "Beast Keeper" some older guides mention?</strong><br>
-      It's the outdated community name for the current Familiars system, built around the Monsterhold. See <a href="12-famigli.html">Familiars</a>.</p>
-`,
+      <h2>Sulla terminologia</h2>
+      <p><strong>In Lords Mobile si chiama "Alleanza" o "Gilda"?</strong><br>
+      Ufficialmente "Guild" (Gilda): il termine "Alleanza" appartiene ad altri strategici simili, non a questo gioco. Vedi <a href="19-glossario.html">Glossario e riferimento rapido</a>.</p>
+      <p><strong>Cos'è successo al "Beast Keeper" di cui parlano alcune guide vecchie?</strong><br>
+      È il nome community superato dell'attuale sistema Familiars, costruito attorno alla Monsterhold. Vedi <a href="12-famigli.html">Famigli</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

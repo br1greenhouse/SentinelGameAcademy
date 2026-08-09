@@ -1,44 +1,44 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 04 Resources & economy.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Resources & economy</h1>
+  it: `
+      <h1>Risorse ed economia</h1>
       <div class="hazard"></div>
-      <p class="lead">Food, Timber, Stone, Ore and Gold: how to produce, protect and spend them, plus the hyper-farming strategy.</p>
+      <p class="lead">Cibo, Legname, Pietra, Minerale e Oro: come si producono, si proteggono e si spendono, più la strategia dell'hyper-farming.</p>
 
-      <h2>The five resources</h2>
-      <p><strong>Food, Timber, Stone, Ore, Gold</strong> — plus the premium currency, <strong>Gems</strong>.</p>
+      <h2>Le cinque risorse</h2>
+      <p><strong>Cibo, Legname, Pietra, Minerale, Oro</strong> — più la valuta premium, le <strong>Gemme</strong>.</p>
 
-      <h2>Protection & logistics</h2>
+      <h2>Protezione e logistica</h2>
       <ul>
-        <li><strong>Vault protection:</strong> automatically shields a capped amount of Food, Timber, Stone and Ore from plunder when you're attacked; only the excess above the cap can be stolen. <strong>Gold protection specifically unlocks at Vault Level 25.</strong> Upgrading the Vault raises the protected cap for every resource type.</li>
-        <li><strong>Trading Post:</strong> lets guildmates gift resources to each other (a "supply tax" is deducted, reduced by upgrading the building).</li>
-        <li><strong>Cargo Ship:</strong> used for material trades (e.g. Blazing Embers for gear upgrades).</li>
-        <li><strong>Guild Coins:</strong> a separate internal currency earned through Guild Quests/Shop participation — used for items like the Kingdom Migration Scroll.</li>
+        <li><strong>Protezione del Vault:</strong> protegge automaticamente una quota limitata di Cibo, Legname, Pietra e Minerale dal saccheggio quando vieni attaccato; solo l'eccedenza sopra il tetto può essere rubata. <strong>La protezione dell'Oro si sblocca specificamente al Vault livello 25.</strong> Potenziare il Vault alza il tetto protetto per ogni tipo di risorsa.</li>
+        <li><strong>Trading Post:</strong> permette ai membri di gilda di regalarsi risorse a vicenda (viene trattenuta una "tassa di fornitura", ridotta potenziando l'edificio).</li>
+        <li><strong>Nave da carico (Cargo Ship):</strong> usata per scambi di materiali (es. Blazing Ember per potenziare l'equipaggiamento).</li>
+        <li><strong>Guild Coin:</strong> una valuta interna separata guadagnata tramite Guild Quest/partecipazione al Guild Shop — usata per oggetti come il Kingdom Migration Scroll.</li>
       </ul>
 
-      <h2>Strategy: hyper-farming</h2>
-      <p>A recurring community strategy is <strong>"hyper-farming"</strong> — concentrating building upgrades on one dominant resource type (often via a dedicated alt/farm account) rather than spreading investment evenly, since large-scale guild warfare tends to demand huge stockpiles of a single resource on short notice.</p>
+      <h2>Strategia: l'hyper-farming</h2>
+      <p>Una strategia ricorrente nella community è l'<strong>"hyper-farming"</strong> — concentrare i potenziamenti degli edifici su un solo tipo di risorsa dominante (spesso tramite un account secondario dedicato) invece di distribuire gli investimenti in modo uniforme, dato che la guerra di gilda su larga scala tende a richiedere enormi scorte di un singolo tipo di risorsa a breve preavviso.</p>
 
       <div class="box box-f2p">
-        <span class="box-title">For F2P players</span>
-        Daily login gifts, Solo Events and Hell Events are the most consistent free channels for resources and speed-ups — treat them as a daily checklist, not optional extras.
+        <span class="box-title">Per giocatori F2P</span>
+        I regali di login giornalieri, i Solo Event e gli Hell Event sono i canali gratuiti più costanti per risorse e speed-up: trattali come una checklist quotidiana, non come extra opzionali.
       </div>
 
       <div class="box box-adv">
-        <span class="box-title">For advanced players</span>
-        A "farm account" is a secondary account built purely to produce and feed resources into a main account or guild effort. It's common in competitive guilds preparing for KvK.
+        <span class="box-title">Per giocatori avanzati</span>
+        Un "farm account" è un account secondario costruito puramente per produrre risorse e alimentare un account principale o lo sforzo di gilda. È comune nelle gilde competitive che si preparano al KvK.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Upgrade the Vault early: protecting more resources softens the blow of every attack you take.</li>
-        <li>Don't let resources sit above the protected cap for too long — spend them, or risk losing them.</li>
-        <li>Decide between a balanced profile or hyper-farming only once you know your account's role in the guild.</li>
+        <li>Potenzia il Vault presto: proteggere più risorse riduce il danno di ogni attacco subito.</li>
+        <li>Non lasciare le risorse accumulate oltre il tetto protetto per troppo tempo: spendile o rischi di perderle.</li>
+        <li>Decidi se puntare su un profilo bilanciato o su hyper-farming solo quando conosci il ruolo del tuo account nella gilda.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Recursos y economía</h1>
       <div class="hazard"></div>

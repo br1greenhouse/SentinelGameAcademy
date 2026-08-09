@@ -1,37 +1,37 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Alliances</h1>
+  it: `
+      <h1>Alleanze</h1>
       <div class="hazard"></div>
-      <p class="lead">Alliances are the backbone of mid-to-late-game play.</p>
+      <p class="lead">Le alleanze sono la spina dorsale del gioco dal medio al lungo periodo.</p>
 
-      <h2>What alliances provide</h2>
+      <h2>Cosa offre un'alleanza</h2>
       <ul>
-        <li><strong>Alliance Help:</strong> members can speed up each other's construction/research queues — a huge time save, essentially free.</li>
-        <li><strong>Alliance Gifts:</strong> periodic reward drops including resources, speedups and gems.</li>
-        <li><strong>Alliance Science/Tech:</strong> a separate, alliance-funded research tree that buffs all members.</li>
-        <li><strong>Alliance Territory & Resource Tiles:</strong> claimed map zones with higher-level, safer resource tiles for members to gather from.</li>
-        <li><strong>Alliance Shop & Alliance Points:</strong> earn points via alliance activities (help, gifts, wars) and spend them in a dedicated shop for useful items.</li>
-        <li><strong>Alliance Warehouse:</strong> a shared, protected place to stash resources.</li>
-        <li><strong>Rallies:</strong> the core way alliances jointly fight big monsters/bosses and enemy cities; rallying pools troops from many members into a single powerful march.</li>
+        <li><strong>Alliance Help:</strong> i membri possono velocizzare a vicenda le code di costruzione/ricerca — un enorme risparmio di tempo, praticamente gratuito.</li>
+        <li><strong>Doni di alleanza:</strong> ricompense periodiche che includono risorse, speedup e gemme.</li>
+        <li><strong>Scienza/Tecnologia di alleanza:</strong> un albero di ricerca separato, finanziato dall'alleanza, che potenzia tutti i membri.</li>
+        <li><strong>Territorio e tile di risorse:</strong> zone di mappa rivendicate con tile di risorse di livello più alto e più sicure da usare per i membri.</li>
+        <li><strong>Negozio e Punti di alleanza:</strong> guadagna punti tramite attività di alleanza (aiuti, doni, guerre) e spendili in un negozio dedicato per oggetti utili.</li>
+        <li><strong>Magazzino di alleanza:</strong> un luogo condiviso e protetto per conservare risorse.</li>
+        <li><strong>Rally:</strong> il modo principale con cui un'alleanza combatte insieme grandi mostri/boss e città nemiche; il rally raggruppa le truppe di molti membri in un'unica marcia potente.</li>
       </ul>
 
-      <p class="sentinel-hint">Alliance Gifts expire if you don't claim them in time — <strong>Sentinel</strong> can notify you the moment a new one arrives so you never miss it: set up keywords like <code>alliance gift</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">I doni di alleanza scadono se non li riscatti in tempo — <strong>Sentinel</strong> può avvisarti appena ne arriva uno nuovo così non lo perdi mai: imposta parole come <code>alliance gift</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>War of the Ring and territory control</h2>
-      <p>Territory-war features (fortresses, resource-point capture, alliance territory war) exist on top of this and reward organized, coordinated alliances — an unaligned or inactive-alliance player will struggle to compete here.</p>
+      <h2>War of the Ring e controllo del territorio</h2>
+      <p>Le funzioni di guerra per il territorio (fortezze, cattura di punti risorsa, guerra territoriale di alleanza) esistono sopra a tutto questo e premiano alleanze organizzate e coordinate — un giocatore non allineato o in un'alleanza inattiva farà fatica a competere qui.</p>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Staying without an alliance, or joining an inactive one, past your first few weeks. It's one of the costliest mid-game mistakes: you lose Alliance Help, gifts and safe territory all at once.
+        <span class="box-title">Errore da evitare</span>
+        Restare senza alleanza, o unirsi a una inattiva, oltre le prime settimane di gioco. È uno degli errori più costosi nel medio periodo: si perdono Alliance Help, doni e territorio sicuro tutti insieme.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Judge an alliance by real activity (help, chat, rally turnout), not just its total power score.</li>
-        <li>Contribute tech donations and help as soon as you can: it indirectly strengthens you too.</li>
-        <li>Don't be afraid to switch alliances if the current one is inactive or doesn't match your playstyle.</li>
+        <li>Valuta un'alleanza dall'attività reale (aiuti, chat, partecipazione ai rally), non solo dal punteggio di potenza totale.</li>
+        <li>Contribuisci con donazioni tech e aiuti appena puoi: rafforza anche te stesso indirettamente.</li>
+        <li>Non aver paura di cambiare alleanza se quella attuale è inattiva o non allineata al tuo stile di gioco.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Alianzas</h1>
       <div class="hazard"></div>

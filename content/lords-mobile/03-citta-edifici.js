@@ -1,70 +1,70 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 03 City & buildings.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>City & buildings</h1>
+  it: `
+      <h1>Città ed edifici</h1>
       <div class="hazard"></div>
-      <p class="lead">Castle, Barrack, Academy, Embassy and every key building in your city: what they do and in what order to upgrade them.</p>
+      <p class="lead">Castello, Caserma, Accademia, Ambasciata e tutti gli edifici chiave della tua città: cosa fanno e in che ordine potenziarli.</p>
 
-      <p>Lords Mobile has around <strong>30 constructible buildings</strong>, split into resource, standard, advanced, Familiar-support and utility categories.</p>
+      <p>Lords Mobile conta circa <strong>30 edifici costruibili</strong>, divisi tra edifici risorsa, edifici standard, edifici avanzati, edifici di supporto ai Famigli ed edifici utility.</p>
 
-      <h2>Resource buildings</h2>
+      <h2>Edifici risorsa</h2>
       <div class="table-wrap"><table>
-        <tr><th>Building</th><th>Produces / stores</th></tr>
-        <tr><td>Farm</td><td>Food</td></tr>
-        <tr><td>Lumber Mill</td><td>Timber</td></tr>
-        <tr><td>Quarry</td><td>Stone</td></tr>
-        <tr><td>Mine</td><td>Ore</td></tr>
-        <tr><td>Manor</td><td>Gold</td></tr>
+        <tr><th>Edificio</th><th>Produce / immagazzina</th></tr>
+        <tr><td>Fattoria (Farm)</td><td>Cibo</td></tr>
+        <tr><td>Segheria (Lumber Mill)</td><td>Legname</td></tr>
+        <tr><td>Cava (Quarry)</td><td>Pietra</td></tr>
+        <tr><td>Miniera (Mine)</td><td>Minerale</td></tr>
+        <tr><td>Palazzo (Manor)</td><td>Oro</td></tr>
       </table></div>
 
-      <h2>Core standard buildings</h2>
+      <h2>Edifici standard principali</h2>
       <div class="table-wrap"><table>
-        <tr><th>Building</th><th>Function</th></tr>
-        <tr><td><strong>Castle</strong></td><td>Fixed, permanent building. Its level (max 25) gates almost every other system — most buildings can't out-level it. Reaching <strong>Castle 25 ("C25")</strong> is a major milestone, unlocking the Altar, the Prison and Tier 4 troops.</td></tr>
-        <tr><td><strong>Barrack</strong></td><td>Trains all four troop types using Food, Timber, Stone, Ore and Gold.</td></tr>
-        <tr><td><strong>Infirmary</strong></td><td>Heals wounded troops instead of letting them die outright. Capacity is finite — a key planning constraint for both attacking and gathering.</td></tr>
-        <tr><td><strong>Academy</strong></td><td>Permanent building; houses the entire research tree (Economy, Military, Defense, Monster Hunt, Familiars, Wonder Battles, Gear).</td></tr>
-        <tr><td><strong>Embassy</strong></td><td>Permanent building; manages guild functions including reinforcement capacity.</td></tr>
-        <tr><td><strong>Vault</strong></td><td>Fixed building; automatically shields a capped amount of resources from being plundered when your city is attacked.</td></tr>
-        <tr><td><strong>Watchtower</strong></td><td>Warns of incoming attacks, scouting attempts and incoming reinforcements. At Level 25, unlocks "Fortify" — a defense boost that also cuts attacking troops' ATK by 10%.</td></tr>
-        <tr><td><strong>Workshop</strong></td><td>Forges and upgrades Hero Equipment. Reaching Level 25 unlocks a third combined accessory slot.</td></tr>
-        <tr><td><strong>Trading Post</strong></td><td>Unlocked at Castle 5; lets guildmates gift each other resources. Upgrading raises the transferable amount and lowers the "supply tax"; at Level 25, boosts Supply Troop travel speed by 100%.</td></tr>
+        <tr><th>Edificio</th><th>Funzione</th></tr>
+        <tr><td><strong>Castello</strong></td><td>Edificio fisso e permanente. Il suo livello (massimo 25) determina il tetto di quasi ogni altro sistema — la maggior parte degli edifici non può superarne il livello. Raggiungere il <strong>Castello 25 ("C25")</strong> è un traguardo importante che sblocca Altare, Prigione e le truppe di Tier 4.</td></tr>
+        <tr><td><strong>Caserma</strong></td><td>Addestra tutti e quattro i tipi di truppa usando Cibo, Legname, Pietra, Minerale e Oro.</td></tr>
+        <tr><td><strong>Infermeria</strong></td><td>Cura le truppe ferite invece di lasciarle morire. La capacità è finita — un vincolo chiave sia in attacco sia in raccolta.</td></tr>
+        <tr><td><strong>Accademia</strong></td><td>Edificio permanente; ospita l'intero albero di ricerca (Economia, Militare, Difesa, Caccia ai mostri, Famigli, Wonder Battle, Equipaggiamento).</td></tr>
+        <tr><td><strong>Ambasciata</strong></td><td>Edificio permanente; gestisce le funzioni di gilda, inclusa la capacità di rinforzo.</td></tr>
+        <tr><td><strong>Vault</strong></td><td>Edificio fisso; protegge automaticamente una quota limitata di risorse dal saccheggio quando la tua città viene attaccata.</td></tr>
+        <tr><td><strong>Torre di guardia (Watchtower)</strong></td><td>Avvisa di attacchi in arrivo, tentativi di scouting e rinforzi in arrivo. Al livello 25 sblocca "Fortify", un bonus difensivo che riduce anche l'ATK delle truppe attaccanti del 10%.</td></tr>
+        <tr><td><strong>Officina (Workshop)</strong></td><td>Forgia e potenzia l'Equipaggiamento degli Eroi. Al livello 25 sblocca un terzo slot accessorio combinato.</td></tr>
+        <tr><td><strong>Trading Post</strong></td><td>Si sblocca al Castello 5; permette ai membri di gilda di scambiarsi risorse in regalo. Potenziarlo aumenta la quantità trasferibile e riduce la "tassa" sulla fornitura; al livello 25 aumenta del 100% la velocità di viaggio delle truppe da rifornimento.</td></tr>
       </table></div>
 
-      <h2>Advanced & utility buildings</h2>
-      <p>Altar, Battle Hall, Prison, Treasure Trove, Bazaar, Cargo Ship, Colosseum (unlocked at Castle 10), Hero Stages, Kingdom Tycoon, The Labyrinth, Sanctuary, Shelter, Synthesis Isle.</p>
+      <h2>Edifici avanzati e utility</h2>
+      <p>Altare, Battle Hall, Prigione, Treasure Trove, Bazar, Nave da carico, Colosseo (sbloccato al Castello 10), Hero Stages, Kingdom Tycoon, The Labyrinth, Santuario, Rifugio, Synthesis Isle.</p>
 
-      <h2>Familiar support buildings</h2>
+      <h2>Edifici di supporto ai Famigli</h2>
       <div class="table-wrap"><table>
-        <tr><th>Building</th><th>Function</th></tr>
-        <tr><td><strong>Monsterhold</strong></td><td>Central hub to view, level and manage Familiars.</td></tr>
-        <tr><td><strong>Spring</strong></td><td>Produces Anima, the resource used for Pacts and Skillstones.</td></tr>
-        <tr><td><strong>Mystic Spire</strong></td><td>Merges Anima and items into Pacts and Skillstones.</td></tr>
-        <tr><td><strong>Gym</strong></td><td>Trains Heroes and Familiars together for combat effectiveness.</td></tr>
+        <tr><th>Edificio</th><th>Funzione</th></tr>
+        <tr><td><strong>Monsterhold</strong></td><td>Hub centrale per visualizzare, potenziare e gestire i Famigli.</td></tr>
+        <tr><td><strong>Fonte (Spring)</strong></td><td>Produce Anima, la risorsa usata per Patti e Skillstone.</td></tr>
+        <tr><td><strong>Guglia Mistica (Mystic Spire)</strong></td><td>Fonde Anima e oggetti in Patti e Skillstone.</td></tr>
+        <tr><td><strong>Palestra (Gym)</strong></td><td>Allena insieme Eroi e Famigli per l'efficacia in combattimento.</td></tr>
       </table></div>
 
-      <p class="sentinel-hint">Every time a construction queue finishes, the game fires a notification — <strong>Sentinel</strong> can turn it into a real alarm even with your phone on silent: set keywords like <code>construction</code> or <code>upgrade complete</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Ogni volta che una coda di costruzione finisce, il gioco manda una notifica — <strong>Sentinel</strong> può trasformarla in un allarme reale anche a telefono in silenzioso: imposta parole come <code>construction</code> o <code>upgrade complete</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Because resource buildings cap at Level 24 until the Castle hits Level 25, push Farms/Quarries/Lumber Mills/Mines to 24 <strong>before</strong> rushing Castle 25 — otherwise you waste the window where they could already be maxed.
+        <span class="box-title">Priorità</span>
+        Dato che gli edifici risorsa restano bloccati al livello 24 finché il Castello non raggiunge il livello 25, porta Fattorie/Cave/Segherie/Miniere a 24 <strong>prima</strong> di correre verso il Castello 25 — altrimenti sprechi la finestra in cui potevano già essere al massimo.
       </div>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Don't ignore Infirmary capacity relative to how many troops you send out gathering or attacking. If you're hit while over-extended past your healing capacity, you lose troops permanently instead of just healing them.
+        <span class="box-title">Errore da evitare</span>
+        Non ignorare la capacità dell'Infermeria rispetto a quante truppe mandi a raccogliere o ad attaccare. Se vieni colpito mentre sei oltre la tua capacità di cura, perdi le truppe in modo permanente invece di limitarti a curarle.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>The Castle is the bottleneck for almost everything: plan upgrades around its level, not the other way around.</li>
-        <li>Don't neglect Familiar buildings: they become relevant as early as mid-game (chapter 12).</li>
-        <li>Watch your Vault capacity: protect resources before they exceed the cap.</li>
+        <li>Il Castello è il collo di bottiglia di quasi tutto: pianifica gli upgrade attorno al suo livello, non al contrario.</li>
+        <li>Non trascurare gli edifici Famigli: diventano rilevanti già a metà partita (capitolo 12).</li>
+        <li>Tieni d'occhio la capacità del Vault: proteggi le risorse prima che superino il tetto.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Ciudad y edificios</h1>
       <div class="hazard"></div>

@@ -1,33 +1,33 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Common mistakes to avoid</h1>
+  it: `
+      <h1>Errori comuni da evitare</h1>
       <div class="hazard"></div>
-      <p class="lead">The nine most widespread new-Monarch mistakes, in one quick-reference checklist.</p>
+      <p class="lead">I nove errori più diffusi dei nuovi Monarchi, in un'unica checklist di riferimento veloce.</p>
 
       <ul>
-        <li>Unboxing all resources immediately instead of keeping them safely crated until needed.</li>
-        <li>Not joining an alliance (or joining an inactive one) — missing out on Alliance Help, gifts and safe territory.</li>
-        <li>Spending gems on Store resource bundles instead of the Black Market or events.</li>
-        <li>Auto-using speedups on cheap early buildings instead of saving them for Keep/Academy.</li>
-        <li>Over-investing in the Trap Factory instead of walls, troops and research.</li>
-        <li>Building only Mounted troops and neglecting Ranged/Ground/Siege, then struggling once PvP starts.</li>
-        <li>Letting VIP status lapse and losing the compounding speed buffs.</li>
-        <li>Ignoring Subordinate Cities and their mayor debuffs once unlocked at Keep 11.</li>
-        <li>Heavily developing a low-rarity General instead of using it as a placeholder (Duty Officer/Mayor) until a better one arrives.</li>
+        <li>Aprire subito tutte le risorse invece di tenerle in scatola in sicurezza finché non servono.</li>
+        <li>Non unirsi a un'alleanza (o unirsi a una inattiva) — perdendo Alliance Help, doni e territorio sicuro.</li>
+        <li>Spendere gemme nei bundle di risorse dello Store invece che nel Black Market o negli eventi.</li>
+        <li>Usare automaticamente gli speedup sugli edifici economici a basso livello invece di risparmiarli per Keep/Accademia.</li>
+        <li>Sovra-investire nella Fabbrica delle Trappole invece che su mura, truppe e ricerca.</li>
+        <li>Costruire solo truppe di Cavalleria e trascurare A distanza/Fanteria/Assedio, per poi trovarsi in difficoltà quando inizia il PvP.</li>
+        <li>Lasciare scadere lo stato VIP e perdere i buff di velocità che si accumulano nel tempo.</li>
+        <li>Ignorare le Città Subordinate e i debuff dei loro sindaci una volta sbloccate al Keep 11.</li>
+        <li>Sviluppare pesantemente un Generale di rarità bassa invece di usarlo come riempitivo (Duty Officer/Sindaco) finché non arriva uno migliore.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">How to use this list</span>
-        Re-read it every few weeks during your first months of play: most of these mistakes are easy to fix if caught early, and far more costly if left to sit for months.
+        <span class="box-title">Come usare questa lista</span>
+        Rileggila ogni poche settimane nei primi mesi di gioco: molti di questi errori sono facili da correggere se li individui presto, molto più costosi se li lasci sedimentare per mesi.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>If you recognize yourself in more than one of these, fix them one at a time instead of trying to fix everything at once.</li>
-        <li>Share this list with new alliance members: it's often more useful than generic advice.</li>
-        <li>Periodically revisit this checklist as your account grows: some mistakes change shape (e.g., from Duty Officers to Subordinate Cities).</li>
+        <li>Se ti riconosci in più di uno di questi punti, correggine uno alla volta invece di cercare di sistemare tutto insieme.</li>
+        <li>Condividi questa lista con i nuovi membri della tua alleanza: è spesso più utile di consigli generici.</li>
+        <li>Rivedi periodicamente questa checklist man mano che il tuo account cresce: alcuni errori cambiano forma (es. dai Duty Officer alle Città Subordinate).</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Errores comunes a evitar</h1>
       <div class="hazard"></div>

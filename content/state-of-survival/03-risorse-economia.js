@@ -1,75 +1,75 @@
 /* Contenuto tradotto del capitolo — State of Survival / 03 Resources & economy.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Resources & economy</h1>
+  it: `
+      <h1>Risorse ed economia</h1>
       <div class="hazard"></div>
 
-      <h2>Core resources</h2>
-      <p>State of Survival uses <strong>four core resources</strong>: <strong>Food, Wood, Metal and Gas</strong> (note: this is SoS's own naming — don't confuse it with "Meat/Coal/Steel/Gasoline," which belong to a different game in the same genre). The premium/hard currency is <strong>Biocaps</strong>.</p>
+      <h2>Risorse base</h2>
+      <p>State of Survival usa <strong>quattro risorse base</strong>: <strong>Food, Wood, Metal e Gas</strong> (attenzione: questa è la nomenclatura propria di SoS — non confonderla con "Meat/Coal/Steel/Gasoline", che appartengono a un altro gioco dello stesso genere). La valuta premium/hard è <strong>Biocaps</strong>.</p>
 
-      <h2>Acquiring resources</h2>
+      <h2>Come si ottengono le risorse</h2>
       <ul>
-        <li>Passive production from in-base resource buildings.</li>
-        <li>Supply Crates from your inventory.</li>
-        <li>Gathering Resource Tiles on the world map (9 tile levels; higher-level tiles hold more resources and sit progressively closer to the map center, the "<strong>Oasis</strong>"/"<strong>Capital</strong>").</li>
-        <li>Attacking/plundering other players' settlements.</li>
-        <li>Opening/recycling crates.</li>
-        <li>Killing Infected and rallying Infected Fiends.</li>
-        <li>Completing Intel missions.</li>
-        <li>Event participation.</li>
-        <li>Trading via the Market Stall / Supply Convoy.</li>
+        <li>Produzione passiva dagli edifici di risorse in base.</li>
+        <li>Casse di rifornimento dall'inventario.</li>
+        <li>Raccolta di tile di risorse sulla mappa del mondo (9 livelli di tile; i tile di livello più alto contengono più risorse e si trovano progressivamente più vicino al centro mappa, l'"<strong>Oasi</strong>"/"<strong>Capitale</strong>").</li>
+        <li>Attacco/saccheggio degli insediamenti di altri giocatori.</li>
+        <li>Apertura/riciclo di casse.</li>
+        <li>Uccisione di Infetti e rally contro i Fiend Infetti.</li>
+        <li>Completamento di missioni Intel.</li>
+        <li>Partecipazione agli eventi.</li>
+        <li>Commercio tramite il Market Stall / Supply Convoy.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Splitting a large gathering army into two smaller, equal marches gathers the same total resources in roughly half the time (as long as the tile's capacity supports it) — effectively doubling gathering throughput for the same number of march slots.
+        <span class="box-title">Consiglio Academy</span>
+        Dividere un grande esercito di raccolta in due marce più piccole e uguali raccoglie lo stesso totale di risorse in circa la metà del tempo (finché la capacità del tile lo supporta) — raddoppiando di fatto la resa di raccolta per lo stesso numero di slot marcia.
       </div>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Invest early in the Economic Talent tree's Wood/Food/Metal Haulage nodes to boost both gathering speed and march capacity for gathering runs.
+        <span class="box-title">Priorità</span>
+        Investi presto nei nodi Wood/Food/Metal Haulage dell'albero dei Talenti Economici per aumentare sia la velocità di raccolta sia la capacità di marcia per le spedizioni di raccolta.
       </div>
 
-      <h2>Resource protection</h2>
-      <p>The <strong>Warehouse</strong> building shields a portion of each resource type from being plundered when your base is attacked; upgrading it raises both the protected amount and how much can be listed for trade at the Trading Post.</p>
+      <h2>Protezione delle risorse</h2>
+      <p>L'edificio <strong>Warehouse</strong> protegge una parte di ogni tipo di risorsa dal saccheggio quando la tua base viene attaccata; potenziarlo aumenta sia la quantità protetta sia quanto puoi mettere in vendita al Trading Post.</p>
 
-      <h3>Shield items</h3>
+      <h3>Oggetti scudo</h3>
       <ul>
-        <li><strong>Peace Flare</strong> — general attack/recon shield, in 2h / 8h / 24h durations. Bought from the Alliance Store with Alliance Donation Coins; a handful of free 8-hour flares are granted periodically (roughly one per week from some sources), plus free 24-hour flares tied to State Warfare participation.</li>
-        <li><strong>Recon Jammer</strong> — blocks or degrades enemy recon attempts against your settlement (an enemy can still send a recon march but gets less detail). Flagged by guides as a "must-activate" buff during PvP events like Capital Clash or Reservoir Raid.</li>
+        <li><strong>Peace Flare</strong> — scudo generale anti-attacco/recon, in durate di 2h / 8h / 24h. Si compra nell'Alliance Store con le Alliance Donation Coins; vengono concessi periodicamente alcuni Peace Flare gratuiti da 8 ore (circa uno a settimana da alcune fonti), più Peace Flare gratuiti da 24 ore legati alla partecipazione a State Warfare.</li>
+        <li><strong>Recon Jammer</strong> — blocca o degrada i tentativi di recon nemici contro il tuo insediamento (un nemico può comunque inviare una marcia di recon ma ottiene meno dettagli). Segnalato dalle guide come un buff "da attivare sempre" durante eventi PvP come Capital Clash o Reservoir Raid.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Attacking or reconning someone else while your own Peace Flare is active immediately cancels your own shield.
+        <span class="box-title">Errore da evitare</span>
+        Attaccare o fare recon su qualcun altro mentre il tuo Peace Flare è attivo annulla immediatamente il tuo stesso scudo.
       </div>
 
-      <h2>Hospital, wounded troops & permanent losses</h2>
-      <p>This is the single most important defensive mechanic to understand clearly:</p>
+      <h2>Ospedale, truppe ferite e perdite permanenti</h2>
+      <p>Questa è la meccanica difensiva più importante da capire bene:</p>
       <ul>
-        <li>Wounded troops go to the <strong>Hospital</strong> first. Hospital capacity scales with its level (up to Plasma level 10 in recent updates, pushing total capacity into six figures on a maxed account).</li>
-        <li>A <strong>hard cap of 35% of a march's size</strong> applies to how many troops can become "heavily wounded" from a single lost battle — sending 100,000 troops into a losing fight caps heavy wounds at 35,000, no matter how badly the fight goes.</li>
-        <li>Once the Hospital is completely full, troops that would otherwise die are redirected to the <strong>Enlistment Office</strong> instead — but only <strong>70% of that overflow</strong> is captured there (30% is lost permanently); Enlistment Office capacity is <strong>4× Hospital capacity</strong>. Anything beyond the combined capacity is lost for good.</li>
-        <li><strong>Losses from attacking another player's settlement get no Enlistment Office safety net at all</strong> — those are always fully permanent losses, unlike defensive losses. Keep this in mind: reckless offense is far riskier than defense.</li>
-        <li>The Enlistment Office slowly accrues "<strong>Duty</strong>" over time (influenced by HQ level, current wounded count, daily task completion, and gathering activity); Duty is spent to convert enlisted survivors back into usable troops.</li>
-        <li><strong>Instant Healing</strong> can be used once every 24 hours to heal 10% of currently wounded troops instantly, at no resource cost — a valuable free "reset" after a bad fight.</li>
+        <li>Le truppe ferite vanno prima all'<strong>Hospital</strong>. La capacità dell'Hospital scala con il suo livello (fino al livello Plasma 10 negli aggiornamenti recenti, portando la capacità totale su un account maxato a sei cifre).</li>
+        <li>Un <strong>tetto massimo del 35% della dimensione di una marcia</strong> si applica a quante truppe possono diventare "gravemente ferite" da una singola battaglia persa — inviare 100.000 truppe in uno scontro perdente limita i feriti gravi a 35.000, non importa quanto vada male la battaglia.</li>
+        <li>Una volta che l'Hospital è completamente pieno, le truppe che altrimenti morirebbero vengono reindirizzate all'<strong>Enlistment Office</strong> — ma viene catturato solo il <strong>70% di quell'eccedenza</strong> (il 30% va perso permanentemente); la capacità dell'Enlistment Office è <strong>4× quella dell'Hospital</strong>. Tutto ciò che supera la capacità combinata è perso per sempre.</li>
+        <li><strong>Le perdite da un attacco all'insediamento di un altro giocatore non hanno alcuna rete di sicurezza dell'Enlistment Office</strong> — quelle sono sempre perdite completamente permanenti, a differenza delle perdite difensive. Questo è un punto critico da tenere a mente: l'attacco spericolato è molto più rischioso della difesa.</li>
+        <li>L'Enlistment Office accumula lentamente "<strong>Duty</strong>" nel tempo (influenzato dal livello QG, dal numero attuale di feriti, dal completamento di compiti giornalieri e dall'attività di raccolta); il Duty si spende per convertire i sopravvissuti arruolati in truppe di nuovo utilizzabili.</li>
+        <li><strong>Instant Healing</strong> può essere usata una volta ogni 24 ore per guarire istantaneamente il 10% delle truppe attualmente ferite, senza costo in risorse — un prezioso "reset" gratuito dopo una brutta battaglia.</li>
       </ul>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        Do not spend Biocaps on speedups or routine resource purchases — both are low-value uses since speedups accumulate naturally from Daily Rewards/Growth Missions/events, and resources should be farmed rather than bought.
+        <span class="box-title">Per giocatori F2P</span>
+        Non spendere Biocaps in speedup o acquisti di risorse ordinari — entrambi sono considerati usi a basso valore, dato che gli speedup si accumulano naturalmente da Daily Rewards/Growth Missions/eventi, e le risorse andrebbero farmate piuttosto che comprate.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Split gathering marches in two to double your throughput for the same march slots.</li>
-        <li>Keep the Warehouse upgraded in parallel with everything else: protect what you can't spend yet.</li>
-        <li>Remember: losses from attacking (not defending) have no Enlistment Office safety net.</li>
+        <li>Dividi le marce di raccolta in due per raddoppiare la resa a parità di slot marcia.</li>
+        <li>Tieni il Warehouse potenziato in parallelo con il resto: proteggi ciò che non puoi ancora spendere.</li>
+        <li>Ricorda: le perdite da attacco (non da difesa) non hanno rete di sicurezza dell'Enlistment Office.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Recursos y economía</h1>
       <div class="hazard"></div>

@@ -1,57 +1,57 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 12 Troops and tech tree.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Troops & tech tree</h1>
+  it: `
+      <h1>Truppe e albero tecnologico</h1>
       <div class="hazard"></div>
-      <p class="lead">The four troop types, T1-T5 tiers, and the Academy's Economic/Military research tree.</p>
+      <p class="lead">I quattro tipi di truppa, i tier T1-T5 e l'albero di ricerca Economico/Militare dell'Academy.</p>
 
-      <h2>Troop types</h2>
-      <p>Four troop types, each led by Commanders, in a rock-paper-scissors relationship: <strong>Cavalry beats Archers, Archers beat Infantry, Infantry beats Cavalry.</strong> Siege is weak against every combat troop type.</p>
+      <h2>Tipi di truppa</h2>
+      <p>Quattro tipi di truppa, ognuno guidato da Comandanti, in una relazione sasso-carta-forbici: <strong>Cavalleria batte Arcieri, Arcieri battono Fanteria, Fanteria batte Cavalleria.</strong> Il Siege è debole contro ogni tipo di truppa da combattimento.</p>
       <ul>
-        <li><strong>Infantry</strong> — the tank: highest defense/health, slowest march speed. Best for garrisons and city/fort defense; many infantry commanders carry healing talents suited to long fights.</li>
-        <li><strong>Cavalry</strong> — the offense/mobility unit: fastest march speed, well-rounded stats, single-target attack. Used for open-field combat and, above all, large-scale rally attacks.</li>
-        <li><strong>Archers</strong> — the damage/AOE unit: highest offensive output but low defense/health. Versatile across PvP, PvE, and (with the right commander) garrison defense.</li>
-        <li><strong>Siege</strong> — the utility unit: highest resource load (best for gathering and looting a captured city) but lowest combat stats and slowest march speed. Its unique combat use is bonus damage against Watchtowers/walls — sieges are never used in open field battles because they die instantly to any other troop type.</li>
+        <li><strong>Fanteria</strong> — il tank: massima difesa/salute, velocità di marcia più lenta. Ottima per guarnigioni e difesa città/forte; molti comandanti di fanteria portano talenti di cura adatti a combattimenti lunghi.</li>
+        <li><strong>Cavalleria</strong> — l'unità offesa/mobilità: velocità di marcia più alta, statistiche bilanciate, attacco single-target. Usata per il combattimento in campo aperto e, soprattutto, per attacchi in rally su larga scala.</li>
+        <li><strong>Arcieri</strong> — l'unità danno/AOE: la resa offensiva più alta ma bassa difesa/salute. Versatili in PvP, PvE e (con il comandante giusto) nella difesa in guarnigione.</li>
+        <li><strong>Siege</strong> — l'unità utility: il carico di risorse più alto (ottimo per raccolta e saccheggio di una città catturata) ma le statistiche di combattimento e la velocità di marcia più basse. Il suo uso unico in combattimento è il danno bonus contro Watchtower/mura — i siege non vengono mai usati in battaglie in campo aperto perché muoiono all'istante contro qualsiasi altro tipo di truppa.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        Rise of Kingdoms troops only go up to <strong>Tier 5 (T5)</strong> — there is no T10/T11 system in this game (that belongs to a different, similarly-structured title called Kingshot). Don't confuse the two when researching further.
+        <span class="box-title">Nota sulla terminologia</span>
+        Le truppe di Rise of Kingdoms arrivano solo fino a <strong>Tier 5 (T5)</strong> — non esiste un sistema T10/T11 in questo gioco (quello appartiene a un titolo diverso, con struttura simile, chiamato Kingshot). Non confondere i due giochi quando fai ulteriori ricerche.
       </div>
 
-      <p><strong>Troop tiers T1-T5</strong>, unlocked through Academy research, each exponentially stronger than the last:</p>
+      <p><strong>I tier di truppa T1-T5</strong>, sbloccati tramite ricerca all'Academy, ognuno esponenzialmente più forte del precedente:</p>
       <ul>
-        <li>T1-T2 are cheap, fast, and only relevant in the earliest game.</li>
-        <li>T3 is the first meaningful upgrade; all civilizations share identical T3 units.</li>
-        <li>T4 is the "backbone" tier most accounts reach around 10 million power; each civilization gets a specialized signature unit at this tier (see the table in chapter 3).</li>
-        <li>T5 is the endgame tier, unlocked around City Hall 25, typically not reached until roughly 45-50 million power — for F2P/low-spend accounts this can take about a year of steady play.</li>
+        <li>T1-T2 sono economici, veloci, e rilevanti solo nel gioco iniziale.</li>
+        <li>T3 è il primo vero upgrade significativo; tutte le civiltà condividono unità T3 identiche.</li>
+        <li>T4 è il tier "colonna portante" che la maggior parte degli account raggiunge intorno ai 10 milioni di potenza; ogni civiltà ottiene un'unità firma specializzata a questo tier (vedi tabella nel capitolo 3).</li>
+        <li>T5 è il tier endgame, sbloccato intorno a City Hall 25, tipicamente non raggiunto prima dei 45-50 milioni di potenza — per account F2P/basso spesa questo può richiedere circa un anno di gioco costante.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Don't insta-upgrade every troop the instant a new tier unlocks. Early on, train fresh troops of the new tier rather than converting old ones — you'll usually have spare capacity. Once at a steady state, upgrade tier N-2 into tier N instead of training from scratch.
+        <span class="box-title">Errore da evitare</span>
+        Non fare l'upgrade istantaneo di ogni truppa non appena si sblocca un nuovo tier. All'inizio, addestra truppe fresche del nuovo tier invece di convertire quelle vecchie — di solito avrai capacità di riserva. Una volta a regime, fai l'upgrade dal tier N-2 al tier N invece di addestrare da zero.
       </div>
 
-      <h2>Tech tree</h2>
-      <p>Research happens at the Academy, split into an <strong>Economic</strong> tree and a <strong>Military</strong> tree.</p>
-      <p><strong>Economic tree highlights:</strong> Masonry (+15% construction speed at max) and Engineering (+35% construction speed at max) together cut build time roughly in half; Writing (+10% Academy research speed) and Mathematics (+15% Academy research speed) both compound into all future research, making them priority picks. The first three columns of the Economic tree can be unlocked for free simply by visiting Villages on the map.</p>
-      <p><strong>Military tree</strong> is organized into progressive tiers, each unlocking new troop tiers and survivability/utility techs (Combat Tactics, Defensive Formation, Herbal Medicine act as universal buffs affecting all march types and are high priority once available; Medical Corps improves healing/recovery; Combined Arms and Encampment support large-scale war coordination). The top tier unlocks Tier 5 troops and requires both City Hall and Academy at level 25, plus a large stock of Books of Covenant.</p>
+      <h2>Albero tecnologico</h2>
+      <p>La ricerca avviene all'Academy, divisa in un albero <strong>Economico</strong> e uno <strong>Militare</strong>.</p>
+      <p><strong>Punti salienti dell'albero Economico:</strong> Masonry (+15% velocità costruzione al massimo) ed Engineering (+35% velocità costruzione al massimo) insieme dimezzano circa il tempo di costruzione; Writing (+10% velocità ricerca Academy) e Mathematics (+15% velocità ricerca Academy) si sommano su tutta la ricerca futura, rendendole scelte prioritarie. Le prime tre colonne dell'albero Economico possono essere sbloccate gratis semplicemente visitando i Villages sulla mappa.</p>
+      <p><strong>L'albero Militare</strong> è organizzato in tier progressivi, ognuno sblocca nuovi tier di truppa e tecnologie di sopravvivenza/utilità (Combat Tactics, Defensive Formation, Herbal Medicine agiscono come bonus universali che influenzano tutti i tipi di marcia e sono priorità alta appena disponibili; Medical Corps migliora cura/recupero; Combined Arms ed Encampment supportano il coordinamento della guerra su larga scala). Il tier più alto sblocca le truppe di Tier 5 e richiede sia City Hall che Academy al livello 25, più una grande scorta di Books of Covenant.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority (research order)</span>
-        New accounts — rush T3 troops, grab free Village tech immediately. Early-mid game — finish T3 military techs (Combat Tactics/Defensive Formation/Herbal Medicine) before jumping tiers. Mid game — rush T4 in one chosen troop specialization rather than spreading research across all three combat types; deprioritize Siege tech unless you're playing a dedicated siege/support role. Late game — max core techs before attempting T5, and lean on alliance research donations and the Scientist title (+10% research speed) to get there faster.
+        <span class="box-title">Priorità (ordine di ricerca)</span>
+        Account nuovi — rincorri le truppe T3, prendi subito la tech gratuita dei Villages. Metà gioco iniziale — completa le tecnologie militari T3 (Combat Tactics/Defensive Formation/Herbal Medicine) prima di saltare tier. Metà gioco — rincorri il T4 in una specializzazione di truppa scelta invece di spargere la ricerca su tutti e tre i tipi di combattimento; deprioritizza la tech Siege a meno che tu non giochi un ruolo dedicato a siege/supporto. Fine gioco — massimizza le tecnologie core prima di tentare il T5, e appoggiati a donazioni di ricerca d'alleanza e al titolo Scientist (+10% velocità ricerca) per arrivarci più in fretta.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Cavalry beats Archers, Archers beat Infantry, Infantry beats Cavalry: plan compositions accordingly.</li>
-        <li>Never train Siege for open-field combat: it dies instantly against any other troop type.</li>
-        <li>T5 is an endgame milestone: don't rush it before your core techs are solid.</li>
+        <li>Cavalleria batte Arcieri, Arcieri battono Fanteria, Fanteria batte Cavalleria: pianifica le composizioni di conseguenza.</li>
+        <li>Non addestrare mai Siege per il combattimento in campo aperto: muore all'istante contro qualsiasi altra truppa.</li>
+        <li>T5 è un traguardo di fine gioco: non affrettarti prima di aver consolidato le tecnologie core.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Tropas y árbol tecnológico</h1>
       <div class="hazard"></div>

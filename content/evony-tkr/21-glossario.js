@@ -1,36 +1,36 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary & quick reference</h1>
+  it: `
+      <h1>Glossario e riferimento rapido</h1>
       <div class="hazard"></div>
-      <p class="lead">Every in-game term explained in brief, handy when reading outside guides or community posts.</p>
+      <p class="lead">Tutti i termini del gioco spiegati in breve, utile quando leggi guide esterne o post della community.</p>
 
-      <h2>Glossary</h2>
+      <h2>Glossario</h2>
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td><strong>F2P</strong></td><td>Free-to-Play; a player who spends no (or minimal) real money</td></tr>
-        <tr><td><strong>KE</strong></td><td>Kill Event; the finale stage of the Server Monarch Competition, focused on eliminating enemy troops</td></tr>
-        <tr><td><strong>MC</strong></td><td>(Server) Monarch Competition; the first phase of an SvS cycle</td></tr>
-        <tr><td><strong>SW</strong></td><td>Server War; the second phase of an SvS cycle, where two servers directly battle for territory and the Throne</td></tr>
-        <tr><td><strong>SvS</strong></td><td>Server vs. Server; the combined MC + SW competitive event between two paired servers</td></tr>
-        <tr><td><strong>Rally</strong></td><td>A joint attack where an alliance member "sets" a march and others join troops into it, combining forces into one strike</td></tr>
-        <tr><td><strong>Reinforce</strong></td><td>Sending your troops to help defend an ally's city (distinct from joining a rally)</td></tr>
-        <tr><td><strong>Bubble / Shield</strong></td><td>A temporary protective shield that prevents your city from being attacked</td></tr>
-        <tr><td><strong>Rss</strong></td><td>Shorthand for "resources" (food/lumber/stone/ore)</td></tr>
-        <tr><td><strong>Coining / Heavy Coiner / Low Coiner</strong></td><td>Community slang for spending real money; "heavy coiner" spends a lot, "low coiner" spends little or nothing</td></tr>
-        <tr><td><strong>Layering</strong></td><td>Stacking multiple troop tiers/types together in a march or defense to force the enemy through several damage "layers"</td></tr>
-        <tr><td><strong>Duty Officer</strong></td><td>A General assigned to a specific building to passively boost its output</td></tr>
-        <tr><td><strong>Mayor</strong></td><td>A General assigned to lead/defend a Subordinate City</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td><strong>F2P</strong></td><td>Free-to-Play; un giocatore che non spende (o spende il minimo) soldi reali</td></tr>
+        <tr><td><strong>KE</strong></td><td>Kill Event; la fase finale della Server Monarch Competition, focalizzata sull'eliminazione di truppe nemiche</td></tr>
+        <tr><td><strong>MC</strong></td><td>(Server) Monarch Competition; la prima fase di un ciclo SvS</td></tr>
+        <tr><td><strong>SW</strong></td><td>Server War; la seconda fase di un ciclo SvS, dove due server si scontrano direttamente per il territorio e il Trono</td></tr>
+        <tr><td><strong>SvS</strong></td><td>Server vs Server; l'evento competitivo combinato MC + SW tra due server abbinati</td></tr>
+        <tr><td><strong>Rally</strong></td><td>Un attacco congiunto in cui un membro dell'alleanza "imposta" una marcia e altri vi uniscono le proprie truppe, unendo le forze in un unico colpo</td></tr>
+        <tr><td><strong>Reinforce (Rinforzo)</strong></td><td>Mandare le proprie truppe ad aiutare a difendere la città di un alleato (diverso dall'unirsi a un rally)</td></tr>
+        <tr><td><strong>Bubble / Shield (Scudo)</strong></td><td>Uno scudo protettivo temporaneo che impedisce alla tua città di essere attaccata</td></tr>
+        <tr><td><strong>Rss</strong></td><td>Abbreviazione per "risorse" (food/lumber/stone/ore)</td></tr>
+        <tr><td><strong>Coining / Heavy Coiner / Low Coiner</strong></td><td>Gergo della community per indicare la spesa di soldi reali; "heavy coiner" spende molto, "low coiner" spende poco o niente</td></tr>
+        <tr><td><strong>Layering</strong></td><td>Impilare più tier/tipi di truppa insieme in una marcia o in difesa per costringere il nemico ad attraversare più "strati" di danno</td></tr>
+        <tr><td><strong>Duty Officer</strong></td><td>Un Generale assegnato a un edificio specifico per potenziarne passivamente la resa</td></tr>
+        <tr><td><strong>Mayor (Sindaco)</strong></td><td>Un Generale assegnato a guidare/difendere una Città Subordinata</td></tr>
       </table></div>
 
-      <p>Some terms circulate in the community of other similar strategy games, like Lords Mobile or Rise of Kingdoms: if a name sounds familiar from another game but you don't find it in this list, check before using it — it may not exist in Evony TKR.</p>
+      <p>Alcuni termini circolano nella community di altri strategici simili, come Lords Mobile o Rise of Kingdoms: se un nome ti suona familiare da un altro gioco ma non lo trovi in questa lista, verifica prima di usarlo — potrebbe non esistere in Evony TKR.</p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Use this chapter as a quick reference when reading outside guides or community posts.</li>
-        <li>Double-check specific game terms (KE, MC, SW) when following an SvS guide: exact terminology is often taken for granted.</li>
-        <li>Share this page with new alliance members coming from other strategy games.</li>
+        <li>Usa questo capitolo come riferimento veloce quando leggi guide esterne o post della community.</li>
+        <li>Ricontrolla i termini di gioco specifici (KE, MC, SW) quando segui una guida SvS: la terminologia esatta viene spesso data per scontata.</li>
+        <li>Condividi questa pagina con i nuovi membri della tua alleanza che arrivano da altri giochi strategici.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Glosario y referencia rápida</h1>
       <div class="hazard"></div>

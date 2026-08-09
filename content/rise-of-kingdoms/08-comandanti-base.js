@@ -1,56 +1,56 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 08 Commander system basics.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Commanders: the basics</h1>
+  it: `
+      <h1>Comandanti: le basi</h1>
       <div class="hazard"></div>
-      <p class="lead">Roles, rarity tiers, levelling mechanics, and how pairing with a second commander works.</p>
+      <p class="lead">Ruoli, rarità, meccaniche di livellamento e come funziona l'abbinamento con un secondo comandante.</p>
 
-      <p>Commanders are named historical figures who lead marches, boost stats through skills and talents, and are required for nearly all combat and gathering actions.</p>
+      <p>I Comandanti sono figure storiche che guidano le marce, potenziano le statistiche tramite skill e talenti, e sono richiesti per quasi ogni azione di combattimento e raccolta.</p>
 
-      <h2>Roles a commander can fill</h2>
+      <h2>Ruoli che un comandante può ricoprire</h2>
       <ul>
-        <li><strong>PvE hunting</strong> — killing neutral Barbarians for XP and rewards.</li>
-        <li><strong>PvE/PvP rally leader</strong> — attacking Barbarian Forts, Passes, Holy Sites, or enemy cities as part of a rally.</li>
-        <li><strong>Garrison/defense</strong> — a primary + secondary pair assigned to your Wall (or an alliance stronghold) to auto-defend against incoming attacks.</li>
-        <li><strong>Gathering</strong> — sent to resource tiles to boost gathering speed and load.</li>
-        <li><strong>Rally join/reinforcement</strong> — supporting someone else's rally; here march speed and support/debuff talents matter more than raw offense.</li>
+        <li><strong>Caccia PvE</strong> — uccidere Barbarians neutrali per XP e ricompense.</li>
+        <li><strong>Leader di rally PvE/PvP</strong> — attaccare Barbarian Fort, Passes, Holy Site, o città nemiche come parte di un rally.</li>
+        <li><strong>Guarnigione/difesa</strong> — una coppia primario + secondario assegnata al tuo Wall (o a una roccaforte d'alleanza) per difendere automaticamente dagli attacchi in arrivo.</li>
+        <li><strong>Raccolta</strong> — inviato su tile di risorse per aumentare velocità di raccolta e carico.</li>
+        <li><strong>Unione a un rally/rinforzo</strong> — supporto al rally di qualcun altro; qui contano di più velocità di marcia e talenti di supporto/debuff rispetto all'attacco puro.</li>
       </ul>
 
-      <h2>Rarity tiers</h2>
-      <p>Four tiers, weakest to strongest: <strong>Advanced → Elite → Epic → Legendary</strong>. Advanced/Elite are cheap and fast to obtain but weak — mainly useful for dedicated gathering roles. Epic is the mid-game/F2P workhorse tier. Legendary is the hardest to obtain (mostly through gold/sovereign Tavern keys) and the strongest.</p>
+      <h2>Livelli di rarità</h2>
+      <p>Quattro tier, dal più debole al più forte: <strong>Advanced → Elite → Epic → Legendary</strong>. Advanced/Elite sono economici e veloci da ottenere ma deboli — utili principalmente per ruoli di raccolta dedicati. Epic è il tier "cavallo di battaglia" di metà gioco/F2P. Legendary è il più difficile da ottenere (soprattutto tramite chiavi Taverna oro/sovereign) e il più forte.</p>
 
-      <h2>Levelling mechanics</h2>
+      <h2>Meccaniche di livellamento</h2>
       <ul>
-        <li>Commanders gain <strong>XP</strong> from fighting Barbarians, Holy Site Guardians, and other neutral units, or from Experience Tomes.</li>
-        <li><strong>Star level</strong> (separate from XP level) is raised using <strong>Starlight Sculptures</strong>; each star raises the max XP level cap by 10, up to level 60 at 6 stars. Star level also unlocks additional skill slots — reaching <strong>3-star</strong> is the key threshold, since it unlocks secondary-commander pairing on marches.</li>
-        <li>Every commander has exactly one active skill (usually triggers at 1000 Rage) plus 3-4 passive skills, each levelled 1 through 5 using Commander Sculptures.</li>
-        <li>Epic and Legendary commanders get a 5th "Expertise/Mastery" skill, which only unlocks once all four base skills are at level 5.</li>
-        <li>Fully maxing all four base skills costs roughly: <strong>Legendary 690 sculptures, Epic 440, Elite 340, Advanced 240</strong>. You need 10 sculptures of a given commander just to unlock them initially.</li>
+        <li>I comandanti guadagnano <strong>XP</strong> combattendo Barbarians, Holy Site Guardians e altre unità neutrali, oppure tramite Experience Tomes.</li>
+        <li>Il <strong>livello stella</strong> (separato dal livello XP) si alza usando le <strong>Starlight Sculptures</strong>; ogni stella alza il tetto massimo di livello XP di 10, fino al livello 60 a 6 stelle. Il livello stella sblocca anche slot skill aggiuntivi — raggiungere <strong>3 stelle</strong> è la soglia chiave, perché sblocca l'abbinamento con un comandante secondario nelle marce.</li>
+        <li>Ogni comandante ha esattamente una skill attiva (di solito si attiva a 1000 Rage) più 3-4 skill passive, ognuna livellabile da 1 a 5 usando le Commander Sculptures.</li>
+        <li>I comandanti Epic e Legendary ottengono una 5ª skill "Expertise/Mastery", che si sblocca solo quando tutte e quattro le skill base sono al livello 5.</li>
+        <li>Massimizzare completamente tutte e quattro le skill base costa circa: <strong>Legendary 690 sculture, Epic 440, Elite 340, Advanced 240</strong>. Servono 10 sculture di un dato comandante solo per sbloccarlo inizialmente.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Not every commander benefits from being levelled evenly. Some (Cao Cao, El Cid, Guan Yu, Lu Bu, Tomyris) are strongest with a 5/1/1/1 skill spread, since only their first skill really matters — dumping sculptures evenly across all four skills wastes resources on commanders like these. Others (Attila, Chandragupta Maurya, Genghis Khan, Wu Zetian, Zenobia) are genuinely worth maxing 5/5/5/5.
+        <span class="box-title">Errore da evitare</span>
+        Non tutti i comandanti beneficiano di un livellamento uniforme. Alcuni (Cao Cao, El Cid, Guan Yu, Lu Bu, Tomyris) sono più forti con una distribuzione skill 5/1/1/1, dato che conta davvero solo la loro prima skill — investire sculture in modo uniforme su tutte e quattro le skill spreca risorse su comandanti come questi. Altri (Attila, Chandragupta Maurya, Genghis Khan, Wu Zetian, Zenobia) valgono davvero un massimo 5/5/5/5.
       </div>
 
-      <h2>Secondary commander pairing</h2>
-      <p>Once a commander reaches 3-star, it can be paired with a second commander on the same march — one primary, one secondary. <strong>Only the primary commander's talent points apply in battle</strong> — the secondary contributes only its active/passive skills, not its talents. Good pairings complement the primary's damage sequence with the secondary's debuffs or buffs.</p>
+      <h2>Abbinamento con un secondo comandante</h2>
+      <p>Una volta che un comandante raggiunge 3 stelle, può essere abbinato a un secondo comandante nella stessa marcia — uno primario, uno secondario. <strong>Solo i punti talento del comandante primario si applicano in battaglia</strong> — il secondario contribuisce solo con le sue skill attive/passive, non con i suoi talenti. Le buone coppie completano la sequenza di danno del primario con i debuff o buff del secondario.</p>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        Don't invest talent points into a commander you intend to use purely as a secondary — those points have zero effect on combat. Save talent investment for primary commanders only.
+        <span class="box-title">Per giocatori F2P</span>
+        Non investire punti talento su un comandante che intendi usare puramente come secondario — quei punti hanno effetto zero in combattimento. Riserva l'investimento in talenti solo ai comandanti primari.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>3-star is the key threshold: you can't pair a second commander before that.</li>
-        <li>Not every commander wants 5/5/5/5: check its recommended skill profile first.</li>
-        <li>The secondary only contributes skills, never talents: don't waste talent points on it.</li>
+        <li>3 stelle è la soglia chiave: prima di allora non puoi abbinare un secondo comandante.</li>
+        <li>Non tutti i comandanti vogliono 5/5/5/5: verifica prima il loro profilo di skill consigliato.</li>
+        <li>Il secondario contribuisce solo con le skill, mai con i talenti: non sprecare punti talento su di lui.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Comandantes: los fundamentos</h1>
       <div class="hazard"></div>

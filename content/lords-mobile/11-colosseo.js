@@ -1,38 +1,38 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 11 Colosseum (PvP Arena).
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Colosseum (PvP Arena)</h1>
+  it: `
+      <h1>Colosseo (Arena PvP)</h1>
       <div class="hazard"></div>
-      <p class="lead">The in-Kingdom PvP arena: how ranking works, the rewards, and the best Heroes to field.</p>
+      <p class="lead">L'arena PvP interna al tuo Regno: come funziona il ranking, le ricompense e i migliori Eroi da schierare.</p>
 
-      <h2>How it works</h2>
+      <h2>Come funziona</h2>
       <ul>
-        <li>Unlocked at <strong>Castle Level 10</strong>.</li>
-        <li>Players field up to <strong>5 Heroes</strong> in an auto-battle against another player's preset defense team — matches happen only <strong>within your own Kingdom</strong>.</li>
-        <li>Battles <strong>auto-resolve instantly</strong> on deploy; leaving the screen doesn't change the outcome.</li>
-        <li><strong>Ranking mechanic</strong>: beating a higher-ranked opponent swaps your ranks; climbing gets harder (smaller rank gains) the closer you get to the top.</li>
-        <li>Rankings and Gem rewards recalculate every 3 hours; the #1 player in a Kingdom can earn roughly 500 Gems per cycle.</li>
-        <li><strong>5 entries reset daily.</strong> Victories also grant Hero EXP.</li>
+        <li>Si sblocca al <strong>Castello livello 10</strong>.</li>
+        <li>I giocatori schierano fino a <strong>5 Eroi</strong> in un auto-battle contro la squadra difensiva preimpostata di un altro giocatore — gli scontri avvengono solo <strong>all'interno del tuo Regno</strong>.</li>
+        <li>Le battaglie si <strong>risolvono automaticamente e all'istante</strong> allo schieramento; uscire dalla schermata non cambia l'esito.</li>
+        <li><strong>Meccanica di ranking</strong>: battere un avversario con posizione più alta scambia i ranghi; salire diventa più difficile (guadagni di rango più piccoli) man mano che ti avvicini alla vetta.</li>
+        <li>Le classifiche e le ricompense in Gemme si ricalcolano ogni 3 ore; il giocatore #1 di un Regno può guadagnare circa 500 Gemme per ciclo.</li>
+        <li><strong>5 tentativi si resettano ogni giorno.</strong> Le vittorie garantiscono anche EXP agli Eroi.</li>
       </ul>
 
-      <h2>Meta Heroes</h2>
+      <h2>Eroi meta</h2>
       <p>Rose Knight, Prima Donna, Demon Slayer, Lore Weaver (healer), Grove Guardian, Witch Doll, Trickster, Black Crow.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Balance tank / damage / support roles in your Colosseum team rather than stacking pure damage-dealers — a common beginner mistake that loses to well-rounded comps.
+        <span class="box-title">Consiglio Academy</span>
+        Bilancia i ruoli tank / danno / supporto nella tua squadra da Colosseo invece di accumulare solo Eroi da danno puro — un errore comune da principianti che perde contro formazioni ben equilibrate.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Check an opponent's defense team before challenging them: you can spot their weak points from the composition.</li>
-        <li>Don't burn all 5 daily entries at once while you're still experimenting with your lineup.</li>
-        <li>Climbing too fast can put you up against much stronger opponents: sometimes it's worth consolidating before pushing further.</li>
+        <li>Controlla la squadra difensiva di un avversario prima di sfidarlo: puoi intuire i suoi punti deboli dalla composizione.</li>
+        <li>Non sprecare tutti e 5 i tentativi giornalieri in un colpo solo se stai ancora sperimentando la formazione.</li>
+        <li>Salire troppo in fretta può metterti contro avversari molto più forti: a volte conviene consolidare la posizione prima di spingere oltre.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Colosseum (Arena PvP)</h1>
       <div class="hazard"></div>

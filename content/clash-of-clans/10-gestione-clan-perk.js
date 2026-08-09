@@ -1,45 +1,45 @@
 /* Contenuto tradotto del capitolo — Clash of Clans / 10 Clan Management & Perks.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Clan management & perks</h1>
+  it: `
+      <h1>Gestione del clan e perk</h1>
       <div class="hazard"></div>
-      <p class="lead">An active, well-organized clan is worth more than any single upgrade: it unlocks donations, wars, Clan Games and Raid Weekends. Understanding roles and perks helps you pick the right clan, or run one.</p>
+      <p class="lead">Un clan attivo e ben organizzato vale più di qualsiasi singolo upgrade: dà accesso a donazioni, guerre, Clan Games e Raid Weekend. Capire ruoli e perk aiuta a scegliere il clan giusto o a gestirne uno.</p>
 
-      <h2>Clan roles</h2>
+      <h2>Ruoli nel clan</h2>
       <div class="table-wrap"><table>
-        <tr><th>Role</th><th>Permissions</th></tr>
-        <tr><td>Leader</td><td>Full control — starts/declares wars, changes all clan settings, promotes/demotes/kicks anyone, transfers leadership. Automatically assigned to whoever founded the clan; can auto-transfer to a Co-Leader after 60+ days of inactivity.</td></tr>
-        <tr><td>Co-Leader</td><td>Nearly all Leader powers except a few top-level settings — can invite/kick members, promote/demote up to Elder, start wars, and manage war/CWL rosters.</td></tr>
-        <tr><td>Elder</td><td>Can invite new members and kick regular Members (not other Elders, Co-Leaders, or the Leader). Typically an earned trust rank for active, reliable players.</td></tr>
-        <tr><td>Member</td><td>Full participation in Wars, CWL, Clan Games, and donations, with no administrative permissions.</td></tr>
+        <tr><th>Ruolo</th><th>Permessi</th></tr>
+        <tr><td>Leader</td><td>Controllo completo — avvia/dichiara guerre, cambia tutte le impostazioni del clan, promuove/degrada/espelle chiunque, trasferisce la leadership. Assegnato automaticamente a chi ha fondato il clan; può trasferirsi automaticamente a un Co-Leader dopo 60+ giorni di inattività.</td></tr>
+        <tr><td>Co-Leader</td><td>Quasi tutti i poteri del Leader tranne alcune impostazioni di massimo livello — può invitare/espellere membri, promuovere/degradare fino a Elder, avviare guerre e gestire i roster di guerra/CWL.</td></tr>
+        <tr><td>Elder</td><td>Può invitare nuovi membri ed espellere Membri normali (non altri Elder, Co-Leader o il Leader). Tipicamente un rango di fiducia guadagnato dai giocatori attivi e affidabili.</td></tr>
+        <tr><td>Membro</td><td>Partecipazione piena a guerre, CWL, Clan Games e donazioni, senza permessi amministrativi.</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Keep the Co-Leader count small and reserved for genuinely trusted, active veterans; over-promoting risks mismanaged wars or rosters. Use Elder as the reward tier for reliable regulars who don't need administrative power.
+        <span class="box-title">Consiglio Academy</span>
+        Tieni basso il numero di Co-Leader e riservalo a veterani davvero fidati e attivi: promuovere troppo rischia guerre o roster gestiti male. Usa Elder come rango premio per i regolari affidabili che non hanno bisogno di potere amministrativo.
       </div>
 
-      <h2>Clan Perks (unlocked via Clan Level / Clan XP)</h2>
-      <p>Clan XP accumulates from war wins, Clan Games tiers, and Raid Weekends, raising the clan's level and unlocking:</p>
+      <h2>Perk del clan (sbloccati con livello/XP del clan)</h2>
+      <p>L'XP del clan si accumula da vittorie in guerra, livelli dei Clan Games e Raid Weekend, aumentando il livello del clan e sbloccando:</p>
       <ul>
-        <li><strong>Donation Limit</strong> — raises how many troops (and eventually spells/Siege Machines) can be donated per request above the base amount.</li>
-        <li><strong>War Loot Bonus</strong> — improves at Clan Levels 3, 5, 7, and 9, adding extra bonus war loot on top of the base win bonus.</li>
-        <li><strong>Donation Upgrade</strong> — automatically upgrades the level of troops/spells donated to a clanmate; improves at Clan Levels 5 and 10.</li>
+        <li><strong>Limite di donazione</strong> — aumenta quante truppe (ed eventualmente incantesimi/macchine d'assedio) si possono donare per richiesta oltre la base.</li>
+        <li><strong>Bonus bottino di guerra</strong> — migliora ai livelli clan 3, 5, 7 e 9, aggiungendo bottino di guerra bonus oltre al bonus base di vittoria.</li>
+        <li><strong>Upgrade donazione</strong> — potenzia automaticamente il livello di truppe/incantesimi donati a un compagno di clan; migliora ai livelli clan 5 e 10.</li>
       </ul>
 
       <h2>Clan Games</h2>
-      <p>A recurring monthly event offering a shared set of challenge tasks (attacking, donating, upgrading, spending resources, and similar) split across Home Village and Builder Base tasks. Completing tasks earns points counting toward the clan's shared total; six reward tiers unlock as the clan's combined point total rises, each offering a choice of one of three rewards (resources, Gems, or Magic Items). Individual players can earn up to a large personal point cap per event, with an extra bonus reward pick available after reaching a set personal threshold.</p>
+      <p>Un evento mensile ricorrente con un set condiviso di obiettivi (attaccare, donare, potenziare, spendere risorse e simili) suddivisi tra compiti di Home Village e Builder Base. Completare i compiti guadagna punti che contano per il totale condiviso del clan; sei livelli di ricompensa si sbloccano man mano che il totale punti combinato del clan sale, ognuno con la scelta tra una di tre ricompense (risorse, Gemme o Oggetti Magici). Ogni giocatore può guadagnare fino a un ampio tetto personale di punti per evento, con una ricompensa bonus extra disponibile dopo aver raggiunto una soglia personale.</p>
 
-      <p class="sentinel-hint">When a clanmate requests reinforcements or an event like Clan Games starts, the game sends a notification that's easy to miss among the rest. <strong>Sentinel</strong> can watch for words like <code>donation</code> or <code>clan games</code> and turn them into a real alarm you won't overlook. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Quando un compagno di clan chiede rinforzi o inizia un evento come i Clan Games, il gioco manda una notifica che si perde facilmente tra le altre. <strong>Sentinel</strong> può vigilare parole come <code>donation</code> o <code>clan games</code> e trasformarle in un allarme reale che non passa inosservato. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Save "bankable" tasks — troop donations, spell brewing, obstacle clearing — for the days just before Clan Games starts, so points can be burned through quickly once the event opens. A fuller, more active roster clears the shared tier thresholds faster and lets everyone play at a relaxed pace rather than grinding to their own personal cap alone.
+        <span class="box-title">Consiglio Academy</span>
+        Conserva i compiti "accumulabili" — donazioni di truppe, preparazione incantesimi, pulizia ostacoli — per i giorni appena prima dell'inizio dei Clan Games, così i punti si bruciano in fretta appena l'evento apre. Un roster più pieno e attivo supera prima le soglie condivise e lascia tutti giocare con calma invece di macinare da soli fino al proprio tetto personale.
       </div>
-`,
+    `,
   es: `
       <h1>Gestión del clan y perks</h1>
       <div class="hazard"></div>

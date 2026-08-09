@@ -1,32 +1,32 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 14 Radar Missions & Exploration.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Radar missions & exploration</h1>
+  it: `
+      <h1>Missioni radar ed esplorazione</h1>
       <div class="hazard"></div>
 
-      <p><strong>Radar Missions</strong> are daily PvE tasks unlocked once the <strong>Radar Vehicle</strong> is built (available after clearing a handful of early levels).</p>
+      <p>Le <strong>Missioni Radar</strong> sono compiti PvE giornalieri sbloccati una volta costruito il <strong>Veicolo Radar</strong> (disponibile dopo aver superato una manciata di livelli iniziali).</p>
 
-      <h2>What you get</h2>
-      <p>Rewards include: Food, Coins, Iron, hero experience, in-game currency and rare items such as drone parts or recruit tickets (used for hero recruitment).</p>
+      <h2>Cosa ottieni</h2>
+      <p>Le ricompense includono: Cibo, Monete, Ferro, esperienza eroe, valuta di gioco e oggetti rari come componenti drone o biglietti di reclutamento (usati per il reclutamento eroi).</p>
 
-      <h2>How it works</h2>
-      <p>The Radar Vehicle is what "transports" the player into the exploration/wasteland map where these missions take place. <strong>Stamina</strong> is consumed to run missions: plan usage around free stamina claims (see the Chapter 16 checklist) to avoid waste.</p>
+      <h2>Come funziona</h2>
+      <p>Il Veicolo Radar è ciò che "trasporta" il giocatore nella mappa di esplorazione/terre desolate dove si svolgono queste missioni. Si consuma <strong>stamina</strong> per eseguire le missioni: pianifica l'uso attorno alle raccolte gratuite di stamina (vedi la checklist del capitolo 16) per non sprecarla.</p>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P note</span>
-        Never leave stamina capped for too long: the overflow is wasted. Run radar missions daily, right after your free claims.
+        <span class="box-title">Nota F2P</span>
+        Non lasciare mai la stamina al massimo per troppo tempo: si spreca quella eccedente. Consuma le missioni radar quotidianamente, subito dopo le raccolte gratuite.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Run radar missions every day: they're a reliable, low-pressure reward source.</li>
-        <li>Claim both free stamina refills before spending on missions, to avoid wasting overflow stamina.</li>
-        <li>Watch for recruit tickets among the rewards: they feed the hero recruitment in Chapter 6.</li>
+        <li>Fai le missioni radar ogni giorno: sono una fonte di premi affidabile e a bassa pressione.</li>
+        <li>Reclama entrambe le raccolte gratuite di stamina prima di consumare le missioni, per non sprecare stamina in eccesso.</li>
+        <li>Tieni d'occhio i biglietti di reclutamento tra le ricompense: alimentano il reclutamento eroi del capitolo 6.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Misiones de radar y exploración</h1>
       <div class="hazard"></div>

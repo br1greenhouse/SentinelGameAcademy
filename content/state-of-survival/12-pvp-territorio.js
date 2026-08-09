@@ -1,55 +1,55 @@
 /* Contenuto tradotto del capitolo — State of Survival / 12 PvP & territory.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>PvP & territory</h1>
+  it: `
+      <h1>PvP e territorio</h1>
       <div class="hazard"></div>
 
-      <h2>Attacking</h2>
-      <p>Always <strong>recon before attacking</strong> (costs resources; needs Lookout Tower level ~22+ for full detail) — reveals troop counts, hidden troops, pillageable resources, tech/skill stats, and crucially whether the target has incoming reinforcements. Recommended attacking composition: <strong>60% Infantry / 20% Riders / 20% Hunters</strong>. Set combat-focused Chief Talents before attacking (Infantry defense/health, Hunter lethality/attack), and activate skills like "Emergency Dressing," which converts 30% of would-be troop deaths into wounded instead.</p>
-      <p>A failed attack costs roughly <strong>35% dead / 10% heavily wounded / 55% lightly wounded</strong> of the march (proportions vary with march size).</p>
+      <h2>Attaccare</h2>
+      <p>Fai sempre <strong>recon prima di attaccare</strong> (costa risorse; richiede Lookout Tower livello ~22+ per il dettaglio completo) — rivela il conteggio truppe, truppe nascoste, risorse saccheggiabili, statistiche di tech/skill, e cosa fondamentale se il bersaglio ha rinforzi in arrivo. Composizione d'attacco raccomandata: <strong>60% Infanteria / 20% Rider / 20% Hunter</strong>. Imposta Talenti del Capo focalizzati sul combattimento prima di attaccare (difesa/salute Infanteria, letalità/attacco Hunter), e attiva skill come "Emergency Dressing", che converte il 30% delle morti di truppe che avverrebbero altrimenti in feriti.</p>
+      <p>Un attacco fallito costa circa <strong>35% morti / 10% gravemente feriti / 55% lievemente feriti</strong> della marcia (le proporzioni variano con la dimensione della marcia).</p>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Attacking without scouting first is the most commonly cited PvP mistake — it leads to marches being wrecked by hidden defenders or reinforcements the attacker didn't detect.
+        <span class="box-title">Errore da evitare</span>
+        Attaccare senza fare prima scouting è l'errore PvP più citato — porta a marce distrutte da difensori nascosti o rinforzi che l'attaccante non ha rilevato.
       </div>
 
-      <h2>Defending</h2>
+      <h2>Difendersi</h2>
       <ul>
-        <li><strong>Peace Flare</strong> (2h/8h/24h shield) and <strong>Recon Jammer</strong> (blocks/degrades enemy recon) — see Chapter 3 for details.</li>
-        <li><strong>Blast Shelter</strong> — hides a march of troops for a chosen duration, used to dodge an incoming crushing attack.</li>
-        <li><strong>Lookout Tower</strong> — at max level, gives advance warning plus incoming march details (troop count, heroes, gear, ETA), enabling a reinforce/evacuate/brace decision.</li>
-        <li><strong>Barricade</strong> — the core defensive structure; a lost defense burns the barricade for a cooldown period, worse if hit repeatedly in quick succession.</li>
-        <li><strong>Patrol heroes</strong> should be manually assigned to defense duty rather than relying on default auto-assignment, since not every auto-picked hero has defense-relevant skills.</li>
-        <li><strong>Reinforcement</strong> from allies is one of the strongest defensive tools — reinforcing troops fight using the reinforcer's own combat stats, so a strong ally reinforcing a weak player massively boosts effective defense.</li>
+        <li><strong>Peace Flare</strong> (scudo 2h/8h/24h) e <strong>Recon Jammer</strong> (blocca/degrada il recon nemico) — vedi capitolo 3 per i dettagli.</li>
+        <li><strong>Blast Shelter</strong> — nasconde una marcia di truppe per una durata scelta, usato per schivare un attacco schiacciante in arrivo.</li>
+        <li><strong>Lookout Tower</strong> — al livello massimo, dà un avviso anticipato più i dettagli della marcia in arrivo (conteggio truppe, eroi, equip, ETA), permettendo una decisione informata di rinforzo/evacuazione/preparazione.</li>
+        <li><strong>Barricade</strong> — la struttura difensiva centrale; una difesa persa brucia la barricata per un periodo di cooldown, peggio se colpita ripetutamente in rapida successione.</li>
+        <li>Gli eroi <strong>Patrol</strong> vanno assegnati manualmente al servizio di difesa piuttosto che affidarsi all'assegnazione automatica di default, dato che non ogni eroe scelto automaticamente ha skill rilevanti per la difesa.</li>
+        <li>Il <strong>rinforzo</strong> dagli alleati è uno degli strumenti difensivi più forti — le truppe di rinforzo combattono usando le statistiche di combattimento del rinforzatore, quindi un alleato forte che rinforza un giocatore debole aumenta massicciamente la difesa effettiva.</li>
       </ul>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Keep the Lookout Tower and Assembly Point upgraded early — advance warning and reinforcement capacity are cheap, high-value defensive investments relative to raw troop numbers.
+        <span class="box-title">Priorità</span>
+        Tieni Lookout Tower e Assembly Point potenziati fin da subito — avviso anticipato e capacità di rinforzo sono investimenti difensivi economici e ad alto valore rispetto al puro numero di truppe.
       </div>
 
-      <p class="sentinel-hint">An expiring Peace Flare shield or an incoming march spotted by the Lookout Tower are moments you can't afford to discover late: set up <strong>Sentinel</strong> on words like <code>shield</code> or <code>incoming</code> for a real alarm even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Uno scudo Peace Flare in scadenza o una marcia in arrivo rilevata dal Lookout Tower sono momenti in cui non puoi permetterti di scoprirlo in ritardo: imposta <strong>Sentinel</strong> su parole come <code>shield</code> o <code>incoming</code> per un allarme reale anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>New/returning player protection</h2>
-      <p>New accounts get an initial peace period (roughly 3 days) during which they can't be attacked — voided immediately if the new player attacks or recons anyone else. Returning/lapsed players get Return of the Brave event buffs plus alliance welcome gifts rather than a hard shield.</p>
+      <h2>Protezione per giocatori nuovi/di ritorno</h2>
+      <p>Gli account nuovi hanno un periodo di pace iniziale (circa 3 giorni) durante cui non possono essere attaccati — annullato immediatamente se il nuovo giocatore attacca o fa recon su qualcun altro. I giocatori di ritorno/inattivi ottengono i buff dell'evento Return of the Brave più regali di benvenuto dall'alleanza invece di uno scudo rigido.</p>
 
-      <h2>Migration & server merges</h2>
+      <h2>Migrazioni e fusioni di server</h2>
       <ul>
-        <li><strong>State Merge:</strong> FunPlus periodically merges under-populated older states into a designated "main state" (each main state can absorb 1–4 sub-states); affected players get about a week's advance notice, and generous compensation is distributed after the merge.</li>
-        <li><strong>State Transfer:</strong> a separate, player-initiated feature — accounts inactive 60+ days with HQ level 12+ become eligible to transfer to a different state voluntarily.</li>
-        <li><strong>Relocation items:</strong> Random Relocator (random spot in current state), Advanced Relocator (choose exact destination), Alliance Relocator (nearest open plot near your alliance's HQ/leader — relocating into Alliance Territory grants gathering bonuses and troop buffs while garrisoned there).</li>
+        <li><strong>State Merge:</strong> FunPlus fonde periodicamente Stati sottopopolati più vecchi in uno Stato principale designato (ogni Stato principale può assorbire da 1 a 4 sotto-stati); i giocatori coinvolti ricevono circa una settimana di preavviso, e viene distribuito un compenso generoso dopo la fusione.</li>
+        <li><strong>State Transfer:</strong> una funzionalità separata, avviata dal giocatore — gli account inattivi da 60+ giorni con QG livello 12+ diventano idonei per trasferirsi volontariamente in un altro Stato.</li>
+        <li><strong>Oggetti di ricollocazione:</strong> Random Relocator (posto casuale nello Stato attuale), Advanced Relocator (scegli la destinazione esatta), Alliance Relocator (posto aperto più vicino vicino a HQ/leader dell'alleanza — ricollocarsi nel Territorio di Alleanza concede bonus di raccolta e potenziamenti truppe mentre sei di guarnigione lì).</li>
       </ul>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Always recon before attacking: without scouting you risk hidden defenders or reinforcements.</li>
-        <li>Manage Peace Flare and Recon Jammer actively around PvP windows, don't let them expire by accident.</li>
-        <li>A strong ally's reinforcement is worth more than extra troops of your own: coordinate defense with your alliance.</li>
+        <li>Recon sempre prima di attaccare: senza scouting rischi rinforzi o difensori nascosti.</li>
+        <li>Peace Flare e Recon Jammer vanno gestiti attivamente attorno alle finestre PvP, non lasciati scadere per caso.</li>
+        <li>Un rinforzo alleato forte vale più di truppe extra tue: coordina la difesa con l'alleanza.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>PvP y territorio</h1>
       <div class="hazard"></div>

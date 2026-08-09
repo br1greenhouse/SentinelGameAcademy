@@ -1,57 +1,57 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 05 Resource management.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Resources</h1>
+  it: `
+      <h1>Risorse</h1>
       <div class="hazard"></div>
-      <p class="lead">Food, Wood, Stone, Gold and Gems: how to produce, gather and protect them from raiding.</p>
+      <p class="lead">Food, Wood, Stone, Gold e Gems: come si producono, si raccolgono sulla mappa e si proteggono dai saccheggi.</p>
 
-      <h2>The four core resources, plus the premium currency</h2>
+      <h2>Le quattro risorse principali, più la valuta premium</h2>
       <ul>
-        <li><strong>Food</strong> feeds troops (upkeep) and is required for training.</li>
-        <li><strong>Wood</strong> covers construction and upgrades.</li>
-        <li><strong>Stone</strong> covers construction and becomes the main bottleneck at higher city levels.</li>
-        <li><strong>Gold</strong> covers research and higher-tier troop training.</li>
-        <li><strong>Gems</strong> buy speedups, VIP points, resource packs, civilization/name changes, and commander sculptures.</li>
+        <li><strong>Food</strong> nutre le truppe (mantenimento) ed è richiesto per l'addestramento.</li>
+        <li><strong>Wood</strong> copre costruzione e upgrade.</li>
+        <li><strong>Stone</strong> copre la costruzione e diventa il principale collo di bottiglia ai livelli città più alti.</li>
+        <li><strong>Gold</strong> copre la ricerca e l'addestramento di truppe di tier superiore.</li>
+        <li><strong>Gems</strong> comprano speedup, punti VIP, pacchetti risorse, cambi civiltà/nome, e sculture dei comandanti.</li>
       </ul>
 
-      <h2>Two ways to gain resources</h2>
+      <h2>Due modi per ottenere risorse</h2>
       <ol>
-        <li><strong>City production</strong> — your Farm, Lumber Mill, Quarry, and Gold Mine buildings generate resources passively, capped at roughly 10 hours' worth of accumulation; collect about twice a day.</li>
-        <li><strong>Map gathering</strong> — send troops, led by a Commander, to resource tiles on the world map. Regular kingdom-map nodes commonly top out around level 6 near the map center; endgame Lost Kingdom maps go up to around level 9. Gathering troops are vulnerable to attack while en route or on the tile, so gather close to your city or your alliance's territory and coordinate with alliance members for backup.</li>
+        <li><strong>Produzione cittadina</strong> — i tuoi edifici Farm, Lumber Mill, Quarry e Gold Mine generano risorse passivamente, con un tetto di circa 10 ore di accumulo; raccogli circa due volte al giorno.</li>
+        <li><strong>Raccolta sulla mappa</strong> — invia truppe, guidate da un Comandante, verso le tile di risorse sulla mappa del mondo. I nodi comuni della mappa del Regno arrivano tipicamente fino a circa livello 6 vicino al centro mappa; le mappe endgame del Lost Kingdom arrivano fino a circa livello 9. Le truppe in raccolta sono vulnerabili agli attacchi mentre sono in marcia o sulla tile, quindi raccogli vicino alla tua città o al territorio della tua alleanza e coordinati con i membri dell'alleanza per un supporto.</li>
       </ol>
 
-      <h2>Protecting your resources</h2>
+      <h2>Proteggere le tue risorse</h2>
       <ul>
-        <li>The <strong>Storehouse</strong> sets a flat, non-percentage capacity of each resource type that cannot be plundered — anything stockpiled above that capacity is vulnerable to raiding. Upgrading Storehouse permanently raises this protected capacity.</li>
-        <li>Resources still sitting uncollected inside production buildings are also safe from raids.</li>
-        <li>Converting excess raw resources into <strong>resource item packs</strong> (via the Courier Station's traveling merchant, events, or the Trading Post) removes them from your raidable stockpile entirely — items in your inventory carry no plunder risk and no storage cap.</li>
-        <li>Temporary Shields (from items, events, or new-player protection) blanket-protect your whole city, including uncollected production, for a set duration — separate from Storehouse's permanent cap.</li>
+        <li>Lo <strong>Storehouse</strong> imposta una capacità fissa, non percentuale, di ogni tipo di risorsa che non può essere saccheggiata — tutto ciò che accumuli oltre quella capacità è vulnerabile ai raid. Potenziare lo Storehouse aumenta in modo permanente questa capacità protetta.</li>
+        <li>Le risorse ancora non raccolte dentro gli edifici di produzione sono anch'esse al sicuro dai raid.</li>
+        <li>Convertire le risorse grezze in eccesso in <strong>pacchetti di risorse</strong> (tramite il mercante itinerante della Courier Station, eventi, o il Trading Post) le rimuove del tutto dal tuo stock saccheggiabile — gli oggetti nel tuo inventario non comportano rischio di saccheggio né limite di stoccaggio.</li>
+        <li>Gli scudi temporanei (da oggetti, eventi, o protezione da nuovo giocatore) proteggono l'intera città, inclusa la produzione non raccolta, per una durata limitata — separati dal tetto permanente dello Storehouse.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Converting resource tokens/packs into raw resources before you actually need them. The moment they land in your stockpile they become raidable above your Storehouse cap — keep them "banked" as items until the moment of use.
+        <span class="box-title">Errore da evitare</span>
+        Convertire token/pacchetti di risorse in risorse grezze prima di averne davvero bisogno. Nel momento in cui atterrano nel tuo stock diventano saccheggiabili oltre il tetto del tuo Storehouse — tienili "in banca" come oggetti fino al momento dell'uso.
       </div>
 
-      <h2>Boosting resource output</h2>
+      <h2>Aumentare la produzione di risorse</h2>
       <ul>
-        <li><strong>VIP levels</strong> grant stacking passive bonuses to production and gathering speed (chapter 6).</li>
-        <li><strong>Civilization bonuses</strong> (chapter 3).</li>
-        <li><strong>Academy technology</strong> — direct percentage boosts to gathering and production per resource type (chapter 12).</li>
-        <li><strong>Kingdom Titles</strong> — e.g. Prime Minister gives +15% resource production and +10% building speed; Queen gives +15% gathering speed (chapter 7).</li>
-        <li><strong>Farm accounts</strong> — many mid/late-game players build up secondary "farm" accounts purely for economy and funnel their production to a main account via the Trading Post (subject to a tax reduced by Trading Post level).</li>
+        <li><strong>Livelli VIP</strong> concedono bonus passivi cumulativi alla velocità di produzione e raccolta (capitolo 6).</li>
+        <li><strong>Bonus di Civiltà</strong> (capitolo 3).</li>
+        <li><strong>Tecnologia Academy</strong> — bonus percentuali diretti a raccolta e produzione per tipo di risorsa (capitolo 12).</li>
+        <li><strong>Titoli del Regno</strong> — es. Prime Minister dà +15% produzione risorse e +10% velocità costruzione; Queen dà +15% velocità raccolta (capitolo 7).</li>
+        <li><strong>Account farm</strong> — molti giocatori di metà/fine gioco costruiscono account "farm" secondari puramente per l'economia e ne incanalano la produzione verso un account principale tramite il Trading Post (soggetta a una tassa ridotta dal livello del Trading Post).</li>
       </ul>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Stone becomes the real bottleneck in the mid-game: plan upgrades and research accordingly.</li>
-        <li>A resource pack sitting in your inventory is never at risk: keep it until you actually need it.</li>
-        <li>Gather close to your alliance's territory: proximity determines how fast you can get reinforced.</li>
+        <li>Stone diventa il vero collo di bottiglia in metà gioco: pianifica upgrade e ricerca di conseguenza.</li>
+        <li>Un pacchetto di risorse nell'inventario non è mai a rischio: conservalo finché non ne hai davvero bisogno.</li>
+        <li>Raccogli vicino al tuo territorio d'alleanza: la vicinanza determina quanto velocemente puoi ricevere rinforzi.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Recursos</h1>
       <div class="hazard"></div>

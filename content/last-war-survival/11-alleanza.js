@@ -1,57 +1,57 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 11 Alliance System.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Alliance</h1>
+  it: `
+      <h1>Alleanza</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Alliances are player-formed groups that cooperate on resources, defense, research and combat, and compete against rival alliances for territory and rewards.</p>
+      <p class="lead">Le alleanze sono gruppi formati dai giocatori che cooperano su risorse, difesa, ricerca e combattimento, e competono contro alleanze rivali per territorio e premi.</p>
 
-      <h2>Roles</h2>
+      <h2>Ruoli</h2>
       <ul>
-        <li><strong>R5 (Leader):</strong> full control; sets alliance direction, manages diplomacy, appoints R4 officers.</li>
-        <li><strong>R4 (Officer):</strong> can accept/kick members, start rallies, manage territory.</li>
-        <li><strong>Lower ranks (R3-R1):</strong> general members with contribution/help permissions.</li>
+        <li><strong>R5 (Leader):</strong> controllo totale; imposta la direzione dell'alleanza, gestisce la diplomazia, nomina gli ufficiali R4.</li>
+        <li><strong>R4 (Ufficiale):</strong> può accettare/espellere membri, avviare rally, gestire il territorio.</li>
+        <li><strong>Ranghi inferiori (R3-R1):</strong> membri generici con permessi di contributo/aiuto.</li>
       </ul>
 
-      <h2>Territory</h2>
+      <h2>Territorio</h2>
       <ul>
-        <li>Captured via <strong>Military Strongholds</strong> and <strong>Cities</strong> on the alliance/warzone map.</li>
-        <li>Each Level 1-5 City captured adds <strong>+1 territory slot</strong>; a Level 6 City adds <strong>+2</strong>.</li>
-        <li>Territory forms connected "chains" — losing a stronghold in the middle of a chain <strong>disconnects everything beyond it</strong>, so expansion paths must be planned carefully.</li>
-        <li>Staying within alliance territory grants protection against monster attacks and map curses/hazards; bases stranded outside allied territory are exposed.</li>
+        <li>Si conquista tramite <strong>Roccaforti Militari</strong> e <strong>Città</strong> sulla mappa di alleanza/zona di guerra.</li>
+        <li>Ogni Città di Livello 1-5 conquistata aggiunge <strong>+1 slot di territorio</strong>; una Città di Livello 6 aggiunge <strong>+2</strong>.</li>
+        <li>Il territorio forma "catene" connesse — perdere una roccaforte a metà di una catena <strong>disconnette tutto ciò che c'è oltre</strong>, quindi i percorsi di espansione vanno pianificati con attenzione.</li>
+        <li>Rimanere dentro il territorio di alleanza garantisce protezione contro attacchi dei mostri e maledizioni/pericoli della mappa; le basi isolate fuori dal territorio alleato sono esposte.</li>
       </ul>
 
-      <h2>Combat & rallies</h2>
+      <h2>Combattimento e rally</h2>
       <ul>
-        <li><strong>Rallies</strong> are the core unit of alliance-level combat: multiple players combine troops under one commander's march to hit a target no individual player could take down alone.</li>
-        <li>The rally leader's hero bonuses and research bonuses apply to the entire rallying force, so rally leadership should go to whoever has the strongest relevant buffs.</li>
-        <li><strong>Gathering spots</strong> are important during wars: they let troops move faster, hide marching troops from notifications and avoid alerting the enemy when marching from far away.</li>
+        <li>I <strong>rally</strong> sono l'unità base del combattimento a livello di alleanza: più giocatori combinano le proprie truppe sotto la marcia di un solo comandante per colpire un bersaglio che nessun singolo giocatore potrebbe abbattere da solo.</li>
+        <li>I bonus eroe e di ricerca di chi guida il rally si applicano all'intera forza in marcia, quindi la guida del rally dovrebbe andare a chi ha i bonus rilevanti più forti.</li>
+        <li>I <strong>punti di raccolta</strong> sono importanti durante le guerre: permettono alle truppe di muoversi più in fretta, nascondono le truppe in marcia dalle notifiche ed evitano di allertare il nemico quando si marcia da lontano.</li>
       </ul>
 
-      <h2>Alliance Pacts (Season 6+)</h2>
+      <h2>Patti di alleanza (Stagione 6+)</h2>
       <ul>
-        <li>Alliances within the same faction can form <strong>Pact</strong> relationships, sharing use of each other's territory and mutual battle support.</li>
-        <li>Pact-linked alliances cannot attack each other's occupied cities.</li>
-        <li>When attacking a city in an enemy warzone, the city is <strong>destroyed immediately rather than captured</strong>.</li>
+        <li>Le alleanze della stessa fazione possono formare rapporti di <strong>Patto</strong>, condividendo l'uso reciproco del territorio e supporto in battaglia.</li>
+        <li>Le alleanze legate da un Patto non possono attaccare le città occupate l'una dall'altra.</li>
+        <li>Quando si attacca una città in una zona di guerra nemica, la città viene <strong>distrutta immediatamente invece che conquistata</strong>.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Always give rally leadership to whoever has the strongest hero/research bonuses for that target type, not necessarily the highest-level player: the leader's bonus applies to the whole combined force.
+        <span class="box-title">Consiglio Academy</span>
+        Fai guidare i rally sempre a chi ha i bonus eroe/ricerca più forti per quel tipo di bersaglio, non necessariamente al giocatore col livello più alto: il bonus del leader si applica a tutta la forza combinata.
       </div>
 
-      <p class="sentinel-hint">An incoming rally or a city under attack can land at any moment: set up <strong>Sentinel</strong> on words like <code>rally</code>, <code>attack</code> or <code>incoming</code> for a real alarm you'll hear even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Un rally in arrivo o una città sotto attacco possono arrivare in qualsiasi momento: imposta <strong>Sentinel</strong> su parole come <code>rally</code>, <code>attack</code> o <code>incoming</code> per un allarme reale che senti anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Join an active alliance as soon as possible: it's the single most important step in the early days (see Chapter 2).</li>
-        <li>Plan territory expansion with chains in mind: losing the middle point disconnects everything beyond it.</li>
-        <li>Use gathering spots during wars to march without alerting the enemy in advance.</li>
+        <li>Entra in un'alleanza attiva il prima possibile: è il singolo passo più importante dei primi giorni (vedi capitolo 2).</li>
+        <li>Pianifica l'espansione del territorio pensando alle catene: perdere il punto centrale disconnette tutto il resto.</li>
+        <li>Usa i punti di raccolta durante le guerre per marciare senza allertare il nemico in anticipo.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Alianza</h1>
       <div class="hazard"></div>

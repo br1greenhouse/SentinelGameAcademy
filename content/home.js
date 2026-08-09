@@ -1,28 +1,28 @@
 /* Contenuto tradotto della HOME (index.html).
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
    IMPORTANTE: mantenere il <div id="games-grid">,
    che viene riempito da script.js dopo la sostituzione. */
 var PAGE_I18N = {
-  en: `
+  it: `
       <p class="hero-kicker">// real games · real guides · real alarms</p>
       <h1 class="hero-h1">Sentinel <span class="accent">Game Academy</span></h1>
       <div class="hazard"></div>
 
-      <p class="lead">Complete guides for strategic mobile games where <strong>vigilance</strong> makes the difference: slow, long-term war games and survival games, where a single attack missed in your sleep can burn weeks of progress.</p>
+      <p class="lead">Guide complete in italiano per i giochi mobile strategici dove la <strong>vigilanza</strong> fa la differenza: war game e survival lenti e a lungo termine, dove basta un attacco perso nel sonno per bruciare settimane di progressi.</p>
 
-      <h2 id="giochi">Available manuals</h2>
-      <p>Pick your game.</p>
+      <h2 id="giochi">I manuali disponibili</h2>
+      <p>Scegli il tuo gioco.</p>
       <div class="games-grid" id="games-grid"></div>
 
-      <h2>How to use the site</h2>
+      <h2>Come usare il sito</h2>
       <ul>
-        <li><strong>Menu ☰</strong> top left: all games and chapters.</li>
-        <li><strong>Search 🔍</strong>: look for a game or a topic (e.g. <code>rally</code>, <code>shield</code>, <code>formations</code>) across all guides.</li>
-        <li><strong>▶ Sentinel</strong> at the top: takes you straight to the app on Google Play.</li>
-        <li><strong>Theme ☾/☀</strong>: switch between dark and light.</li>
+        <li><strong>Menu ☰</strong> in alto a sinistra: tutti i giochi e i capitoli.</li>
+        <li><strong>Ricerca 🔍</strong>: cerca un gioco o un argomento (es. <code>rally</code>, <code>scudo</code>, <code>formazioni</code>) tra tutte le guide.</li>
+        <li><strong>▶ Sentinel</strong> in alto: porta dritto all'app su Google Play.</li>
+        <li><strong>Tema ☾/☀</strong>: passa da scuro a chiaro.</li>
       </ul>
-`,
+    `,
   es: `
       <p class="hero-kicker">// juegos reales · guías reales · alarmas reales</p>
       <h1 class="hero-h1">Sentinel <span class="accent">Game Academy</span></h1>

@@ -1,86 +1,86 @@
 /* Contenuto tradotto del capitolo — State of Survival / 07 Heroes.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Heroes</h1>
+  it: `
+      <h1>Eroi</h1>
       <div class="hazard"></div>
 
-      <h2>Rarity tiers</h2>
-      <p>State of Survival does not use "SR/SSR" naming. The real ladder is:</p>
+      <h2>Tier di rarità</h2>
+      <p>State of Survival non usa la nomenclatura "SR/SSR". La scala reale è:</p>
       <ul>
-        <li><strong>Rare/Elite</strong> (blue) — lowest tier; only two heroes sit here permanently (Rusty, Ghost).</li>
-        <li><strong>Epic</strong> (purple) — mid-tier, obtained via Hero Search (paid with Biocaps) and Intel Missions; skews toward "infected-killing" specialists (Sarge, Eva, Mike, Jane, Travis, Nanami).</li>
-        <li><strong>Legendary</strong> (yellow/orange) — top standard tier, obtained via special events, story unlocks, and paid bundles; nearly all "Generation" heroes live here (Nikola, Maddie & Frank, Jeb, Trish, Wolfe, Miho, Zoe, Ash, etc.).</li>
-        <li><strong>Resonating Heroes</strong> — a special, non-power-tiered category (Wacko, Daryl, Joker, and the Resident Evil crossover Leon S. Kennedy). They have no independent stats — they mirror the level, rank, skill level, and gear of another hero of the <strong>same troop type</strong> that you designate, acting as a free "second copy" of an investment you've already made. High value if resonated with your best hero of that type; commonly wasted otherwise.</li>
+        <li><strong>Rare/Elite</strong> (blu) — tier più basso; solo due eroi restano qui in modo permanente (Rusty, Ghost).</li>
+        <li><strong>Epic</strong> (viola) — tier medio, ottenuto tramite Hero Search (a pagamento con Biocaps) e missioni Intel; orientato verso specialisti "anti-infetti" (Sarge, Eva, Mike, Jane, Travis, Nanami).</li>
+        <li><strong>Legendary</strong> (giallo/arancione) — tier standard più alto, ottenuto tramite eventi speciali, sblocchi di trama e bundle a pagamento; quasi tutti gli eroi "di Generazione" vivono qui (Nikola, Maddie & Frank, Jeb, Trish, Wolfe, Miho, Zoe, Ash, ecc.).</li>
+        <li><strong>Eroi Risonanti</strong> — una categoria speciale, non gerarchizzata per potenza (Wacko, Daryl, Joker, e il crossover Resident Evil Leon S. Kennedy). Non hanno statistiche indipendenti — rispecchiano livello, rank, livello skill ed equip di un altro eroe dello <strong>stesso tipo di truppa</strong> che designi tu, agendo come una "seconda copia" gratuita di un investimento che hai già fatto. Alto valore se risuonati col tuo eroe migliore di quel tipo, comunemente sprecati altrimenti.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        There is no confirmed rarity tier above Legendary. The top-end power layer instead comes from <strong>Hero Completion / Awakening</strong> (a progression system, not a new rarity — see below).
+        <span class="box-title">Nota sulla terminologia</span>
+        Non esiste un tier di rarità confermato sopra Legendary. Il livello di potenza di punta arriva invece da <strong>Hero Completion / Awakening</strong> (un sistema di progressione, non una nuova rarità — vedi sotto).
       </div>
 
-      <h2>Hero roles</h2>
-      <p>Three roles, each tied 1:1 to a troop type and to a fixed combat position in the Explorer Trail:</p>
+      <h2>Ruoli eroe</h2>
+      <p>Tre ruoli, ciascuno legato 1:1 a un tipo di truppa e a una posizione di combattimento fissa nell'Explorer Trail:</p>
       <ul>
-        <li><strong>Brawler</strong> leads <strong>Infantry</strong> — highest HP of the three, shortest range, targeted first. Priority investment for rally leaders, since a dead front line collapses the whole march.</li>
-        <li><strong>Marksman</strong> leads <strong>Hunter</strong> troops — highest Attack, lowest HP, longest range; the primary raw damage dealer; targeted second.</li>
-        <li><strong>Scout</strong> leads <strong>Rider</strong> troops — mobility, utility, healing, and crowd control rather than pure damage; targeted last.</li>
+        <li><strong>Brawler</strong> guida la <strong>Infanteria</strong> — HP più alti dei tre, raggio più corto, bersagliato per primo. Investimento prioritario per i leader di rally, dato che una prima linea morta fa collassare l'intera marcia.</li>
+        <li><strong>Marksman</strong> guida le truppe <strong>Hunter</strong> — Attacco più alto, HP più bassi, raggio più lungo; il principale danno grezzo; bersagliato per secondo.</li>
+        <li><strong>Scout</strong> guida le truppe <strong>Rider</strong> — mobilità, utilità, guarigione e controllo folla piuttosto che danno puro; bersagliato per ultimo.</li>
       </ul>
-      <p>On top of role, each hero also has a <strong>Benefit classification</strong> (up to two per hero): Development, Gathering, Infected-killing, Patrol (garrison/defense), Rally, or Siege (attacking enemy bases/PvP). This is why the same hero can be described differently across guides.</p>
+      <p>Oltre al ruolo, ogni eroe ha anche una classificazione di <strong>Beneficio</strong> (fino a due per eroe): Development, Gathering, Infected-killing, Patrol (guarnigione/difesa), Rally o Siege (attacco a basi nemiche/PvP). Ecco perché lo stesso eroe può essere descritto in modo diverso tra le guide.</p>
 
-      <h2>Notable heroes</h2>
-      <p><em>(illustrative — verify current in-game names before publishing, as the roster expands regularly)</em></p>
+      <h2>Eroi notevoli</h2>
+      <p><em>(illustrativo — verifica i nomi attuali in-game prima di pubblicare, dato che il roster si espande regolarmente)</em></p>
       <ul>
-        <li><strong>PvP / Rally leads:</strong> Buzz (top Infantry rally lead), Cardini (Hunter, poison/burn debuffs + rally VP buff), Lucky (Rider, mobility + rally troop health), Jeb (Hunter, armor penetration + troop-attack buff), Tina (Hunter, lifesteal + rally attack/VP bonus), Maddie & Frank (Rider, F2P-viable all-rounder), Ray & Rolex (garrison/PvP siege specialist), Nikola (Infantry, widely called best garrison/tower-defense hero).</li>
-        <li><strong>PvE / Explorer Trail:</strong> Trish (Rider support — HP regen, freeze CC, slow), Wolfe (Infantry — defense debuff + self-heal, strong PvE pick), Eva (top Explorer pick, pairs with Wolfe), Travis (reduces Stamina cost on infected-hunting — near-mandatory early pick), Ghost (Rare, gas-gathering + anti-infected damage for early wilderness clears).</li>
-        <li><strong>Resource-gathering specialists:</strong> Mike = food, Rusty = metal, Chef = wood, Ghost = gas.</li>
+        <li><strong>PvP / rally leader:</strong> Buzz (miglior rally lead Infanteria), Cardini (Hunter, debuff veleno/fuoco + bonus PV di rally), Lucky (Rider, mobilità + salute truppe in rally), Jeb (Hunter, penetrazione armatura + bonus attacco truppe), Tina (Hunter, lifesteal + bonus attacco/PV di rally), Maddie & Frank (Rider, tuttofare valido da F2P), Ray & Rolex (specialista guarnigione/siege PvP), Nikola (Infanteria, ampiamente considerato il miglior eroe da guarnigione/difesa torre).</li>
+        <li><strong>PvE / Explorer Trail:</strong> Trish (supporto Rider — rigenerazione HP, CC da congelamento, rallentamento), Wolfe (Infanteria — debuff difesa + auto-cura, forte scelta PvE), Eva (top pick per l'Explorer, si abbina a Wolfe), Travis (riduce il costo di Stamina nella caccia agli infetti — pick iniziale quasi obbligatorio), Ghost (Rare, raccolta gas + danno anti-infetti per le prime pulizie in wilderness).</li>
+        <li><strong>Specialisti di raccolta risorse:</strong> Mike = food, Rusty = metal, Chef = wood, Ghost = gas.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Over-investing in starter heroes (Ghost, Rusty, Sarge) is a near-universal beginner mistake — use them for cheap early utility/gathering only, and save fragments/manuals for Legendary heroes.
+        <span class="box-title">Errore da evitare</span>
+        Investire troppo negli eroi iniziali (Ghost, Rusty, Sarge) è un errore quasi universale dei principianti — usali solo per utilità/raccolta economica iniziale, e conserva frammenti/manuali per gli eroi Legendary.
       </div>
 
-      <h2>Skills, leveling, and Awakening</h2>
+      <h2>Skill, livellamento e Awakening</h2>
       <ul>
-        <li>Every hero has <strong>3 base skills</strong> (active and/or passive). Active skills can be disabled by enemy Silence effects; passives are immune to Silence.</li>
-        <li>Skills have two separate effect tracks: an <strong>Explorer effect</strong> (used when directly controlling the hero in the Explorer Trail) and a <strong>Military/troop effect</strong> (a passive buff applied to the whole marching army in PvP/rally/wilderness contexts).</li>
-        <li>Older heroes level skills via rarity-specific Skill Books; from the 4th-generation Legendary heroes onward, skill levels auto-upgrade with Hero Rank.</li>
-        <li><strong>Awakening/Hero Completion</strong> is the real above-Legendary power layer: it grants 3 additional unique skills (on top of the base 3) via Limitless Capsules and Completion Potions, each leveling to 10, with level 10 gated behind a Limitless Syringe plus fully-researched Limitless Talents. Completion also assigns each hero a <strong>Build</strong> — Control, Offense, or Defense — in a Control > Offense > Defense > Control counter loop, adding team-composition depth.</li>
+        <li>Ogni eroe ha <strong>3 skill base</strong> (attive e/o passive). Le skill attive possono essere disabilitate da effetti Silence nemici; le passive sono immuni al Silence.</li>
+        <li>Le skill hanno due binari di effetto separati: un <strong>effetto Explorer</strong> (usato quando controlli direttamente l'eroe nell'Explorer Trail) e un <strong>effetto Militare/truppa</strong> (un bonus passivo applicato a tutto l'esercito in marcia in contesti PvP/rally/wilderness).</li>
+        <li>Gli eroi più vecchi salgono di livello le skill tramite Skill Book specifici per rarità; dagli eroi Legendary di 4ª generazione in poi, i livelli skill si auto-potenziano col Rank dell'eroe.</li>
+        <li><strong>Awakening/Hero Completion</strong> è il vero livello di potenza sopra Legendary: concede 3 skill uniche aggiuntive (oltre alle 3 base) tramite Limitless Capsule e Completion Potion, ciascuna che sale fino al livello 10, con il livello 10 vincolato a una Limitless Syringe più i Limitless Talents completamente ricercati. Il Completion assegna anche a ogni eroe una <strong>Build</strong> — Control, Offense o Defense — in un ciclo di contro Control > Offense > Defense > Control, che aggiunge profondità di composizione di squadra.</li>
       </ul>
 
-      <h2>Rank & Level (SoS does not use "star-up" naming)</h2>
-      <p>Two parallel tracks:</p>
+      <h2>Rank e Livello (SoS non usa la nomenclatura "star-up")</h2>
+      <p>Due binari paralleli:</p>
       <ul>
-        <li><strong>Level:</strong> 1–80 cap, raised with Combat Manuals (tiers I–V), earned from Explorer Trail/wilderness kills/events.</li>
-        <li><strong>Rank:</strong> the real tier-gate, paid in Hero Fragments + Hero Badges, capped at <strong>General</strong>. Approximate total fragments needed to reach Colonel rank: <strong>~1,200</strong> — guides note this can take months per hero, reinforcing the "focus on 3–4 heroes" advice below.</li>
+        <li><strong>Livello:</strong> tetto 1–80, alzato con i Combat Manual (tier I–V), guadagnati dalle uccisioni nell'Explorer Trail/wilderness/eventi.</li>
+        <li><strong>Rank:</strong> il vero gate di tier, pagato in Frammenti Eroe + Distintivi Eroe, con tetto massimo a <strong>General</strong>. Frammenti totali approssimativi per raggiungere il rank Colonel: <strong>~1.200</strong> — le guide notano che questo può richiedere mesi per eroe, rafforzando il consiglio "concentrati su 3-4 eroi" qui sotto.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Spreading Hero Fragments across too many heroes instead of focusing on 3–4 is called the single most repeated hero-related mistake in the community.
+        <span class="box-title">Errore da evitare</span>
+        Spargere i Frammenti Eroe su troppi eroi invece di concentrarsi su 3-4 è definito l'errore relativo agli eroi più ripetuto nella community.
       </div>
 
-      <h2>Hero gear</h2>
-      <p>Unlocks automatically at Workshop/HQ level 16. Each hero role has its own 3-piece set (Head, Body/Chest, Feet/Leg), across 5 tiers (Common → Uncommon → Rare → Epic → Legendary). Materials: Hero Gear Parts (daily farmable, notably from the Influencer Trap event) and Hero Gear Designs.</p>
+      <h2>Equip eroe</h2>
+      <p>Si sblocca automaticamente al Workshop/QG livello 16. Ogni ruolo eroe ha il proprio set da 3 pezzi (Testa, Corpo/Petto, Piedi/Gamba), attraverso 5 tier (Common → Uncommon → Rare → Epic → Legendary). Materiali: Hero Gear Parts (farmabili giornalmente, notevolmente dall'evento Influencer Trap) e Hero Gear Design.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        For rally leaders, max Infantry Chest gear first (Health — keeps the front line alive). For non-leaders, prioritize Hunter Chest gear (damage output). Rider gear is generally the lowest priority.
+        <span class="box-title">Priorità</span>
+        Per i leader di rally, massimizza per prima la corazza Infanteria (Salute — mantiene viva la prima linea). Per i non-leader, dai priorità alla corazza Hunter (output di danno). L'equip Rider è generalmente la priorità più bassa.
       </div>
 
-      <h2>Hero Fragments</h2>
-      <p>Called Fragments, not "shards." Four categories — Legendary, Epic, Rare/Elite, Resonating — each exchangeable into General Hero Fragments, which convert 1:1 into fragments for any owned hero (with a few named exceptions that can't be obtained this way). Farming sources for Legendary fragments include VIP 7+ (1 free/day), Alliance Throwdown (biweekly), the Reservoir Store, State vs State rewards, and paid bundles.</p>
+      <h2>Frammenti Eroe</h2>
+      <p>Chiamati Fragments, non "shard". Quattro categorie — Legendary, Epic, Rare/Elite, Resonating — ognuna scambiabile in General Hero Fragments, che si convertono 1:1 in frammenti per qualsiasi eroe posseduto (con alcune eccezioni nominate che non possono essere ottenute così). Le fonti di farming per i frammenti Legendary includono VIP 7+ (1 gratis/giorno), Alliance Throwdown (bisettimanale), il Reservoir Store, le ricompense di State vs State e i bundle a pagamento.</p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Always focus on 3–4 heroes (one per troop type plus role coverage): Rank costs far more than Level.</li>
-        <li>Don't waste fragments on starter heroes: they're useful only for cheap early utility/gathering.</li>
-        <li>Resonating Heroes are only worth it when resonated with your best hero of the same troop type.</li>
+        <li>Concentra sempre su 3-4 eroi (uno per tipo di truppa più copertura dei ruoli): il rank costa molto più del livello.</li>
+        <li>Non sprecare frammenti su eroi iniziali: sono utili solo per utilità/raccolta economica.</li>
+        <li>Gli Eroi Risonanti valgono solo se risuonati con il tuo eroe migliore dello stesso tipo di truppa.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Héroes</h1>
       <div class="hazard"></div>

@@ -68,7 +68,8 @@ var UI = {
     navBackTo: "Torna a",
     tocTitle: "In questa pagina",
     fallbackNotice: "Questo contenuto non è ancora disponibile nella tua lingua.",
-    chapterTitleTemplate: "{chapter} – Guida per {game} · Sentinel Game Academy"
+    chapterTitleTemplate: "{chapter} – Guida per {game} · Sentinel Game Academy",
+    chapterAbbr: "Sez."
   },
 
   /* ---------------- ENGLISH (fallback) ---------------- */
@@ -103,7 +104,8 @@ var UI = {
     navBackTo: "Back to",
     tocTitle: "On this page",
     fallbackNotice: "This content isn't available in your language yet.",
-    chapterTitleTemplate: "{chapter} – Guide for {game} · Sentinel Game Academy"
+    chapterTitleTemplate: "{chapter} – Guide for {game} · Sentinel Game Academy",
+    chapterAbbr: "Ch."
   },
 
   /* ---------------- ESPAÑOL ---------------- */
@@ -138,7 +140,8 @@ var UI = {
     navBackTo: "Volver a",
     tocTitle: "En esta página",
     fallbackNotice: "Este contenido aún no está disponible en tu idioma.",
-    chapterTitleTemplate: "{chapter} – Guía de {game} · Sentinel Game Academy"
+    chapterTitleTemplate: "{chapter} – Guía de {game} · Sentinel Game Academy",
+    chapterAbbr: "Cap."
   },
 
   /* ---------------- FRANÇAIS ---------------- */
@@ -173,6 +176,7 @@ var UI = {
     navBackTo: "Retour à",
     tocTitle: "Sur cette page",
     fallbackNotice: "Ce contenu n'est pas encore disponible dans ta langue.",
-    chapterTitleTemplate: "{chapter} – Guide pour {game} · Sentinel Game Academy"
+    chapterTitleTemplate: "{chapter} – Guide pour {game} · Sentinel Game Academy",
+    chapterAbbr: "Chap."
   }
 };

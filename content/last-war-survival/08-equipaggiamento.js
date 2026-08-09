@@ -1,46 +1,46 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 08 Gear & Equipment.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Gear & equipment</h1>
+  it: `
+      <h1>Equipaggiamento</h1>
       <div class="hazard"></div>
 
-      <h2>The Gear Factory</h2>
-      <p>Gear is crafted, upgraded and merged at the <strong>Gear Factory</strong>, unlocked at <strong>HQ level 9</strong>. Every hero can equip <strong>up to 4 gear pieces</strong>:</p>
+      <h2>La Fabbrica di Equip</h2>
+      <p>L'equip si crafta, potenzia e fonde alla <strong>Fabbrica di Equip</strong>, sbloccata al <strong>livello 9 del QG</strong>. Ogni eroe può indossare fino a <strong>4 pezzi di equip</strong>:</p>
       <ul>
-        <li><strong>Cannon / Railgun</strong> — boosts attack power; best for offensive heroes.</li>
-        <li><strong>Chip</strong> — also increases attack-related stats.</li>
-        <li><strong>Armor</strong> — improves defense; best for tank-class heroes.</li>
-        <li><strong>Radar</strong> — enhances defensive capabilities; protects front-line heroes.</li>
+        <li><strong>Cannone / Railgun</strong> — potenzia l'attacco; ideale per eroi offensivi.</li>
+        <li><strong>Chip</strong> — aumenta anch'esso le statistiche legate all'attacco.</li>
+        <li><strong>Armatura</strong> — migliora la difesa; ideale per eroi Tank.</li>
+        <li><strong>Radar</strong> — potenzia le capacità difensive; protegge gli eroi in prima linea.</li>
       </ul>
 
-      <h2>Rarity & crafting</h2>
-      <p>Rarity tiers (low → high): Common (green) → Blue → Epic (purple) → Legendary/UR (gold/orange). Higher rarity = bigger stat boost.</p>
-      <p>Crafting example: Legendary gear requires large amounts of crafting material (e.g., ~750 units of a material like Dielectric Ceramic), roughly 500,000 Coins and several days of crafting time.</p>
+      <h2>Rarità e crafting</h2>
+      <p>Tier di rarità (da bassa ad alta): Comune (verde) → Blu → Epica (viola) → Leggendaria/UR (oro/arancione). Rarità più alta = bonus statistico maggiore.</p>
+      <p>Esempio di crafting: l'equip Leggendario richiede grandi quantità di materiale di crafting (es. circa 750 unità di un materiale come la Ceramica Dielettrica), circa 500.000 Monete e diversi giorni di tempo di crafting.</p>
 
-      <h2>Upgrade priority</h2>
+      <h2>Priorità di potenziamento</h2>
       <div class="table-wrap"><table>
-        <tr><th>Hero role</th><th>Priority order</th></tr>
-        <tr><td>Damage-dealer heroes</td><td>Cannon/Gun first → Radar second → Armor third → Chip fourth.</td></tr>
-        <tr><td>Tank heroes</td><td>Armor first → Radar second → Gun optional → Chip last.</td></tr>
+        <tr><th>Ruolo eroe</th><th>Ordine di priorità</th></tr>
+        <tr><td>Eroi da danno</td><td>Cannone/Arma prima → Radar secondo → Armatura terzo → Chip quarto.</td></tr>
+        <tr><td>Eroi Tank</td><td>Armatura prima → Radar secondo → Arma opzionale → Chip ultimo.</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Dismantle excess Green/Blue/Purple gear and use the reclaimed materials to merge upward into Orange (UR) gear, rather than crafting UR gear directly from raw materials: it's far more efficient.
+        <span class="box-title">Consiglio Academy</span>
+        Smonta l'equip Verde/Blu/Viola in eccesso e usa i materiali recuperati per fondere verso l'alto fino all'Arancione (UR), invece di craftare equip UR direttamente da materiali grezzi: è molto più efficiente.
       </div>
 
-      <p>Prioritize production of key crafting materials (Metal, Ceramics, Energy-type resources) alongside standard economic resources, as they become a tighter bottleneck than base resources as you progress.</p>
+      <p>Dai priorità alla produzione dei materiali di crafting chiave (Metallo, Ceramica, risorse di tipo Energia) insieme alle risorse economiche standard, perché diventano un collo di bottiglia più stringente delle risorse base man mano che avanzi.</p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Follow the priority order by role: don't waste materials on secondary slots before primary ones.</li>
-        <li>Merge upward instead of crafting UR gear from scratch.</li>
-        <li>Keep an eye on your crafting material stockpiles: they often become the real mid-game bottleneck.</li>
+        <li>Segui l'ordine di priorità per ruolo: non sprecare materiali su slot secondari prima di quelli principali.</li>
+        <li>Fondi verso l'alto invece di craftare da zero l'equip UR.</li>
+        <li>Tieni d'occhio le scorte di materiali di crafting: spesso diventano il vero collo di bottiglia a metà gioco.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Equipo</h1>
       <div class="hazard"></div>

@@ -1,55 +1,55 @@
 /* Contenuto tradotto del capitolo — Clash of Clans / 17 FAQ.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to chapters for more detail.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>My village got wrecked, what do I do?</strong><br>
-      Don't panic: buildings repair themselves and resources regenerate. Look at what broke through your defense and fix that weak spot. See <a href="03-difese-trappole.html">Defenses & traps</a>.</p>
-      <p><strong>Should I push Trophies right away?</strong><br>
-      Better not to: as a newer player you're safer staying at a comfortable Trophy range to farm, pushing only once your Town Hall already has solid defenses. See <a href="15-strategia-f2p.html">F2P strategy</a>.</p>
-      <p><strong>What do I spend Gems on?</strong><br>
-      As F2P: mostly extra Builders. See <a href="15-strategia-f2p.html">F2P strategy</a>.</p>
-      <p><strong>Why doesn't my army ever break through the core of the base?</strong><br>
-      It's almost always a funneling problem: without clearing outer buildings, troops spread out along the edges. See <a href="06-fondamenti-attacco.html">Attack fundamentals</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Mi hanno distrutto il villaggio, che faccio?</strong><br>
+      Niente panico: gli edifici si riparano da soli e le risorse si rifanno. Guarda cosa ha sfondato la tua difesa e sistema quel punto debole. Vedi <a href="03-difese-trappole.html">Difese e trappole</a>.</p>
+      <p><strong>Conviene spingere i Trofei da subito?</strong><br>
+      Meglio di no: da nuovi si è più al sicuro restando a un range di Trofei comodo per fare farming, spingendo solo quando il Municipio ha già buone difese. Vedi <a href="15-strategia-f2p.html">Strategia F2P</a>.</p>
+      <p><strong>Cosa faccio con le Gemme?</strong><br>
+      Da F2P: soprattutto Costruttori extra. Vedi <a href="15-strategia-f2p.html">Strategia F2P</a>.</p>
+      <p><strong>Perché il mio esercito non sfonda mai il centro della base?</strong><br>
+      Quasi sempre è un problema di varco (funneling): senza ripulire gli edifici esterni le truppe si disperdono lungo i bordi. Vedi <a href="06-fondamenti-attacco.html">Fondamenti d'attacco</a>.</p>
 
-      <h2>On Town Hall & buildings</h2>
-      <p><strong>What do I upgrade first at every Town Hall?</strong><br>
-      Almost always Laboratory and Heroes. Everything else fills in around them. See <a href="02-municipio-economia.html">Town Hall & economy</a>.</p>
-      <p><strong>Is it worth leaving the Town Hall exposed?</strong><br>
-      On a Farming Base, yes, deliberately: leaving it near the edge offers an easy target while storages stay safe in the core. On a War or Trophy base, no. See <a href="08-filosofia-basi.html">Base building philosophy</a>.</p>
+      <h2>Su Municipio ed edifici</h2>
+      <p><strong>Cosa aggiorno per primo a ogni Municipio?</strong><br>
+      Quasi sempre Laboratorio ed Eroi. Il resto si riempie attorno. Vedi <a href="02-municipio-economia.html">Municipio ed economia</a>.</p>
+      <p><strong>Vale la pena tenere il Municipio esposto?</strong><br>
+      Su una base da farming sì, di proposito: lasciarlo vicino al bordo offre un bersaglio facile mentre i depositi restano al sicuro nel nucleo. Su una base da guerra o da Trofei, no. Vedi <a href="08-filosofia-basi.html">Filosofia delle basi</a>.</p>
 
-      <h2>On heroes & equipment</h2>
-      <p><strong>Better to level up a Hero or buy new Equipment?</strong><br>
-      Depends on Town Hall: from TH15 up, equipment matters almost as much as the Hero's own level. See <a href="05-eroi-equip-pet-assedio.html">Heroes, Hero Equipment, Pets & Siege Machines</a>.</p>
-      <p><strong>Why does my Hero always die first?</strong><br>
-      You're probably deploying it too early or without support. Use it based on the role that attack needs, not out of habit. See <a href="06-fondamenti-attacco.html">Attack fundamentals</a>.</p>
+      <h2>Su eroi ed equipaggiamento</h2>
+      <p><strong>Meglio far salire un Eroe o comprare Equipaggiamento nuovo?</strong><br>
+      Dipende dal Municipio: da TH15 in su l'equip conta quasi quanto il livello dell'Eroe stesso. Vedi <a href="05-eroi-equip-pet-assedio.html">Eroi, equipaggiamento, pet e macchine d'assedio</a>.</p>
+      <p><strong>Perché il mio Eroe muore sempre per primo?</strong><br>
+      Probabilmente lo schieri troppo presto o senza supporto. Usalo in base al ruolo che ti serve in quell'attacco, non per abitudine. Vedi <a href="06-fondamenti-attacco.html">Fondamenti d'attacco</a>.</p>
 
-      <h2>On wars & CWL</h2>
-      <p><strong>Can I attack the same target twice in a war?</strong><br>
-      No, and if a clanmate attacks the same target only the better of the two results counts. See <a href="09-guerre-clan-cwl.html">Clan Wars & Clan War Leagues</a>.</p>
-      <p><strong>Why do I get only one attack in CWL instead of two?</strong><br>
-      That's a specific Clan War League rule, different from regular wars: one attack per day for 7 days. See <a href="09-guerre-clan-cwl.html">Clan Wars & Clan War Leagues</a>.</p>
-      <p><strong>Should I risk a 3-star attempt or take two safe 1-2 star attacks?</strong><br>
-      When the clan's promotion or demotion is on the line, take the safe Stars. See <a href="09-guerre-clan-cwl.html">Clan Wars & Clan War Leagues</a>.</p>
+      <h2>Su guerre e CWL</h2>
+      <p><strong>Posso attaccare due volte lo stesso bersaglio in guerra?</strong><br>
+      No, e se un compagno attacca lo stesso bersaglio conta solo il risultato migliore dei due. Vedi <a href="09-guerre-clan-cwl.html">Guerre di clan e CWL</a>.</p>
+      <p><strong>Perché in CWL ho un solo attacco invece di due?</strong><br>
+      È una regola specifica della Clan War League, diversa dalle guerre regolari: un attacco al giorno per 7 giorni. Vedi <a href="09-guerre-clan-cwl.html">Guerre di clan e CWL</a>.</p>
+      <p><strong>Conviene fare un attacco rischioso da 3 stelle o due sicure da 1-2?</strong><br>
+      Quando la promozione o retrocessione del clan è in bilico, meglio le stelle sicure. Vedi <a href="09-guerre-clan-cwl.html">Guerre di clan e CWL</a>.</p>
 
-      <h2>On Clan Capital & Builder Base</h2>
-      <p><strong>Do I lose anything if I don't use all my Raid Weekend attacks?</strong><br>
-      Yes: Raid Medals scale with attacks used, so partial participation costs the whole clan medals. See <a href="12-clan-capital-raid.html">Clan Capital & Raid Weekends</a>.</p>
-      <p><strong>Why doesn't my village ever get truly "looted" in the Builder Base?</strong><br>
-      Because loot there is never stolen: it's generated from a separate pool for both attacker and successful defender. See <a href="11-builder-base.html">Builder Base</a>.</p>
+      <h2>Su Clan Capital e Builder Base</h2>
+      <p><strong>Se non uso tutti gli attacchi del Raid Weekend, perdo qualcosa?</strong><br>
+      Sì: le Medaglie Raid scalano con gli attacchi usati, quindi una partecipazione parziale costa medaglie a tutto il clan. Vedi <a href="12-clan-capital-raid.html">Clan Capital e Raid Weekend</a>.</p>
+      <p><strong>Perché nella Builder Base il mio villaggio non viene mai "saccheggiato" davvero?</strong><br>
+      Perché il bottino lì non si ruba mai: si genera da un pool separato per chi attacca e per chi difende con successo. Vedi <a href="11-builder-base.html">Builder Base</a>.</p>
 
-      <h2>On the economy</h2>
-      <p><strong>Is the Gold Pass worth buying?</strong><br>
-      It's not necessary: without paying you can still complete Daily Tasks and fill the Hoggy Bank, just without the final 5x multiplier. See <a href="14-economia-eventi.html">Economy systems & recurring events</a>.</p>
-      <p><strong>Should I open chests right away or wait?</strong><br>
-      Wait if you can: many also count for event points if opened on the right day. See <a href="14-economia-eventi.html">Economy systems & recurring events</a>.</p>
-`,
+      <h2>Sull'economia</h2>
+      <p><strong>Conviene comprare il Gold Pass?</strong><br>
+      Non è necessario: senza pagare si completano comunque i Compiti Giornalieri e si riempie l'Hoggy Bank, solo senza il moltiplicatore 5x finale. Vedi <a href="14-economia-eventi.html">Economia ed eventi ricorrenti</a>.</p>
+      <p><strong>Meglio aprire subito le casse che trovo o aspettare?</strong><br>
+      Aspetta, se puoi: molte valgono anche punti evento se aperte nel giorno giusto. Vedi <a href="14-economia-eventi.html">Economia ed eventi ricorrenti</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

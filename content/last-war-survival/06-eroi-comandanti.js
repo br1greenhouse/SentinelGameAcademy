@@ -1,58 +1,58 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 06 Heroes & Commanders.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Heroes & commanders</h1>
+  it: `
+      <h1>Eroi e comandanti</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Heroes (also called Commanders/Survivors) are the core of combat power: each has a rarity, a class (matching one of the three troop classes: Tank / Missile / Aircraft) and up to four skills, the fourth of which ("Expertise Skill") can now be replaced by an "Awakening Skill" (see below).</p>
+      <p class="lead">Gli Eroi (chiamati anche Comandanti/Sopravvissuti) sono il nucleo della potenza di combattimento: ognuno ha una rarità, una classe (corrispondente a una delle tre classi di truppa: Tank / Missilistico / Aereo) e fino a quattro abilità, la quarta delle quali ("Abilità di Specializzazione") può ora essere sostituita da un'"Abilità di Risveglio" (vedi sotto).</p>
 
-      <h2>Rarity & acquisition</h2>
+      <h2>Rarità e acquisizione</h2>
       <ul>
-        <li>Heroes range from common tiers up to <strong>UR (Ultra Rare)</strong>, the highest standard rarity.</li>
-        <li>Acquired via recruitment (using recruit tickets/currency), events, radar missions, achievements and duplicate-shard accumulation.</li>
-        <li><strong>Hero Shards:</strong> used to unlock and star-up heroes; each hero can reach <strong>5 stars</strong>, requiring <strong>975 shards total</strong> to max out. Universal shards work on any hero of the matching rarity; hero-specific shards only apply to their named hero. Shards are earned from missions, events, arenas, shops and duplicate pulls.</li>
+        <li>Gli eroi vanno da rarità comuni fino a <strong>UR (Ultra Rara)</strong>, la rarità standard più alta.</li>
+        <li>Si ottengono tramite reclutamento (con biglietti/valuta di reclutamento), eventi, missioni radar, obiettivi e accumulo di shard duplicati.</li>
+        <li><strong>Shard Eroe:</strong> usati per sbloccare e far salire di stella gli eroi; ogni eroe può raggiungere <strong>5 stelle</strong>, richiedendo <strong>975 shard totali</strong> per il massimo. Gli shard universali funzionano su qualsiasi eroe della rarità corrispondente; gli shard specifici per eroe si applicano solo all'eroe nominato. Gli shard si guadagnano da missioni, eventi, arene, negozi e pull duplicati.</li>
       </ul>
 
-      <h2>Hero Awakening (Season 6 mechanic)</h2>
-      <p>Introduced in Season 6: <strong>Hero Awakening</strong> replaces a hero's 4th skill (previously the "Expertise Skill") with a far more powerful <strong>Awakening Skill</strong>, fundamentally altering the hero's base stats and combat performance and raising their damage ceiling significantly.</p>
-      <p>Season 6 rolled out Awakening for three heroes in sequence: <strong>Kimberly (Week 1), DVA (Week 3), Tesla (Week 5)</strong>.</p>
+      <h2>Risveglio degli Eroi (meccanica di Stagione 6)</h2>
+      <p>Introdotto in Stagione 6: il <strong>Risveglio degli Eroi</strong> sostituisce la quarta abilità di un eroe (in precedenza l'"Abilità di Specializzazione") con una molto più potente <strong>Abilità di Risveglio</strong>, alterando in modo sostanziale le statistiche base dell'eroe e le sue prestazioni in combattimento, alzando significativamente il tetto massimo di danno.</p>
+      <p>La Stagione 6 ha introdotto il Risveglio per tre eroi in sequenza: <strong>Kimberly (settimana 1), DVA (settimana 3), Tesla (settimana 5)</strong>.</p>
 
-      <h2>Notable top-tier heroes (Season 6 meta, mid-2026)</h2>
+      <h2>Eroi di punta (meta Stagione 6, metà 2026)</h2>
       <div class="box box-adv">
-        <span class="box-title">A note on the meta</span>
-        Hero tier lists shift with balance patches and new releases: treat this as a mid-2026 snapshot, to verify against community sites like lastwarhandbook.com, lastwarvault.com and cpt-hedge.com before any future update.
+        <span class="box-title">Nota sulla meta</span>
+        Le classifiche eroi cambiano con i bilanciamenti e le nuove uscite: trattala come uno scatto fotografico di metà 2026, da verificare su siti community come lastwarhandbook.com, lastwarvault.com e cpt-hedge.com prima di ogni aggiornamento futuro.
       </div>
       <ul>
-        <li><strong>Kimberly</strong> (UR, Tank class) — considered the strongest current damage dealer in the Tank class and one of the most important heroes in the game; her Barrage Strike fires 8 rockets, each dealing energy damage to a random enemy.</li>
-        <li><strong>Murphy</strong> (UR, Tank class) — his Ironclad Barrier reduces the enemy front row's physical damage taken by 30% for 8 seconds; a strong early-to-mid squad tank.</li>
-        <li><strong>Marshall</strong> — buffs the entire team's attack and crit stats, maximizing squad damage output in critical moments; frequently used in Boss/Wanted-event damage setups.</li>
-        <li><strong>Mason</strong> — boosts all back-row Tank heroes' damage specifically against monsters (PvE-focused support).</li>
-        <li><strong>Williams</strong> — a frontline tank commonly anchoring "pure Tank" squad archetypes.</li>
-        <li><strong>Schuyler</strong> — crowd-control focused hero used in top-tier compositions.</li>
-        <li><strong>Lucius</strong> — noted for a weapon effect that boosts survivability across the whole team regardless of class, making him broadly useful outside of his own class squad.</li>
+        <li><strong>Kimberly</strong> (UR, classe Tank) — considerata la più forte fonte di danno attuale nella classe Tank e uno degli eroi più importanti del gioco; la sua abilità Barrage Strike spara 8 razzi, ciascuno con danno a energia su un nemico casuale.</li>
+        <li><strong>Murphy</strong> (UR, classe Tank) — la sua abilità Ironclad Barrier riduce del 30% per 8 secondi il danno fisico subito dalla prima fila nemica; un tank forte per squadre da inizio-metà gioco.</li>
+        <li><strong>Marshall</strong> — potenzia attacco e crit dell'intera squadra, massimizzando il danno nei momenti critici; usato spesso nei setup di danno per eventi Boss/Wanted.</li>
+        <li><strong>Mason</strong> — potenzia il danno di tutti gli eroi Tank in retroguardia specificamente contro i mostri (supporto orientato al PvE).</li>
+        <li><strong>Williams</strong> — un tank di prima linea che spesso àncora gli archetipi di squadra "Tank puro".</li>
+        <li><strong>Schuyler</strong> — eroe focalizzato sul controllo di massa, usato nelle composizioni di punta.</li>
+        <li><strong>Lucius</strong> — noto per un effetto arma che potenzia la sopravvivenza dell'intera squadra indipendentemente dalla classe, rendendolo utile anche fuori da una squadra della sua classe.</li>
       </ul>
 
-      <h2>Recommended reference squads (mid-2026 meta)</h2>
+      <h2>Squadre di riferimento consigliate (meta metà 2026)</h2>
       <ul>
-        <li><strong>Balanced core:</strong> Williams + Kimberly + DVA + Marshall (+ 1 flex slot) — good all-purpose balance for most players.</li>
-        <li><strong>Boss/Wanted event damage testing:</strong> rotate in Marshall (team-wide attack/crit buff) and Mason (back-row Tank damage vs. monsters) and compare total damage output — the game rewards testing multiple setups per boss rather than using one fixed team everywhere.</li>
+        <li><strong>Nucleo bilanciato:</strong> Williams + Kimberly + DVA + Marshall (+ 1 slot flessibile) — buon equilibrio generico per la maggior parte dei giocatori.</li>
+        <li><strong>Test danno per Boss/Wanted:</strong> alterna Marshall (buff attacco/crit dell'intera squadra) e Mason (danno Tank in retroguardia contro i mostri) e confronta il danno totale — il gioco premia il testare più setup piuttosto che usare una squadra fissa ovunque.</li>
       </ul>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Don't automatically replace an old hero with a newer-generation one: many new heroes are specialists in a specific role, not universal upgrades. Weigh role and squad synergy, not just release date.
+        <span class="box-title">Consiglio Academy</span>
+        Non sostituire automaticamente un eroe vecchio con uno di generazione più recente: molti eroi nuovi sono specialisti di un ruolo specifico, non upgrade universali. Valuta ruolo e sinergia di squadra, non solo la data di rilascio.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Stockpile universal shards of the matching rarity before committing to a specific 5-star hero.</li>
-        <li>Awakening isn't available for every hero: check which ones have it before planning long-term investments.</li>
-        <li>Test multiple squad setups for boss damage instead of relying on one fixed composition.</li>
+        <li>Accumula shard universali della rarità corrispondente prima di puntare a un eroe specifico da 5 stelle.</li>
+        <li>Il Risveglio non è disponibile per tutti gli eroi: verifica quali lo hanno prima di pianificare gli investimenti a lungo termine.</li>
+        <li>Testa più setup di squadra per i danni contro i boss invece di affidarti a una sola composizione fissa.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Héroes y comandantes</h1>
       <div class="hazard"></div>

@@ -1,41 +1,41 @@
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to the chapters that go deeper.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>Where do I start if I just arrived?</strong><br>
-      Take your time with the tutorial, keep your queues full at all times, and join an active alliance as soon as possible. See <a href="02-primi-passi.html">Getting started</a>.</p>
-      <p><strong>Which Culture should I pick at the start?</strong><br>
-      America (gold + research) or China (resources + training) are safe generalist picks; the first change is free, so don't overthink it. See <a href="03-culture.html">Cultures</a>.</p>
-      <p><strong>What should I upgrade first in my city?</strong><br>
-      Keep and Academy, always in that order, before anything else. See <a href="04-citta-edifici.html">City & buildings</a>.</p>
-      <p><strong>Should I join an alliance right away?</strong><br>
-      Yes: any active alliance speeds up almost everything through Alliance Help, gifts and safer territory. See <a href="14-alleanze.html">Alliances</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Da dove comincio se sono appena arrivato?</strong><br>
+      Completa il tutorial con calma, tieni sempre le code piene e unisciti a un'alleanza attiva il prima possibile. Vedi <a href="02-primi-passi.html">Primi passi</a>.</p>
+      <p><strong>Quale Cultura conviene scegliere all'inizio?</strong><br>
+      America (oro + ricerca) o Cina (risorse + addestramento) sono scelte generaliste sicure; il primo cambio è gratuito, quindi non preoccuparti troppo. Vedi <a href="03-culture.html">Culture</a>.</p>
+      <p><strong>Cosa devo potenziare per primo in città?</strong><br>
+      Keep e Accademia, sempre in quest'ordine e prima di ogni altra cosa. Vedi <a href="04-citta-edifici.html">Città ed edifici</a>.</p>
+      <p><strong>Conviene entrare subito in un'alleanza?</strong><br>
+      Sì: qualsiasi alleanza attiva velocizza quasi tutto tramite Alliance Help, doni e territorio più sicuro. Vedi <a href="14-alleanze.html">Alleanze</a>.</p>
 
-      <h2>On Generals and troops</h2>
-      <p><strong>Which Generals should I develop first as F2P?</strong><br>
-      Administrative/economic Generals that boost construction and research speed pay off every day, even before pure damage dealers. See <a href="08-generali.html">Generals</a>.</p>
-      <p><strong>Which troop should I use for PvE?</strong><br>
-      Mounted: it's the cheapest and most efficient for monster hunting. See <a href="18-pve-mostri.html">PvE & Monster Hunting</a>.</p>
-      <p><strong>Should I train all four troop types in equal parts?</strong><br>
-      No: decide your account's role first (attacker, defender, gatherer) and weight your training accordingly. See <a href="07-truppe.html">Troops</a>.</p>
+      <h2>Su Generali e truppe</h2>
+      <p><strong>Quali Generali conviene sviluppare per primi da F2P?</strong><br>
+      I Generali amministrativi/economici che potenziano velocità di costruzione e ricerca pagano ogni giorno, prima ancora dei danneggiatori puri. Vedi <a href="08-generali.html">Generali</a>.</p>
+      <p><strong>Quale truppa conviene usare per il PvE?</strong><br>
+      La Cavalleria: è la più economica ed efficiente per la caccia ai mostri. Vedi <a href="18-pve-mostri.html">PvE e caccia ai mostri</a>.</p>
+      <p><strong>Conviene addestrare tutti e quattro i tipi di truppa in parti uguali?</strong><br>
+      No: decidi prima il ruolo del tuo account (attaccante, difensore, raccoglitore) e pesa l'addestramento di conseguenza. Vedi <a href="07-truppe.html">Truppe</a>.</p>
 
-      <h2>On alliances and SvS</h2>
-      <p><strong>What happens if I don't claim an alliance gift in time?</strong><br>
-      It expires and you lose it for good: check your alliance often or rely on an alert. See <a href="14-alleanze.html">Alliances</a>.</p>
-      <p><strong>How often does SvS happen?</strong><br>
-      Historically roughly every two weeks, but always check the current cadence on your server. See <a href="17-eventi-svs.html">Events & Server vs. Server (SvS)</a>.</p>
-      <p><strong>What's at risk if my Shield expires during SvS?</strong><br>
-      Your city stays exposed to attacks during the game's most intense moment: renew it before it expires or make sure you have adequate coverage. See <a href="02-primi-passi.html">Getting started</a>.</p>
+      <h2>Su alleanza e SvS</h2>
+      <p><strong>Cosa succede se non riscatto un dono di alleanza in tempo?</strong><br>
+      Scade e lo perdi definitivamente: conviene controllare l'alleanza spesso o affidarsi a un allarme. Vedi <a href="14-alleanze.html">Alleanze</a>.</p>
+      <p><strong>Ogni quanto arriva l'SvS?</strong><br>
+      Storicamente circa ogni due settimane, ma verifica sempre la cadenza attuale sul tuo server. Vedi <a href="17-eventi-svs.html">Eventi e Server vs Server (SvS)</a>.</p>
+      <p><strong>Cosa rischio se il mio Scudo scade durante l'SvS?</strong><br>
+      La tua città resta esposta ad attacchi nel momento più intenso del gioco: rinnovalo prima che scada o assicurati di avere una copertura adeguata. Vedi <a href="02-primi-passi.html">Primi passi</a>.</p>
 
-      <h2>On terminology</h2>
-      <p><strong>What's the difference between reinforcing and rallying?</strong><br>
-      Reinforcing sends your troops into an ally's defenses (with the related buffs); rallying groups multiple marches into one attack and doesn't get reinforcement buffs. See <a href="21-glossario.html">Glossary & quick reference</a>.</p>
-      <p><strong>What are KE, MC and SW?</strong><br>
-      They're the abbreviations for the Server vs. Server competition's phases: Kill Event, Monarch Competition and Server War. See <a href="17-eventi-svs.html">Events & Server vs. Server (SvS)</a>.</p>
-`,
+      <h2>Sulla terminologia</h2>
+      <p><strong>Qual è la differenza tra rinforzo e rally?</strong><br>
+      Il rinforzo manda le tue truppe dentro le difese di un alleato (con relativi buff); il rally raggruppa più marce in un unico attacco e non ottiene i buff da rinforzo. Vedi <a href="21-glossario.html">Glossario e riferimento rapido</a>.</p>
+      <p><strong>Cosa sono KE, MC e SW?</strong><br>
+      Sono le sigle delle fasi della competizione Server vs Server: Kill Event, Monarch Competition e Server War. Vedi <a href="17-eventi-svs.html">Eventi e Server vs Server (SvS)</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

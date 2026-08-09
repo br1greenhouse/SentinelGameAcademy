@@ -1,32 +1,32 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 09 Research Tree.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Research tree</h1>
+  it: `
+      <h1>Albero della ricerca</h1>
       <div class="hazard"></div>
 
-      <h2>The five categories</h2>
-      <p>Research is managed through the <strong>Research Lab / Tech Center</strong>, unlocking upgrades across five broad categories: <strong>vehicles, heroes, units, buildings and economy</strong>. Research grants buffs such as reduced construction time and combat attack/defense boosts.</p>
+      <h2>Le cinque categorie</h2>
+      <p>La ricerca si gestisce tramite il <strong>Laboratorio di Ricerca / Centro Tecnologico</strong>, che sblocca upgrade in cinque categorie generali: <strong>veicoli, eroi, unità, edifici ed economia</strong>. La ricerca concede bonus come riduzione del tempo di costruzione e potenziamenti ad attacco/difesa in combattimento.</p>
 
-      <h2>Early-game priority</h2>
-      <p><strong>Development</strong> and <strong>Economy</strong> branches first: they are effectively free (no combat trade-off) and their Construction/Research Speed bonuses compound on every subsequent upgrade. Shift into combat-focused research (troop attack/defense/HP) once the economic foundation is solid.</p>
+      <h2>Priorità nel gioco iniziale</h2>
+      <p>Rami <strong>Sviluppo</strong> ed <strong>Economia</strong> prima di tutto: sono di fatto gratuiti (nessun compromesso col combattimento) e i loro bonus a velocità di Costruzione/Ricerca si accumulano su ogni upgrade successivo. Passa alla ricerca orientata al combattimento (attacco/difesa/HP delle truppe) una volta che la base economica è solida.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Multiple research queues/buildings can be used in rotation with your best hero placed in each, to double-dip production/research bonuses (see Chapter 3).
+        <span class="box-title">Consiglio Academy</span>
+        Più code di ricerca/edifici possono essere usate in rotazione con il tuo miglior eroe piazzato in ciascuna, per raddoppiare i bonus di produzione/ricerca (vedi capitolo 3).
       </div>
 
-      <p class="sentinel-hint">A research that finishes while you're not looking at your phone is wasted queue time: set up <strong>Sentinel</strong> on words like <code>research</code> or <code>research complete</code> for a real alarm even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Una ricerca che finisce mentre non guardi il telefono è tempo perso in coda vuota: imposta <strong>Sentinel</strong> su parole come <code>research</code> o <code>research complete</code> per un allarme reale anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Development and Economy first, combat later: it's the most efficient sequence for a new account.</li>
-        <li>Never leave the research queue empty, even for a few hours.</li>
-        <li>Rotate heroes between twin research buildings, if available, to double the bonus effect.</li>
+        <li>Sviluppo ed Economia prima, combattimento dopo: è la sequenza più efficiente per un account nuovo.</li>
+        <li>Non lasciare mai la coda di ricerca vuota, nemmeno per poche ore.</li>
+        <li>Ruota gli eroi tra edifici di ricerca gemelli, se disponibili, per raddoppiare l'effetto del bonus.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Árbol de investigación</h1>
       <div class="hazard"></div>

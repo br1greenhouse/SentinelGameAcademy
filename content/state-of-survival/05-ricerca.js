@@ -1,36 +1,36 @@
 /* Contenuto tradotto del capitolo — State of Survival / 05 Research tree.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Research tree</h1>
+  it: `
+      <h1>Albero della ricerca</h1>
       <div class="hazard"></div>
 
-      <h2>The Research Lab's categories</h2>
-      <p>The Research Lab houses three main categories, plus later-game specialized trees:</p>
+      <h2>Le categorie del Research Lab</h2>
+      <p>Il Research Lab ospita tre categorie principali, più alberi specializzati per il late-game:</p>
       <ul>
-        <li><strong>Development</strong> — boosts Hospital capacity, march-related stats, and reduces timers for healing, research, troop training, and construction. Essentially the "economy of time" tree.</li>
-        <li><strong>Battle</strong> — improves troop stats (Infantry/Hunter/Rider individually and overall), combat March Capacity, and troop training.</li>
-        <li><strong>Economic</strong> — speeds up wilderness gathering, boosts in-base production, and increases Alliance Honor earned.</li>
-        <li><strong>Territory</strong> — expands alliance-related capabilities (referenced alongside the other three in some sources).</li>
-        <li>Later-game specialized trees: <strong>Institute of Plasma</strong> research, <strong>Crystal Energy Institute</strong>, <strong>Rally Enhancement</strong>, <strong>Aircraft Research</strong>.</li>
+        <li><strong>Development</strong> — potenzia la capacità dell'Hospital, le statistiche legate alla marcia, e riduce i timer per guarigione, ricerca, addestramento truppe e costruzione. Di fatto l'albero "economia del tempo".</li>
+        <li><strong>Battle</strong> — migliora le statistiche delle truppe (Infanteria/Hunter/Rider singolarmente e complessivamente), la Capacità di Marcia in combattimento e l'addestramento delle truppe.</li>
+        <li><strong>Economic</strong> — velocizza la raccolta in wilderness, aumenta la produzione in base e incrementa l'Alliance Honor guadagnato.</li>
+        <li><strong>Territory</strong> — espande le capacità legate all'alleanza (referenziato assieme agli altri tre in alcune fonti).</li>
+        <li>Alberi specializzati di late-game: ricerca dell'<strong>Institute of Plasma</strong>, <strong>Crystal Energy Institute</strong>, <strong>Rally Enhancement</strong>, <strong>Aircraft Research</strong>.</li>
       </ul>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Front-load <strong>Development</strong> research first — it compounds by accelerating every subsequent building upgrade — then shift into <strong>Battle</strong> research once your economy is stable. Since research can be freely reordered before a facility-level gate is reached, there's no permanently "wrong" order as long as Development comes first.
+        <span class="box-title">Priorità</span>
+        Anticipa la ricerca <strong>Development</strong> per prima — si accumula accelerando ogni potenziamento successivo — poi passa alla ricerca <strong>Battle</strong> una volta che la tua economia è stabile. Dato che la ricerca può essere riordinata liberamente prima di raggiungere un gate di livello struttura, non esiste un ordine permanentemente "sbagliato" finché Development viene per primo.
       </div>
 
-      <p class="sentinel-hint">Research that finishes while you're away from your phone is an empty queue wasted: set up <strong>Sentinel</strong> on words like <code>research</code> or <code>research complete</code> for a real alarm even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Una ricerca che finisce mentre sei lontano dal telefono è una coda vuota sprecata: imposta <strong>Sentinel</strong> su parole come <code>research</code> o <code>research complete</code> per un allarme reale anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Development first, always: it accelerates every other future upgrade.</li>
-        <li>Move to Battle research only once your economy already sustains troop-training costs.</li>
-        <li>Late-game trees (Plasma, Crystal Energy, Rally Enhancement, Aircraft) unlock much later: don't expect them in your first weeks.</li>
+        <li>Development prima di tutto: accelera ogni altro potenziamento futuro.</li>
+        <li>Passa a Battle solo quando l'economia regge già i costi di addestramento truppe.</li>
+        <li>Gli alberi di late-game (Plasma, Crystal Energy, Rally Enhancement, Aircraft) si sbloccano molto più tardi: non aspettarteli nelle prime settimane.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Árbol de investigación</h1>
       <div class="hazard"></div>

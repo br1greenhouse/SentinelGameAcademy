@@ -1,74 +1,74 @@
 /* Contenuto tradotto del capitolo — State of Survival / 15 Glossary & quick reference.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary & quick reference</h1>
+  it: `
+      <h1>Glossario e riferimento rapido</h1>
       <div class="hazard"></div>
 
-      <h2>Glossary</h2>
+      <h2>Glossario</h2>
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td>HQ</td><td>Headquarters — the central building that gates almost every other game system.</td></tr>
-        <tr><td>Biocaps</td><td>The game's premium/hard currency.</td></tr>
-        <tr><td>VIP</td><td>Subscription-based premium system with 12 total levels, based on accumulated points.</td></tr>
-        <tr><td>Plasma Level</td><td>HQ levels beyond 30, not a renamed HQ tier: adds march/rally capacity and unlocks Special Forces.</td></tr>
-        <tr><td>T1-T12</td><td>Troop tiers; T11 requires the Institute of Plasma, T12 requires the Crystal Energy Institute.</td></tr>
-        <tr><td>R0-R5</td><td>Alliance ranks, from applicant (R0) to Leader (R5).</td></tr>
-        <tr><td>Rally</td><td>Combined attack by multiple players led by one Captain.</td></tr>
-        <tr><td>Peace Flare</td><td>Anti-attack/recon shield item in 2h/8h/24h durations.</td></tr>
-        <tr><td>Recon Jammer</td><td>Blocks or degrades enemy recon attempts.</td></tr>
-        <tr><td>Enlistment Office</td><td>Safety net for overflow wounded troops when the Hospital is full (defensive losses only).</td></tr>
-        <tr><td>Rank / Level (hero)</td><td>Two parallel tracks: Rank (fragments + badges, capped at General) is the real power gate, Level (Combat Manuals, capped at 80) is secondary.</td></tr>
-        <tr><td>Awakening / Hero Completion</td><td>The real above-Legendary power layer: adds 3 unique skills and a Build (Control/Offense/Defense).</td></tr>
-        <tr><td>Resonating Heroes</td><td>Special hero category with no independent stats: they mirror another hero of the same troop type.</td></tr>
-        <tr><td>Fragments</td><td>Material for hero Rank; not called "shards" in this game.</td></tr>
-        <tr><td>SvS</td><td>State vs State: the game's flagship cross-server event.</td></tr>
-        <tr><td>Explorer Trail</td><td>The Hero Precinct's PvE mode, 12 trails × 12 challenges, gated by Squad Stamina.</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td>QG / HQ</td><td>Quartier Generale — l'edificio centrale che vincola quasi ogni altro sistema di gioco.</td></tr>
+        <tr><td>Biocaps</td><td>La valuta premium/hard del gioco.</td></tr>
+        <tr><td>VIP</td><td>Sistema premium ad abbonamento con 12 livelli totali, basato su punti accumulati.</td></tr>
+        <tr><td>Livello Plasma</td><td>I livelli QG oltre il 30, non un tier di QG rinominato: aggiungono capacità di marcia/rally e sbloccano le Special Forces.</td></tr>
+        <tr><td>T1-T12</td><td>Tier delle truppe; T11 richiede l'Institute of Plasma, T12 richiede il Crystal Energy Institute.</td></tr>
+        <tr><td>R0-R5</td><td>Ranghi di alleanza, da candidato (R0) a Leader (R5).</td></tr>
+        <tr><td>Rally</td><td>Attacco combinato di più giocatori guidato da un solo Captain.</td></tr>
+        <tr><td>Peace Flare</td><td>Oggetto scudo anti-attacco/recon in durate di 2h/8h/24h.</td></tr>
+        <tr><td>Recon Jammer</td><td>Blocca o degrada i tentativi di recon nemici.</td></tr>
+        <tr><td>Enlistment Office</td><td>Rete di sicurezza per l'eccedenza di truppe ferite quando l'Hospital è pieno (solo per perdite difensive).</td></tr>
+        <tr><td>Rank / Livello (eroe)</td><td>Due binari paralleli: il Rank (frammenti + distintivi, tetto General) è il vero gate di potenza, il Livello (Combat Manual, tetto 80) è secondario.</td></tr>
+        <tr><td>Awakening / Hero Completion</td><td>Il vero livello di potenza sopra Legendary: aggiunge 3 skill uniche e una Build (Control/Offense/Defense).</td></tr>
+        <tr><td>Eroi Risonanti</td><td>Categoria speciale di eroi senza statistiche proprie: rispecchiano un altro eroe dello stesso tipo di truppa.</td></tr>
+        <tr><td>Frammenti (Fragments)</td><td>Materiale per il Rank degli eroi; non vengono chiamati "shard" in questo gioco.</td></tr>
+        <tr><td>SvS</td><td>State vs State: l'evento cross-server di punta del gioco.</td></tr>
+        <tr><td>Explorer Trail</td><td>La modalità PvE dell'Hero Precinct, 12 percorsi × 12 sfide, vincolata da Squad Stamina.</td></tr>
       </table></div>
 
-      <h2>Quick reference: VIP breakpoints</h2>
+      <h2>Riferimento rapido: traguardi VIP</h2>
       <div class="table-wrap"><table>
-        <tr><th>VIP Level</th><th>Key perk</th></tr>
-        <tr><td>VIP 4</td><td>+10% construction speed (best F2P target)</td></tr>
-        <tr><td>VIP 7</td><td>Extra Troop Formation slot + Legendary Hero Fragments</td></tr>
-        <tr><td>VIP 8</td><td>+1 march slot</td></tr>
-        <tr><td>VIP 12</td><td>Quick Talent Switch (max)</td></tr>
+        <tr><th>Livello VIP</th><th>Vantaggio chiave</th></tr>
+        <tr><td>VIP 4</td><td>+10% velocità di costruzione (miglior obiettivo F2P)</td></tr>
+        <tr><td>VIP 7</td><td>Slot Formazione Truppe extra + Frammenti Eroe Legendary</td></tr>
+        <tr><td>VIP 8</td><td>+1 slot marcia</td></tr>
+        <tr><td>VIP 12</td><td>Cambio Talento Rapido (massimo)</td></tr>
       </table></div>
 
-      <h2>Quick reference: event cadence</h2>
+      <h2>Riferimento rapido: cadenza degli eventi</h2>
       <div class="table-wrap"><table>
-        <tr><th>Event</th><th>Frequency</th></tr>
-        <tr><td>Survival of the Fittest</td><td>Monthly, 5-7 stages</td></tr>
-        <tr><td>Capital Clash</td><td>Biweekly, ~8 hours</td></tr>
-        <tr><td>State vs State</td><td>Monthly, multi-phase over ~1 week</td></tr>
-        <tr><td>Kill Stage</td><td>Biweekly, 47 hours</td></tr>
-        <tr><td>Fortress Fight</td><td>Weekly, Fridays</td></tr>
-        <tr><td>Alliance Showdown</td><td>Weekly, ~5 days</td></tr>
-        <tr><td>Alliance Throwdown</td><td>Biweekly, 6 days</td></tr>
-        <tr><td>Reservoir Raid</td><td>Biweekly, ~1 hour</td></tr>
+        <tr><th>Evento</th><th>Frequenza</th></tr>
+        <tr><td>Survival of the Fittest</td><td>Mensile, 5-7 fasi</td></tr>
+        <tr><td>Capital Clash</td><td>Bisettimanale, ~8 ore</td></tr>
+        <tr><td>State vs State</td><td>Mensile, multi-fase su ~1 settimana</td></tr>
+        <tr><td>Kill Stage</td><td>Bisettimanale, 47 ore</td></tr>
+        <tr><td>Fortress Fight</td><td>Settimanale, il venerdì</td></tr>
+        <tr><td>Alliance Showdown</td><td>Settimanale, ~5 giorni</td></tr>
+        <tr><td>Alliance Throwdown</td><td>Bisettimanale, 6 giorni</td></tr>
+        <tr><td>Reservoir Raid</td><td>Bisettimanale, ~1 ora</td></tr>
       </table></div>
 
-      <h2>Terminology clarifications (what does NOT exist in State of Survival)</h2>
-      <p>Several terms commonly associated with this game genre do <strong>not</strong> apply to State of Survival specifically. Worth keeping in mind so you don't confuse this guide with one for a different similar title.</p>
+      <h2>Chiarimenti di terminologia (cosa NON esiste in State of Survival)</h2>
+      <p>Diversi termini comunemente associati a questo genere di gioco <strong>non</strong> si applicano a State of Survival in modo specifico. Vale la pena tenerli a mente per non confondere questa guida con quella di un altro titolo simile.</p>
       <div class="table-wrap"><table>
-        <tr><th>Term as commonly assumed</th><th>Status in State of Survival</th></tr>
-        <tr><td>Furnace</td><td>Does not exist — SoS's central building is the <strong>Headquarters (HQ)</strong>.</td></tr>
-        <tr><td>Meat / Coal / Steel / Gasoline</td><td>SoS's actual resources are <strong>Food, Wood, Metal, Gas</strong> (plus Biocaps as premium currency).</td></tr>
-        <tr><td>Embassy / Bank / Doctor / Infirmary / Chief Charm</td><td>None of these exist under these names in SoS.</td></tr>
-        <tr><td>Explorer Camp</td><td>Correct name is <strong>Explorer Trail</strong>.</td></tr>
-        <tr><td>Frenzied Zombies</td><td>Not confirmed to exist in SoS — verify in-game before publishing, or omit.</td></tr>
-        <tr><td>Sunset Speedway / Sunset Canyon</td><td>Not confirmed as SoS content (Sunset Canyon is a Rise of Kingdoms feature).</td></tr>
-        <tr><td>Roaming Trials / KvK</td><td>Not SoS terms — SoS's equivalent large-scale cross-server event is <strong>State vs State (SvS)</strong>.</td></tr>
-        <tr><td>Settlement takeover (as an event name)</td><td>No literal event by this name found — likely conflates <strong>Capital Clash</strong> or <strong>Fortress Fight</strong>.</td></tr>
+        <tr><th>Termine come comunemente assunto</th><th>Stato in State of Survival</th></tr>
+        <tr><td>Furnace</td><td>Non esiste — l'edificio centrale di SoS è il <strong>Quartier Generale (HQ)</strong>.</td></tr>
+        <tr><td>Meat / Coal / Steel / Gasoline</td><td>Le risorse reali di SoS sono <strong>Food, Wood, Metal, Gas</strong> (più Biocaps come valuta premium).</td></tr>
+        <tr><td>Embassy / Bank / Doctor / Infirmary / Chief Charm</td><td>Nessuno di questi esiste sotto questi nomi in SoS.</td></tr>
+        <tr><td>Explorer Camp</td><td>Il nome corretto è <strong>Explorer Trail</strong>.</td></tr>
+        <tr><td>Frenzied Zombies</td><td>Non confermato come esistente in SoS — verifica in gioco prima di pubblicare, o ometti.</td></tr>
+        <tr><td>Sunset Speedway / Sunset Canyon</td><td>Non confermato come contenuto SoS (Sunset Canyon è una funzionalità di Rise of Kingdoms).</td></tr>
+        <tr><td>Roaming Trials / KvK</td><td>Non sono termini SoS — l'equivalente di SoS per il grande evento cross-server è <strong>State vs State (SvS)</strong>.</td></tr>
+        <tr><td>Settlement takeover (come nome evento)</td><td>Nessun evento letterale con questo nome trovato — probabilmente confonde <strong>Capital Clash</strong> o <strong>Fortress Fight</strong>.</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Given how many terms overlap or clash across this game genre, always check this table before assuming a term from a different title also applies here.
+        <span class="box-title">Consiglio Academy</span>
+        Dato quanti termini si sovrappongono o confliggono tra i giochi di questo genere, tieni sempre a mente questa tabella prima di dare per scontato che un termine di un altro titolo si applichi anche qui.
       </div>
-`,
+    `,
   es: `
       <h1>Glosario y referencia rápida</h1>
       <div class="hazard"></div>

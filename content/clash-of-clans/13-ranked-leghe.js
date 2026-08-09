@@ -1,45 +1,45 @@
 /* Contenuto tradotto del capitolo — Clash of Clans / 13 Ranked Mode & League System.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Ranked Mode & League System</h1>
+  it: `
+      <h1>Modalità Ranked e leghe</h1>
       <div class="hazard"></div>
-      <p class="lead">Home Village multiplayer is split into two distinct modes, with different rules on shields, attacks, and what counts toward league standing.</p>
+      <p class="lead">Il multiplayer dell'Home Village è diviso in due modalità distinte, con regole diverse su scudo, attacchi e cosa conta per la classifica in lega.</p>
 
-      <h2>Battles vs. Ranked Battles</h2>
-      <p>Following a recent restructuring, Home Village multiplayer is split into two separate modes:</p>
+      <h2>Battles vs Ranked Battles</h2>
+      <p>Da una ristrutturazione recente, il multiplayer dell'Home Village è diviso in due modalità separate:</p>
       <ul>
-        <li><strong>Battles</strong> — casual, unlimited attacks, matched by Town Hall level; effectively the "farming" mode, with simplified Shield rules and no effect on league standing.</li>
-        <li><strong>Ranked Battles</strong> — unlocked at <strong>Town Hall 7</strong>, matched by league/Trophy standing, with a limited number of attacks and defenses per week. Trophies are earned or lost only here.</li>
+        <li><strong>Battles</strong> — casuale, attacchi illimitati, abbinato per livello di Municipio; è di fatto la modalità "farming", con regole di scudo semplificate e nessun effetto sulla classifica in lega.</li>
+        <li><strong>Ranked Battles</strong> — sbloccata a <strong>Municipio 7</strong>, abbinata per lega/posizione Trofei, con un numero limitato di attacchi e difese a settimana. I Trofei si guadagnano o perdono solo qui.</li>
       </ul>
-      <p>Both modes count toward the daily Star Bonus, but only Ranked Battles affect league position.</p>
+      <p>Entrambe le modalità contano per lo Star Bonus giornaliero, ma solo le Ranked Battle influenzano la posizione in lega.</p>
 
-      <h2>The league ladder</h2>
-      <p>The current ladder runs through 33 named sub-league tiers before reaching Legend status: <strong>Unranked → Skeleton (1-3) → Barbarian (4-6) → Archer (7-9) → Wizard (10-12) → Valkyrie (13-15) → Witch (16-18) → Golem (19-21) → P.E.K.K.A (22-24) → Titan/Electro Titan (25-27) → Dragon (28-30) → Electro/Electro Dragon (31-33) → Legend</strong>. Each Town Hall level has a fixed minimum league it can't be demoted below (a "League Floor"); upgrading Town Hall mid-tournament can auto-promote a player to their new floor.</p>
+      <h2>La scala delle leghe</h2>
+      <p>La scala attuale attraversa 33 livelli di sotto-lega prima di raggiungere lo status Legend: <strong>Unranked → Skeleton (1-3) → Barbarian (4-6) → Archer (7-9) → Wizard (10-12) → Valkyrie (13-15) → Witch (16-18) → Golem (19-21) → P.E.K.K.A (22-24) → Titan/Electro Titan (25-27) → Dragon (28-30) → Electro/Electro Dragon (31-33) → Legend</strong>. Ogni livello di Municipio ha una lega minima fissa sotto cui non può retrocedere (un "pavimento di lega"); potenziare il Municipio a metà torneo può promuovere automaticamente al nuovo pavimento.</p>
 
       <h2>Legend League</h2>
-      <p>Legend League is now split into three tiers, each with identical Star Bonus and League Bonus rewards but different <strong>Battle Modifiers</strong> (defense/attack buffs and penalties) and structure:</p>
+      <p>La Legend League è ora divisa in tre livelli, ciascuno con Star Bonus e League Bonus identici ma <strong>Modificatori di Battaglia</strong> (buff/malus a difesa e attacco) e struttura diverse:</p>
       <div class="table-wrap"><table>
-        <tr><th>Tier</th><th>Format</th><th>Attacks</th><th>Promotion</th></tr>
-        <tr><td>Legend III</td><td>Weekly Tournament</td><td>24 battles/week</td><td>Top 5 of each 100-player group promote weekly</td></tr>
-        <tr><td>Legend II</td><td>Weekly Tournament</td><td>30 battles/week</td><td>Top 3 of each group promote weekly</td></tr>
-        <tr><td>Legend I</td><td>4-week Tournament</td><td>8 battles/day</td><td>Players ranked below a cutoff demote weekly</td></tr>
+        <tr><th>Livello</th><th>Formato</th><th>Attacchi</th><th>Promozione</th></tr>
+        <tr><td>Legend III</td><td>Torneo settimanale</td><td>24 battaglie/settimana</td><td>Top 5 di ogni girone da 100 giocatori promuove ogni settimana</td></tr>
+        <tr><td>Legend II</td><td>Torneo settimanale</td><td>30 battaglie/settimana</td><td>Top 3 di ogni girone promuove ogni settimana</td></tr>
+        <tr><td>Legend I</td><td>Torneo di 4 settimane</td><td>8 battaglie/giorno</td><td>Chi è sotto una certa soglia retrocede ogni settimana</td></tr>
       </table></div>
-      <p>Battle Modifiers scale up through the tiers — Legend I applies the largest defensive-side bonus and the largest attacking-Hero penalty, making top-tier defense noticeably tougher to crack than Legend III.</p>
-      <p>A recent update also relaxed inactivity rules significantly: players now get roughly <strong>4 weeks</strong> before any demotion begins (previously much shorter), with demotion afterward limited to one rank per additional 4 weeks rather than an immediate drop.</p>
+      <p>I Modificatori di Battaglia crescono attraverso i livelli — Legend I applica il bonus difensivo più grande e la penalità più grande agli Eroi attaccanti, rendendo la difesa top-tier molto più difficile da sfondare rispetto a Legend III.</p>
+      <p>Un aggiornamento recente ha anche rilassato molto le regole di inattività: i giocatori ora hanno circa <strong>4 settimane</strong> prima che scatti qualsiasi retrocessione (prima molto meno), con la retrocessione successiva limitata a un rango ogni ulteriori 4 settimane invece di un calo immediato.</p>
 
       <div class="box box-adv">
-        <span class="box-title">Advanced</span>
-        Exact per-tier attack caps and promotion cutoffs in Legend League change periodically with game updates: before treating them as fixed rules, confirm the current numbers directly in-game.
+        <span class="box-title">Per giocatori avanzati</span>
+        I numeri esatti su attacchi per livello e soglie di promozione in Legend League cambiano periodicamente con gli aggiornamenti del gioco: prima di trattarli come regole fisse, conferma i valori attuali direttamente in gioco.
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        If you're pushing for a higher league at the end of a season, calculate how many attacks you actually have left before the reset: one risky 3-star attempt against too-tough a target is worth less than two safe attacks against targets within your reach.
+        <span class="box-title">Consiglio Academy</span>
+        Se stai spingendo verso una lega più alta a fine stagione, calcola quanti attacchi ti restano davvero prima del reset: un attacco rischioso da 3 stelle contro un bersaglio troppo difficile vale meno di due attacchi sicuri contro bersagli alla tua portata.
       </div>
-`,
+    `,
   es: `
       <h1>Modo Ranked y sistema de ligas</h1>
       <div class="hazard"></div>

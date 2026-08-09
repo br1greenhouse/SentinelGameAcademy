@@ -1,68 +1,68 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 06 Combat. */
 var PAGE_I18N = {
-  en: `
-      <h1>Combat</h1>
+  it: `
+      <h1>Combattimento</h1>
       <div class="hazard"></div>
-      <p class="lead">Battles are won before you press "attack": stats, formation and target choice matter more than raw BP.</p>
+      <p class="lead">Le battaglie si vincono prima di premere "attacca": statistiche, formazione e scelta del bersaglio contano più del BP grezzo.</p>
 
-      <h2>How a battle works</h2>
+      <h2>Come funziona una battaglia</h2>
       <ol>
-        <li>The two fleets line up in rows (front, mid, long range).</li>
-        <li>Rounds alternate: each row strikes by its range; the front row takes hits first.</li>
-        <li>Stats, officer skills, commander buffs, research and titans/warplane modify damage and durability.</li>
-        <li>The winner wipes out (or routs) the enemy fleet; the final report shows everything.</li>
+        <li>Le due flotte si schierano su righe (front, mid, long range).</li>
+        <li>I round si alternano: ogni riga colpisce secondo la sua portata; il front row incassa per primo.</li>
+        <li>Statistiche, skill degli ufficiali, buff del comandante, ricerche e titani/warplane modificano danno e resistenza.</li>
+        <li>Vince chi azzera (o mette in fuga) la flotta avversaria; il report finale mostra tutto.</li>
       </ol>
 
       <h2>Fleet size</h2>
-      <p><strong>Fleet size</strong> is how many troops you bring in a single march. It grows with Main Hall, research, commander skills, officers and temporary buffs. In PvP a full march is almost always mandatory: a half-empty march is a wasted march.</p>
+      <p>La <strong>fleet size</strong> è quante truppe porti in una singola marcia. Cresce con Main Hall, ricerche, skill del comandante, ufficiali e buff temporanei. In PvP la marcia piena è quasi sempre obbligatoria: una marcia mezza vuota è una marcia persa.</p>
 
-      <h2>Attack and defense: key stats</h2>
+      <h2>Attacco e difesa: statistiche principali</h2>
       <ul>
-        <li><strong>Attack vs Defense</strong>: they set the damage per round.</li>
-        <li><strong>Lethality vs HP</strong>: they decide how many troops end up dead rather than wounded.</li>
-        <li>Percentage bonuses stack from many sources: the gap between two equal-BP players is almost always in the buffs.</li>
+        <li><strong>Attack vs Defense</strong>: determinano il danno per round.</li>
+        <li><strong>Lethality vs HP</strong>: determinano quante truppe finiscono morte anziché ferite.</li>
+        <li>I bonus percentuali si sommano da molte fonti: la differenza tra due giocatori pari BP è quasi sempre nei buff.</li>
       </ul>
 
       <h2>Rally</h2>
-      <p>A <strong>rally</strong> is a group attack: one player opens the rally, the others add troops, and the march sets off together with the rally leader's buffs.</p>
+      <p>Il <strong>rally</strong> è un attacco di gruppo: un giocatore apre il rally, gli altri aggiungono truppe, e la marcia parte insieme con i buff del capo rally.</p>
       <ul>
-        <li>The rally leader should be the player with the <strong>best officers and buffs</strong>, not the fastest to click.</li>
-        <li>Fill rallies with your best troops of the type the leader asks for (usually long range).</li>
-        <li>Respect the timing: a rally that leaves half-empty wastes everyone's troops.</li>
+        <li>Il capo rally deve essere il giocatore con <strong>ufficiali e buff migliori</strong>, non il più veloce a cliccare.</li>
+        <li>Riempi i rally con le tue truppe migliori del tipo richiesto dal capo (di solito long range).</li>
+        <li>Rispetta i tempi: un rally partito mezzo vuoto spreca le truppe di tutti.</li>
       </ul>
 
       <h2>Tile attack</h2>
-      <p>Attacking a squad gathering on a tile is the cheapest PvP: no walls, no traps, no reinforcements. During KEs, tiles are the first source of points — and the first place NOT to be found.</p>
+      <p>Attaccare una squadra che raccoglie su un tile è il PvP più economico: niente mura, niente trappole, niente rinforzi. Durante le KE i tile sono la prima fonte di punti — e il primo posto dove NON farsi trovare.</p>
 
-      <h2>Real losses and hospital losses</h2>
+      <h2>Perdite reali e perdite ospedale</h2>
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        In almost every fight a share of your troops goes to the <strong>hospital</strong> (recoverable by healing) and a share is <strong>lost forever</strong>. A full hospital = the excess troops actually die. Before every war: empty hospital and capacity maxed.
+        <span class="box-title">Priorità</span>
+        In quasi tutti gli scontri una parte delle tue truppe va in <strong>ospedale</strong> (recuperabili curandole) e una parte è <strong>persa per sempre</strong>. Ospedale pieno = le truppe in eccesso muoiono davvero. Prima di ogni guerra: ospedale vuoto e capienza al massimo.
       </div>
       <ul>
-        <li>In city defense the wounded share is usually higher: defending "at home" costs less than attacking.</li>
-        <li>Attacking someone much stronger produces almost only deaths: always check the target with radar/scout.</li>
+        <li>In difesa città, di norma, la quota di feriti è più alta: difendere "in casa" costa meno che attaccare.</li>
+        <li>Attaccare qualcuno molto più forte produce quasi solo morti: verifica sempre il bersaglio col radar/scout.</li>
       </ul>
-      <p class="sentinel-hint">When someone <strong>scouts</strong> you (spies on you), it's often the prelude to an attack: they're sizing up your troops. If you're not at the screen you won't notice. <strong>Sentinel</strong> can fire an alarm on the reconnaissance notification — words like <code>scout</code> or <code>spy</code> — giving you time to bubble or move your troops to safety. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Quando qualcuno ti fa <strong>scout</strong> (ti spia), spesso è il preludio a un attacco: sta misurando le tue truppe. Se non sei davanti allo schermo non te ne accorgi. <strong>Sentinel</strong> può far scattare un allarme sulla notifica di ricognizione — parole come <code>scout</code> o <code>spy</code> — dandoti il tempo di bubblare o mettere le truppe al sicuro. <a href="../../sentinel.html">Come si imposta</a></p>
 
-      <h2>How to read a battle report</h2>
+      <h2>Come leggere un battle report</h2>
       <ol>
-        <li><strong>Losses per row</strong>: if your front row evaporated in round one, it was too thin.</li>
-        <li><strong>Buffs compared</strong>: look at your and their attack/defense percentages: that's where you understand why you lost.</li>
-        <li><strong>Officers and skills triggered</strong>: a rally leader with the wrong skills shows in the report.</li>
-        <li><strong>Dead/wounded ratio</strong>: if too many die, the enemy has high lethality: you need more HP or a different target.</li>
+        <li><strong>Perdite per riga</strong>: se il tuo front row è evaporato al primo round, era troppo sottile.</li>
+        <li><strong>Buff a confronto</strong>: guarda le percentuali di attacco/difesa tue e sue: lì capisci perché hai perso.</li>
+        <li><strong>Ufficiali e skill attivate</strong>: un capo rally con skill sbagliate si vede dal report.</li>
+        <li><strong>Rapporto morti/feriti</strong>: se muore troppo, il nemico ha lethality alta: servono più HP o un altro bersaglio.</li>
       </ol>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Attacking out of pride after a defeat, without changing anything. Same attack = same result, but with your hospital already half full.
+        <span class="box-title">Errore da evitare</span>
+        Attaccare per orgoglio dopo una sconfitta, senza cambiare nulla. Stesso attacco = stesso risultato, ma con l'ospedale già mezzo pieno.
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        Share the important battle reports in alliance chat: a report read together teaches more than ten guides. And before attacking a player, always ask: could they be protected by a server NAP?
+        <span class="box-title">Consiglio NRC</span>
+        Condividi i battle report importanti in chat alleanza: un report letto insieme insegna più di dieci guide. E prima di attaccare un giocatore, chiedi sempre: potrebbe essere protetto da accordi (NAP) del server.
       </div>
-`,
+    `,
   es: `
       <h1>Combate</h1>
       <div class="hazard"></div>

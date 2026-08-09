@@ -1,41 +1,41 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 17 Glossary. */
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary</h1>
+  it: `
+      <h1>Glossario</h1>
       <div class="hazard"></div>
-      <p class="lead">The terms you hear in chat, explained in one line. If one's missing, ask in the alliance and then add it here.</p>
+      <p class="lead">I termini che senti in chat, spiegati in una riga. Se ne manca uno, chiedi in alleanza e poi aggiungilo qui.</p>
 
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td><strong>Bubble</strong></td><td>Protection shield: while it's up, your city can't be attacked or scouted</td></tr>
-        <tr><td><strong>Shield</strong></td><td>Synonym for bubble</td></tr>
-        <tr><td><strong>KE</strong></td><td>Kill Event: an event that rewards killing enemy troops</td></tr>
-        <tr><td><strong>Void</strong></td><td>Cross-server map/events (Void War, Strongest Void Commander)</td></tr>
-        <tr><td><strong>Frenzy</strong></td><td>Battle Frenzy: an alliance-vs-alliance points event</td></tr>
-        <tr><td><strong>BP</strong></td><td>Battle Power: your account's total power</td></tr>
-        <tr><td><strong>LRA</strong></td><td>Long Range Attack: long-range attack/troops (artillery)</td></tr>
-        <tr><td><strong>MRA</strong></td><td>Mid Range Attack: mid-range attack/troops</td></tr>
-        <tr><td><strong>Fleet</strong></td><td>The fleet/march: the troops sent in a single action</td></tr>
-        <tr><td><strong>Tile</strong></td><td>A resource square on the map where squads gather</td></tr>
-        <tr><td><strong>Farm</strong></td><td>A secondary account used to produce resources for the main</td></tr>
-        <tr><td><strong>Rally</strong></td><td>A group attack: several players combine troops into one march</td></tr>
-        <tr><td><strong>SOS</strong></td><td>A reinforcement request from a member under attack</td></tr>
-        <tr><td><strong>Reset</strong></td><td>An item that resets talents (commander or titan) to redistribute them</td></tr>
-        <tr><td><strong>Whale</strong></td><td>A player who spends a lot of real money</td></tr>
-        <tr><td><strong>F2P</strong></td><td>Free to Play: a player who doesn't spend real money</td></tr>
-        <tr><td><strong>P2W</strong></td><td>Pay to Win: those who/that which win thanks to spending</td></tr>
-        <tr><td><strong>NAP</strong></td><td>Non-Aggression Pact: a non-aggression agreement between alliances</td></tr>
-        <tr><td><strong>Scout</strong></td><td>Spying on a city or a march to see its troops and defenses</td></tr>
-        <tr><td><strong>Buff / Debuff</strong></td><td>A temporary bonus to your stats / a penalty inflicted on the enemy</td></tr>
-        <tr><td><strong>Gathering</strong></td><td>Collecting resources on tiles</td></tr>
-        <tr><td><strong>Zeroed</strong></td><td>A player who has lost all their troops ("wiped")</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td><strong>Bubble</strong></td><td>Scudo di protezione: finché è attivo la tua città non può essere attaccata né spiata</td></tr>
+        <tr><td><strong>Shield</strong></td><td>Sinonimo di bubble</td></tr>
+        <tr><td><strong>KE</strong></td><td>Kill Event: evento che premia le uccisioni di truppe nemiche</td></tr>
+        <tr><td><strong>Void</strong></td><td>Mappa/eventi cross-server (Void War, Strongest Void Commander)</td></tr>
+        <tr><td><strong>Frenzy</strong></td><td>Battle Frenzy: evento a punti alleanza contro alleanza</td></tr>
+        <tr><td><strong>BP</strong></td><td>Battle Power: la potenza totale del tuo account</td></tr>
+        <tr><td><strong>LRA</strong></td><td>Long Range Attack: attacco/truppe a lungo raggio (artiglieria)</td></tr>
+        <tr><td><strong>MRA</strong></td><td>Mid Range Attack: attacco/truppe a medio raggio</td></tr>
+        <tr><td><strong>Fleet</strong></td><td>La flotta/marcia: le truppe inviate in una singola azione</td></tr>
+        <tr><td><strong>Tile</strong></td><td>Casella di risorse sulla mappa dove le squadre raccolgono</td></tr>
+        <tr><td><strong>Farm</strong></td><td>Account secondario usato per produrre risorse per il principale</td></tr>
+        <tr><td><strong>Rally</strong></td><td>Attacco di gruppo: più giocatori uniscono le truppe in una marcia sola</td></tr>
+        <tr><td><strong>SOS</strong></td><td>Richiesta di rinforzi di un membro sotto attacco</td></tr>
+        <tr><td><strong>Reset</strong></td><td>Oggetto che azzera i talenti (del comandante o del titano) per ridistribuirli</td></tr>
+        <tr><td><strong>Whale</strong></td><td>Giocatore che spende molto denaro reale</td></tr>
+        <tr><td><strong>F2P</strong></td><td>Free to Play: giocatore che non spende soldi reali</td></tr>
+        <tr><td><strong>P2W</strong></td><td>Pay to Win: chi/ciò che vince grazie alla spesa</td></tr>
+        <tr><td><strong>NAP</strong></td><td>Non-Aggression Pact: accordo di non aggressione tra alleanze</td></tr>
+        <tr><td><strong>Scout</strong></td><td>Spiare una città o una marcia per vederne truppe e difese</td></tr>
+        <tr><td><strong>Buff / Debuff</strong></td><td>Bonus temporaneo alle tue statistiche / malus inflitto al nemico</td></tr>
+        <tr><td><strong>Gathering</strong></td><td>Raccolta di risorse sui tile</td></tr>
+        <tr><td><strong>Zeroed</strong></td><td>Giocatore che ha perso tutte le truppe ("azzerato")</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        In international chat almost only the English terms are used: learn them even if you play in another language — you need them to understand foreign enemies and allies.
+        <span class="box-title">Consiglio NRC</span>
+        In chat internazionale si usano quasi solo i termini inglesi: imparali anche se giochi in italiano, servono per capire gli avversari e gli alleati stranieri.
       </div>
-`,
+    `,
   es: `
       <h1>Glosario</h1>
       <div class="hazard"></div>

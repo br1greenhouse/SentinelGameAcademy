@@ -1,44 +1,44 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 09 Talent trees.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Talent trees</h1>
+  it: `
+      <h1>Alberi dei talenti</h1>
       <div class="hazard"></div>
-      <p class="lead">The three colour-coded branches, talent points, and how to pick a commander suited to a specific role.</p>
+      <p class="lead">I tre rami colore, i punti talento e come scegliere un comandante adatto a un ruolo specifico.</p>
 
-      <p>Each commander draws from <strong>3 of 15 total talent tree specialties</strong>, organized into three colour-coded branches:</p>
+      <p>Ogni comandante attinge da <strong>3 delle 15 specialità totali dell'albero dei talenti</strong>, organizzate in tre rami colorati:</p>
       <ul>
-        <li><strong>Red tree</strong> — which troop type the commander buffs: Infantry, Cavalry, Archer, or a generalist path (Leadership/Integration) that buffs all troop types.</li>
-        <li><strong>Yellow tree</strong> — the commander's excelling activity: Garrison, Conquering, Gathering, Peacekeeping, Support, or Versatility.</li>
-        <li><strong>Blue tree</strong> — combat execution focus, most often Attack, Defense, Mobility, Support, or Skill.</li>
+        <li><strong>Ramo rosso</strong> — quale tipo di truppa il comandante potenzia: Fanteria, Cavalleria, Arcieri, o un percorso generalista (Leadership/Integration) che potenzia tutti i tipi di truppa.</li>
+        <li><strong>Ramo giallo</strong> — l'attività in cui il comandante eccelle: Garrison, Conquering, Gathering, Peacekeeping, Support, o Versatility.</li>
+        <li><strong>Ramo blu</strong> — il focus esecutivo in combattimento, il più delle volte Attack, Defense, Mobility, Support, o Skill.</li>
       </ul>
 
-      <p><strong>Talent points:</strong> one is awarded every time a commander gains an XP level, plus bonus points at star levels 5 and 6, for a commonly cited maximum of <strong>74 points</strong> at level 60.</p>
+      <p><strong>Punti talento:</strong> se ne guadagna uno ogni volta che un comandante sale di livello XP, più punti bonus ai livelli stella 5 e 6, per un massimo comunemente citato di <strong>74 punti</strong> al livello 60.</p>
 
-      <h2>Groupings by yellow-tree specialty</h2>
-      <p>Useful for picking a commander for a specific job:</p>
+      <h2>Raggruppamenti per specialità del ramo giallo</h2>
+      <p>Utile per scegliere un comandante adatto a un compito specifico:</p>
       <ul>
-        <li><strong>Garrison</strong> (defense): Charles Martel, Constantine I, Eulji Mundeok, Hermann, Kusunoki Masashige, Pelagius, Richard I, Yi Seong-Gye.</li>
-        <li><strong>Conquering</strong> (rally/city attack): Baibars, Frederick I, Hannibal Barca, Julius Caesar, Mehmed II, Osman I, Saladin, Scipio Africanus.</li>
-        <li><strong>Peacekeeping</strong> (PvE/barbarians): Belisarius, Boudica, Cao Cao, Lohar, Minamoto no Yoshitsune.</li>
+        <li><strong>Garrison</strong> (difesa): Charles Martel, Constantine I, Eulji Mundeok, Hermann, Kusunoki Masashige, Pelagius, Richard I, Yi Seong-Gye.</li>
+        <li><strong>Conquering</strong> (rally/attacco città): Baibars, Frederick I, Hannibal Barca, Julius Caesar, Mehmed II, Osman I, Saladin, Scipio Africanus.</li>
+        <li><strong>Peacekeeping</strong> (PvE/barbari): Belisarius, Boudica, Cao Cao, Lohar, Minamoto no Yoshitsune.</li>
         <li><strong>Gathering</strong>: Centurion, Cleopatra VII, Constance, Gaius Marius.</li>
-        <li><strong>Skill</strong> (the largest group — skill damage/rage generation): Baibars, Boudica, Constance, El Cid, Frederick I, Gaius Marius, Hermann, Kusunoki Masashige, Mehmed II, Minamoto no Yoshitsune, Osman I, Pelagius, Sun Tzu, Yi Seong-Gye.</li>
+        <li><strong>Skill</strong> (il gruppo più ampio — danno da skill/generazione rage): Baibars, Boudica, Constance, El Cid, Frederick I, Gaius Marius, Hermann, Kusunoki Masashige, Mehmed II, Minamoto no Yoshitsune, Osman I, Pelagius, Sun Tzu, Yi Seong-Gye.</li>
       </ul>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        Reassigning talent points is possible via a Talent Reset item, but it's expensive and scales with points already spent. Don't invest talents into a commander before you're sure of its intended role.
+        <span class="box-title">Errore da evitare</span>
+        Riassegnare i punti talento è possibile tramite un oggetto Talent Reset, ma è costoso e scala con i punti già spesi. Non investire talenti su un comandante prima di essere sicuro del ruolo che avrà.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>The yellow tree defines the commander's "job": start there to understand what it's for.</li>
-        <li>74 points at level 60 isn't enough to fill all three branches: settle on a plan before investing.</li>
-        <li>A Talent Reset is expensive: plan carefully before assigning points, not after.</li>
+        <li>Il ramo giallo definisce il "lavoro" del comandante: parti da lì per capire a cosa serve.</li>
+        <li>74 punti al livello 60 non bastano per riempire tutti e tre i rami: concentrati su un piano preciso prima di investire.</li>
+        <li>Un Talent Reset è costoso: pianifica bene prima di assegnare i punti, non dopo.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Árboles de talentos</h1>
       <div class="hazard"></div>

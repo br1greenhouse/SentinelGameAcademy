@@ -1,36 +1,36 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 17 Major recurring events.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Major recurring events</h1>
+  it: `
+      <h1>Eventi ricorrenti</h1>
       <div class="hazard"></div>
-      <p class="lead">Mightiest Governor, Ark of Osiris, Sunset Canyon and the other core events on the calendar.</p>
+      <p class="lead">Mightiest Governor, Ark of Osiris, Sunset Canyon e gli altri eventi principali del calendario.</p>
 
       <ul>
-        <li><strong>Mightiest Governor</strong> — the single most important recurring event: 6 daily stages (Troop Training → Defeat Barbarians → Gather Resources → Increase Power → Eliminate Enemies → Final Sprint). Rewards legendary sculptures on a sliding scale from top finishers down to roughly the top 50. Rewards drop off a cliff outside the top 10, so it's usually better to save resources for a push you can realistically win rather than over-spending for a marginal placement.</li>
-        <li><strong>Ark of Osiris</strong> — a biweekly, 30-vs-30 alliance eSport-style battleground fought over Obelisks, Shrines, Outposts, Altars, and a central "Ark" delivery objective. Split into Golden (top-power alliances) and Silver (everyone else) battlefields; reaching 10,000 individual points is the milestone for maximum personal reward regardless of the team's overall result.</li>
-        <li><strong>Sunset Canyon</strong> — a weekly-reset individual PvP arena where all participants use equalized Tier 3 troops, so only commander level, skills, gear, and talents matter. Five free daily attempts, plus paid Challenge Tickets.</li>
-        <li><strong>Ceroli Crisis</strong> — see chapter 14.</li>
-        <li><strong>Anniversary Festival</strong> — an annual multi-event bundle (login streaks, personalized year-in-review recaps, returning-player rewards).</li>
-        <li>Smaller recurring gem/reward events include Strategic Reserve (monthly), Canyon Clash, and quick puzzle-style events like Sharp Eyes and Quick Hands — all worth light, regular participation even without a top placement.</li>
+        <li><strong>Mightiest Governor</strong> — il singolo evento ricorrente più importante: 6 fasi giornaliere (Addestramento Truppe → Sconfiggi Barbari → Raccogli Risorse → Aumenta Potenza → Elimina Nemici → Sprint Finale). Premia con sculture leggendarie su una scala scorrevole dai migliori piazzamenti fino a circa il top 50. Le ricompense crollano fuori dalla top 10, quindi di solito conviene risparmiare risorse per una spinta che puoi realisticamente vincere invece di spendere troppo per un piazzamento marginale.</li>
+        <li><strong>Ark of Osiris</strong> — un campo di battaglia in stile eSport 30 contro 30 tra alleanze, quindicinale, combattuto su Obelisk, Shrine, Outpost, Altar e un obiettivo centrale di consegna, l'"Ark". Diviso in campi di battaglia Golden (alleanze di top potenza) e Silver (tutti gli altri); raggiungere 10.000 punti individuali è il traguardo per la ricompensa personale massima indipendentemente dal risultato complessivo della squadra.</li>
+        <li><strong>Sunset Canyon</strong> — un'arena PvP individuale a reset settimanale dove tutti i partecipanti usano truppe Tier 3 equalizzate, quindi contano solo livello del comandante, skill, equipaggiamento e talenti. Cinque tentativi gratuiti al giorno, più Challenge Ticket a pagamento.</li>
+        <li><strong>Ceroli Crisis</strong> — vedi capitolo 14.</li>
+        <li><strong>Anniversary Festival</strong> — un pacchetto multi-evento annuale (serie di login, riepiloghi annuali personalizzati, ricompense per giocatori di ritorno).</li>
+        <li>Eventi ricorrenti minori con gemme/ricompense includono Strategic Reserve (mensile), Canyon Clash, e eventi puzzle veloci come Sharp Eyes e Quick Hands — tutti meritano una partecipazione leggera e regolare anche senza un piazzamento top.</li>
       </ul>
 
-      <p class="sentinel-hint">A daily Mightiest Governor stage that starts without you noticing is score lost forever: set up <strong>Sentinel</strong> on words like <code>event</code> or the event's name for a real alarm when it begins, even with your phone on silent. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Una fase giornaliera del Mightiest Governor che parte senza che tu te ne accorga è punteggio perso: imposta <strong>Sentinel</strong> su parole come <code>event</code> o il nome dell'evento per un allarme reale quando inizia, anche col telefono in silenzioso. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Focus</span>
-        Don't chase 1st place in ranked events — that tier belongs to heavy spenders. Aim for the top 50-100 bracket instead, which asks for far less effort but still pays out real gems and sculptures.
+        <span class="box-title">Per giocatori F2P</span>
+        Non rincorrere il 1° posto negli eventi a classifica — quella fascia appartiene ai grandi spender. Punta alla fascia top 50-100, che richiede molto meno sforzo ma paga comunque in gemme e sculture reali.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Mightiest Governor rewards drop off a cliff outside the top 10: weigh it carefully before pushing for the top.</li>
-        <li>Sunset Canyon levels the troops: only commander, skills and gear matter there.</li>
-        <li>Even small puzzle events are worth light regular participation: they add up over time.</li>
+        <li>Le ricompense del Mightiest Governor crollano fuori dalla top 10: valuta bene prima di spingere per il vertice.</li>
+        <li>Sunset Canyon livella le truppe: qui contano solo comandante, skill ed equip.</li>
+        <li>Anche gli eventi puzzle minori valgono una partecipazione leggera regolare: si sommano nel tempo.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Eventos recurrentes principales</h1>
       <div class="hazard"></div>

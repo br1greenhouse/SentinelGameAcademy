@@ -1,38 +1,38 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 13 State vs State (SvS) & King of Icefield.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>State vs State (SvS) & King of Icefield</h1>
+  it: `
+      <h1>SvS e King of Icefield</h1>
       <div class="hazard"></div>
 
-      <h2>State vs State ("State of Power")</h2>
-      <p>The biggest recurring PvP event in the game — a full cross-state war between two matched states, run roughly every 4 weeks (alternating in the calendar with King of Icefield), requiring Furnace 16+ and a State that's at least roughly 12 weeks old.</p>
-      <p><strong>Four phases:</strong> a <strong>Matchmaking Phase</strong> (~2 days) pairs two similarly-matched states; a multi-day <strong>Preparation Phase</strong> runs a series of themed daily stages (construction, hero/research development, beast-slaying, troop training) each with its own leaderboards and milestone rewards; a 12-hour <strong>Battle Phase</strong> opens cross-state PvP, centered on the <strong>Sunfire Castle Battle</strong> — holding the castle continuously for a set duration is an automatic win, otherwise the side with the longest cumulative hold wins; and a final <strong>Field Triage Phase</strong> allows recovery.</p>
-      <p>Winning the Preparation Phase grants a healing/capacity buff for the Battle Phase and shifts the Sunfire Castle Battle to be fought on the losing state's own territory (home-field advantage flips to the Prep-phase winner).</p>
-      <p><strong>Ministry system:</strong> rather than an automatic state-wide reward, winning SvS grants the winning alliance's leadership appointment rights over a temporary "ministry" of roles (President, Supreme President if both phases are swept, and several Ministers), each granting sizeable personal stat or economy buffs to the appointee, plus a small number of state-wide "Authority Skills" the ministry can trigger for everyone.</p>
+      <h2>State vs State ("Stato di Potere")</h2>
+      <p>Il più grande evento PvP ricorrente del gioco — una guerra completa tra Stati contrapposti, che gira circa ogni 4 settimane (alternandosi nel calendario con King of Icefield), richiede Fornace 16+ e uno Stato di almeno circa 12 settimane di età.</p>
+      <p><strong>Quattro fasi:</strong> una <strong>Fase di Matchmaking</strong> (~2 giorni) abbina due Stati di forza simile; una <strong>Fase di Preparazione</strong> multi-giorno fa girare una serie di fasi giornaliere a tema (costruzione, sviluppo eroi/ricerca, caccia alle bestie, addestramento truppe) ciascuna con proprie classifiche e ricompense per traguardo; una <strong>Fase di Battaglia</strong> di 12 ore apre il PvP tra Stati, centrata sulla <strong>Battaglia del Castello Sunfire</strong> — tenere il castello ininterrottamente per una durata prefissata è vittoria automatica, altrimenti vince il lato con la maggiore durata cumulativa di possesso; e una <strong>Fase di Triage sul Campo</strong> finale permette il recupero.</p>
+      <p>Vincere la Fase di Preparazione concede un bonus di cura/capacità per la Fase di Battaglia e sposta la Battaglia del Castello Sunfire sul territorio dello Stato perdente (il vantaggio del terreno di casa passa a chi ha vinto la Fase di Preparazione).</p>
+      <p><strong>Sistema dei Ministeri:</strong> invece di una ricompensa automatica a livello di Stato, vincere SvS concede alla leadership dell'alleanza vincitrice i diritti di nomina su un "ministero" temporaneo di ruoli (Presidente, Presidente Supremo se entrambe le fasi vengono vinte, e diversi Ministri), ciascuno con notevoli bonus statistici o economici personali per chi lo occupa, più un piccolo numero di "Abilità di Autorità" a livello di Stato che il ministero può attivare per tutti.</p>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Community guidance consistently treats SvS (and Alliance Showdown) as the events to stockpile Speedups, Fire Crystals and Mithril for, rather than spending them on day-to-day upgrades.
+        <span class="box-title">Priorità</span>
+        La linea guida della community tratta costantemente SvS (e l'Alliance Showdown) come gli eventi per cui accumulare Speed-up, Cristalli di Fuoco e Mithril, piuttosto che spenderli negli upgrade quotidiani.
       </div>
 
       <h2>King of Icefield (KOI)</h2>
-      <p>A 7-day cross-state event alternating with SvS in the same roughly-4-week calendar slot. Six states compete via daily themed tasks (construction, hero development, combat training and similar), earning a currency redeemable for tiered chests, with both personal and cross-state rankings tracked.</p>
+      <p>Un evento cross-Stato di 7 giorni che si alterna con SvS nello stesso slot di calendario di circa 4 settimane. Sei Stati competono tramite missioni giornaliere a tema (costruzione, sviluppo eroi, addestramento al combattimento e simili), guadagnando una valuta convertibile in forzieri a livelli, con classifiche sia personali sia cross-Stato tracciate.</p>
 
-      <h2>Frostfire Mine (solo PvP/gathering)</h2>
-      <p>A biweekly, 30-minute solo event (alternating with the alliance-scale Foundry Battle) where players mine a rare crafting resource from a three-ring map, with other players able to attack miners at any time — defeating enemy patrol guards yields large rewards, making it as much a PvP-skirmish event as a gathering one.</p>
+      <h2>Frostfire Mine (PvP/raccolta in solitaria)</h2>
+      <p>Un evento in solitaria bisettimanale di 30 minuti (alternato con il Foundry Battle di alleanza) dove i giocatori estraggono una risorsa rara di crafting da una mappa a tre anelli, con altri giocatori in grado di attaccare i minatori in qualsiasi momento — sconfiggere le guardie di pattuglia nemiche dà ricompense generose, rendendolo tanto un evento di scaramuccia PvP quanto uno di raccolta.</p>
 
-      <p class="sentinel-hint">The opening of the Battle Phase in SvS or the start of King of Icefield doesn't wait for you to be online: set up <strong>Sentinel</strong> on words like <code>svs</code>, <code>battle</code> or <code>state</code> so you know the moment it actually matters. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">L'apertura della Fase di Battaglia in SvS o l'inizio di King of Icefield non aspettano che tu sia online: imposta <strong>Sentinel</strong> su parole come <code>svs</code>, <code>battle</code> o <code>state</code> per sapere subito quando conta davvero. <a href="../../sentinel.html">Come impostarlo</a></p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't spend Speedups and Fire Crystals on your daily routine if SvS or Alliance Showdown are approaching: save them for those events.</li>
-        <li>In SvS, the Preparation Phase counts almost as much as the Battle: winning it gives home-field advantage and a healing buff for the final phase.</li>
-        <li>In Frostfire Mine, weigh the risk of being attacked while mining: sometimes it's worth mining a safer, less rich area instead.</li>
+        <li>Non spendere Speed-up e Cristalli di Fuoco nella routine quotidiana se SvS o Alliance Showdown sono vicini: conservali per quegli eventi.</li>
+        <li>In SvS, la Fase di Preparazione conta quasi quanto la Battaglia: vincerla dà vantaggio di terreno e bonus di cura per la fase finale.</li>
+        <li>In Frostfire Mine, valuta il rischio di essere attaccato mentre estrai: a volte conviene minare in una zona più sicura anche se meno ricca.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Estado contra Estado (SvS) y King of Icefield</h1>
       <div class="hazard"></div>

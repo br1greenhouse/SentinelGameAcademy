@@ -1,42 +1,42 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 17 Redeem Codes.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Redeem codes</h1>
+  it: `
+      <h1>Codici da riscattare</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Last War: Survival periodically releases <strong>gift/redeem codes</strong> granting Diamonds, Hero EXP, recruitment tickets, resource chests, speed-ups and Hero Shards.</p>
+      <p class="lead">Last War: Survival rilascia periodicamente <strong>codici regalo/riscatto</strong> che concedono Diamanti, EXP Eroe, biglietti di reclutamento, forzieri di risorse, boost di velocità e Shard Eroe.</p>
 
-      <h2>Where to find them</h2>
-      <p>Codes are typically announced around anniversaries, milestone events and developer livestreams via the game's official social media channels.</p>
+      <h2>Dove trovarli</h2>
+      <p>I codici sono tipicamente annunciati in occasione di anniversari, eventi importanti e livestream degli sviluppatori sui canali social ufficiali del gioco.</p>
 
       <div class="box box-err">
-        <span class="box-title">Watch the expiry</span>
-        Codes are <strong>time-limited</strong> and can expire within 24-48 hours of release, so timely redemption matters.
+        <span class="box-title">Attenzione alla scadenza</span>
+        I codici sono <strong>a tempo limitato</strong> e possono scadere entro 24-48 ore dal rilascio, quindi il riscatto tempestivo conta.
       </div>
 
-      <h2>Redemption process</h2>
+      <h2>Come riscattare un codice</h2>
       <ol>
-        <li>Copy your in-game UID (Avatar Frame → Settings → Copy ID).</li>
-        <li>Go to the official Last War Code Redemption Center (in-browser).</li>
-        <li>Log in, enter the code and submit.</li>
-        <li>Collect the reward from your in-game Mailbox.</li>
+        <li>Copia il tuo UID di gioco (Cornice Avatar → Impostazioni → Copia ID).</li>
+        <li>Vai al Centro Ufficiale di Riscatto Codici di Last War (nel browser).</li>
+        <li>Accedi, inserisci il codice e invia.</li>
+        <li>Ritira la ricompensa dalla tua Cassetta della Posta in gioco.</li>
       </ol>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Since codes rotate constantly, build a habit of checking community tracking sites (e.g., lastwarhandbook.com/codes) periodically rather than relying on a static list: codes published today may already be expired within a few days.
+        <span class="box-title">Consiglio Academy</span>
+        Poiché i codici cambiano continuamente, tieni un'abitudine di controllo periodico su siti di tracciamento community (es. lastwarhandbook.com/codes) invece di affidarti a una lista statica: i codici pubblicati oggi potrebbero già essere scaduti tra pochi giorni.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Redeem codes as soon as you find them: the validity window is short.</li>
-        <li>Always copy the correct UID before entering a code, to avoid redemption errors.</li>
-        <li>Check your Mailbox after redeeming: that's where the rewards arrive.</li>
+        <li>Riscatta i codici appena li trovi: la finestra di validità è breve.</li>
+        <li>Copia sempre l'UID corretto prima di inserire un codice, per evitare errori di riscatto.</li>
+        <li>Controlla la Cassetta della Posta dopo il riscatto: è lì che arrivano le ricompense.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Códigos de canje</h1>
       <div class="hazard"></div>

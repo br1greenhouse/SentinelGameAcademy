@@ -1,74 +1,74 @@
 /* Contenuto tradotto del capitolo — Clash of Clans / 03 Defenses & traps.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Defenses & traps</h1>
+  it: `
+      <h1>Difese e trappole</h1>
       <div class="hazard"></div>
-      <p class="lead">Defenses are the village's first shield: knowing what each one does helps you place them well and understand why a base holds — or falls — against a given attack type.</p>
+      <p class="lead">Le difese sono il primo scudo del villaggio: sapere cosa fa ognuna aiuta a piazzarle bene e a capire perché una base regge — o crolla — sotto un certo tipo di attacco.</p>
 
-      <h2>Core defenses</h2>
+      <h2>Difese principali</h2>
       <div class="table-wrap"><table>
-        <tr><th>Defense</th><th>Function</th></tr>
-        <tr><td>Cannon</td><td>Basic, ground-only, single-target.</td></tr>
-        <tr><td>Archer Tower</td><td>Ground + air, single-target, longer range than the Cannon.</td></tr>
-        <tr><td>Mortar</td><td>Long-range splash damage, ground only; can't hit anything too close or any air units.</td></tr>
-        <tr><td>Wizard Tower</td><td>Splash damage against ground and air at medium range.</td></tr>
-        <tr><td>Air Defense</td><td>High single-target damage, air-only.</td></tr>
-        <tr><td>Air Sweeper</td><td>Deals no damage; knocks air troops back in the direction it faces.</td></tr>
-        <tr><td>Hidden Tesla</td><td>Camouflaged until triggered; ground + air, single-target.</td></tr>
-        <tr><td>Bomb Tower</td><td>Ground-only splash damage; explodes for bonus area damage when destroyed.</td></tr>
-        <tr><td>X-Bow</td><td>Very long range, ground-only by default (also hits air if fueled with Elixir); can keep firing offline if fueled.</td></tr>
-        <tr><td>Inferno Tower</td><td>Single-target defense whose damage ramps up the longer it stays locked on one target — devastating against high-HP tanks.</td></tr>
-        <tr><td>Eagle Artillery</td><td>Unlocked at TH12; extremely long range and high damage, but dormant until roughly 200 housing spaces' worth of troops have been deployed.</td></tr>
-        <tr><td>Scattershot</td><td>Unlocked at TH13; splash damage against either ground or air per shot (not both at once), falling off further from impact.</td></tr>
-        <tr><td>Monolith</td><td>Unlocked at TH15; slow single-target defense adding bonus damage equal to a percentage of the target's max HP — built to punish high-HP flyers.</td></tr>
-        <tr><td>Spell Tower</td><td>Casts a supporting spell effect (Rage/Poison/Invisibility-style variants) over nearby defenses or troops.</td></tr>
-        <tr><td>Giga Tesla / Giga Inferno</td><td>The Town Hall's own built-in weapon, activating once the Town Hall itself is destroyed in battle.</td></tr>
-        <tr><td>Walls</td><td>Deal no damage; exist purely to obstruct and delay ground troop pathing.</td></tr>
+        <tr><th>Difesa</th><th>Funzione</th></tr>
+        <tr><td>Cannone</td><td>Base, solo terra, bersaglio singolo.</td></tr>
+        <tr><td>Torre dell'Arciere</td><td>Terra + aria, bersaglio singolo, gittata maggiore del Cannone.</td></tr>
+        <tr><td>Mortaio</td><td>Danno ad area a lungo raggio solo a terra; non colpisce troppo vicino a sé né bersagli aerei.</td></tr>
+        <tr><td>Torre dello Stregone</td><td>Danno ad area contro terra e aria a media gittata.</td></tr>
+        <tr><td>Difesa Aerea</td><td>Danno singolo alto, solo aria.</td></tr>
+        <tr><td>Spazzavento</td><td>Non fa danno; respinge le truppe aeree nella direzione verso cui è orientato.</td></tr>
+        <tr><td>Tesla Nascosta</td><td>Camuffata finché non scatta; terra + aria, bersaglio singolo.</td></tr>
+        <tr><td>Torre Bomba</td><td>Danno ad area solo a terra; esplode con danno bonus quando viene distrutta.</td></tr>
+        <tr><td>X-Bow</td><td>Gittata molto lunga, solo terra di base (colpisce anche l'aria se rifornita di Elixir); può sparare anche offline se rifornita.</td></tr>
+        <tr><td>Torre Inferno</td><td>Bersaglio singolo il cui danno cresce più resta bloccata sullo stesso obiettivo — devastante contro le truppe "tank" ad alta vita.</td></tr>
+        <tr><td>Artiglieria dell'Aquila</td><td>Sbloccata a TH12; gittata lunghissima e danno alto, ma resta inattiva finché non è stato schierato circa l'equivalente di 200 spazi alloggio di truppe.</td></tr>
+        <tr><td>Scattershot</td><td>Sbloccata a TH13; danno ad area contro terra o aria per colpo (non entrambe insieme), con danno che cala allontanandosi dal punto d'impatto.</td></tr>
+        <tr><td>Monolith</td><td>Sbloccata a TH15; difesa a bersaglio singolo lenta che aggiunge danno bonus pari a una percentuale della vita massima del bersaglio — pensata contro le truppe volanti ad alta vita.</td></tr>
+        <tr><td>Torre degli Incantesimi</td><td>Lancia un effetto di supporto (varianti simili a Furia/Veleno/Invisibilità) sulle difese o truppe vicine.</td></tr>
+        <tr><td>Giga Tesla / Giga Inferno</td><td>L'arma integrata del Municipio, si attiva quando il Municipio stesso viene distrutto in battaglia.</td></tr>
+        <tr><td>Mura</td><td>Non fanno danno; servono solo a ostacolare e rallentare il percorso delle truppe di terra.</td></tr>
       </table></div>
 
-      <h2>Merged defenses (Building Merging, TH16+)</h2>
-      <p>Starting at TH16, certain defenses can be <strong>merged</strong>: two identical maxed defenses combine into one stronger structure with new behavior.</p>
+      <h2>Difese fuse (Building Merging, TH16+)</h2>
+      <p>Da TH16, alcune difese possono essere <strong>fuse</strong>: due difese identiche al massimo livello si combinano in una struttura più forte con un comportamento nuovo.</p>
       <ul>
-        <li><strong>Ricochet Cannon</strong> (TH16) — merges two Cannons; shots ricochet from the first target to hit a second nearby enemy.</li>
-        <li><strong>Multi-Archer Tower</strong> (TH16) — merges two Archer Towers; can target up to three different enemies at once.</li>
-        <li><strong>Multi-Gear Tower</strong> (TH17) — merges a Cannon and an Archer Tower; switches between Long Range and Fast Attack modes.</li>
-        <li><strong>Super Wizard Tower</strong> (TH18) — merges two Wizard Towers; longer range and chain lightning across many more targets, at reduced damage per additional target.</li>
+        <li><strong>Ricochet Cannon</strong> (TH16) — fonde due Cannoni; i colpi rimbalzano dal primo bersaglio a un secondo nemico vicino.</li>
+        <li><strong>Multi-Archer Tower</strong> (TH16) — fonde due Torri dell'Arciere; può colpire fino a tre nemici diversi contemporaneamente.</li>
+        <li><strong>Multi-Gear Tower</strong> (TH17) — fonde un Cannone e una Torre dell'Arciere; alterna modalità Lungo Raggio e Attacco Rapido.</li>
+        <li><strong>Super Wizard Tower</strong> (TH18) — fonde due Torri dello Stregone; gittata maggiore e fulmine a catena su molti più bersagli, con danno ridotto per ogni bersaglio aggiuntivo.</li>
       </ul>
 
-      <h2>TH18's signature defense: Guardians</h2>
-      <p>TH18's headline addition is the <strong>Guardian</strong>, a troop-like defense that stands on top of the Town Hall and jumps down to engage once an enemy enters range. Only one variant is active at a time, switchable via a Town Hall toggle:</p>
+      <h2>Difesa esclusiva TH18: i Guardian</h2>
+      <p>La novità di punta di TH18 è il <strong>Guardian</strong>, una difesa simile a una truppa che sta sopra il Municipio e scende in campo quando un nemico entra nel raggio. Una sola variante è attiva alla volta, cambiabile con un pulsante sul Municipio:</p>
       <ul>
-        <li><strong>Longshot</strong> — ranged, hits ground and air, splash damage.</li>
-        <li><strong>Smasher</strong> — melee, hits ground and air, splash damage.</li>
+        <li><strong>Longshot</strong> — a distanza, colpisce terra e aria, danno ad area.</li>
+        <li><strong>Smasher</strong> — corpo a corpo, colpisce terra e aria, danno ad area.</li>
       </ul>
-      <p>Guardians are leveled up by Builders like a normal defense, not like a Hero.</p>
+      <p>I Guardian vengono potenziati dai Costruttori come una difesa normale, non come un eroe.</p>
 
-      <h2>Traps</h2>
+      <h2>Trappole</h2>
       <div class="table-wrap"><table>
-        <tr><th>Trap</th><th>Function</th></tr>
-        <tr><td>Bomb</td><td>Hidden, ground-only, moderate area damage.</td></tr>
-        <tr><td>Spring Trap</td><td>Launches ground troops into the air and away, removing them from the fight.</td></tr>
-        <tr><td>Air Bomb</td><td>Same idea as the Bomb, but triggers on and targets air troops.</td></tr>
-        <tr><td>Giant Bomb</td><td>Larger footprint and bigger blast radius than the standard Bomb.</td></tr>
-        <tr><td>Seeking Air Mine</td><td>Very high single-target damage against one air unit.</td></tr>
-        <tr><td>Skeleton Trap</td><td>Spawns friendly Skeletons on trigger to distract or delay attackers.</td></tr>
-        <tr><td>Tornado Trap</td><td>Forces troops caught in its radius to move in a circle instead of advancing.</td></tr>
+        <tr><th>Trappola</th><th>Funzione</th></tr>
+        <tr><td>Bomba</td><td>Nascosta, solo terra, danno ad area moderato.</td></tr>
+        <tr><td>Trappola a Molla</td><td>Lancia in aria e lontano le truppe di terra, rimuovendole dal combattimento.</td></tr>
+        <tr><td>Bomba Aerea</td><td>Come la Bomba, ma scatta e colpisce le truppe aeree.</td></tr>
+        <tr><td>Bomba Gigante</td><td>Area più grande e raggio di esplosione maggiore della Bomba normale.</td></tr>
+        <tr><td>Mina Aerea Cercante</td><td>Danno singolo altissimo contro un'unità aerea.</td></tr>
+        <tr><td>Trappola Scheletro</td><td>Genera Scheletri amici allo scatto, per distrarre o rallentare gli attaccanti.</td></tr>
+        <tr><td>Trappola Tornado</td><td>Costringe le truppe nel suo raggio a muoversi in cerchio invece di avanzare.</td></tr>
       </table></div>
-      <p>Traps stay hidden until triggered, then automatically re-arm for free, and are always active during wars and friendly battles.</p>
+      <p>Le trappole restano nascoste finché non scattano, poi si riarmano automaticamente e gratis, e sono sempre attive durante guerre e battaglie amichevoli.</p>
 
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
-        New players often cluster all their traps around the Town Hall. Spreading them across likely entry points and compartment gaps punishes attackers earlier, while they still have their strongest troops in play.
+        <span class="box-title">Errore da evitare</span>
+        I nuovi giocatori spesso mettono tutte le trappole vicino al Municipio. Distribuirle sui punti di ingresso probabili e sui varchi tra i compartimenti punisce l'attaccante prima, quando ha ancora le truppe migliori in campo.
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Review your trap placement every time you upgrade a major defense: a layout that worked at TH12 can have obvious gaps at TH15, once attackers bring stronger heroes and equipment.
+        <span class="box-title">Consiglio Academy</span>
+        Rivedi il piazzamento delle trappole ogni volta che aggiorni una difesa importante: un layout che funzionava a TH12 può avere buchi evidenti a TH15, quando gli attaccanti hanno eroi ed equipaggiamento più forti.
       </div>
-`,
+    `,
   es: `
       <h1>Defensas y trampas</h1>
       <div class="hazard"></div>

@@ -1,69 +1,69 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 14 F2P strategy. */
 var PAGE_I18N = {
-  en: `
-      <h1>F2P strategy</h1>
+  it: `
+      <h1>Strategia F2P</h1>
       <div class="hazard"></div>
-      <p class="lead">Can you play well without spending? Yes, but it takes discipline: F2P wins with time, consistency and wasting nothing.</p>
+      <p class="lead">Si può giocare bene senza spendere? Sì, ma serve disciplina: il F2P vince con il tempo, la costanza e il non sprecare niente.</p>
 
-      <h2>How to grow without spending</h2>
+      <h2>Come crescere senza spendere</h2>
       <ul>
-        <li><strong>Consistency &gt; intensity</strong>: 20 minutes every day beat 3 hours once a week.</li>
-        <li>Three queues always running, stamina always spent, donations and helps every day.</li>
-        <li>Every important action should be done <strong>on the event day that rewards it</strong>.</li>
-        <li>Stay in an active alliance: helps, shop and protection are worth as much as a small spender.</li>
+        <li><strong>Costanza &gt; intensità</strong>: 20 minuti tutti i giorni battono 3 ore una volta a settimana.</li>
+        <li>Tre code sempre attive, stamina sempre spesa, donazioni e aiuti ogni giorno.</li>
+        <li>Ogni azione importante va fatta <strong>nel giorno evento che la premia</strong>.</li>
+        <li>Stai in un'alleanza attiva: aiuti, negozio e protezione valgono quanto un piccolo spender.</li>
       </ul>
 
-      <h2>Absolute priorities</h2>
+      <h2>Priorità assolute</h2>
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
+        <span class="box-title">Priorità</span>
         <ol>
-          <li><strong>Development</strong> research (speed) and troop-tier unlocks.</li>
-          <li>Main Hall and Academy before everything.</li>
-          <li>A concentrated officer set (see <a href="08-ufficiali.html">Officers</a>).</li>
-          <li>Daily VIP and commander medals.</li>
-          <li>Cumulative rewards from every event.</li>
+          <li>Ricerche di <strong>Development</strong> (velocità) e sblocco tier truppe.</li>
+          <li>Main Hall e Academy davanti a tutto.</li>
+          <li>Un set di ufficiali concentrato (vedi <a href="08-ufficiali.html">Ufficiali</a>).</li>
+          <li>VIP giornaliero e medaglie comandante.</li>
+          <li>Premi cumulativi di ogni evento.</li>
         </ol>
       </div>
 
-      <h2>What not to waste</h2>
+      <h2>Cosa non sprecare</h2>
       <ul>
-        <li><strong>Gold/diamonds</strong>: only for an extra builder, VIP and a few high-value things. Never to rush at random.</li>
-        <li><strong>Speed-ups</strong>: only on the right event days.</li>
-        <li><strong>Talent resets, teleports, bubbles</strong>: they're your insurance, always keep some in reserve.</li>
-        <li><strong>Materials and shards</strong>: never open/spend them outside the events that reward them.</li>
+        <li><strong>Oro/diamanti</strong>: solo per costruttore extra, VIP e poche cose ad alto rendimento. Mai per accelerare a caso.</li>
+        <li><strong>Speed-up</strong>: solo nei giorni evento giusti.</li>
+        <li><strong>Reset talenti, teletrasporti, bubble</strong>: sono la tua assicurazione, tienine sempre di scorta.</li>
+        <li><strong>Materiali e frammenti</strong>: mai aprirli/spenderli fuori dagli eventi che li premiano.</li>
       </ul>
 
-      <h2>When to use speed-ups</h2>
-      <p>Simple rule: use a speed-up when it produces <strong>two effects at once</strong> (progress + event points) or in a war emergency (healing the hospital, completing troops before a fight). In every other case: inventory.</p>
+      <h2>Quando usare gli speed-up</h2>
+      <p>Regola semplice: uno speed-up si usa quando produce <strong>due effetti insieme</strong> (progresso + punti evento) oppure in emergenza di guerra (curare l'ospedale, completare truppe prima di uno scontro). In tutti gli altri casi: inventario.</p>
 
-      <h2>How to contribute to the alliance as F2P</h2>
+      <h2>Come contribuire all'alleanza da F2P</h2>
       <ul>
-        <li>Presence: PvE rallies, coordinated defenses, Zombie Uprise, Bounty.</li>
-        <li>Troops in rallies: even an F2P with good long-range troops fills the big players' rallies.</li>
-        <li>Information: reporting enemies, scouts and suspicious movements is worth as much as troops.</li>
+        <li>Presenza: rally PvE, difese coordinate, Zombie Uprise, Bounty.</li>
+        <li>Truppe nei rally: anche un F2P con buone truppe long range riempie i rally dei grossi.</li>
+        <li>Informazioni: segnalare nemici, scout, movimenti sospetti vale quanto le truppe.</li>
       </ul>
 
-      <h2>How to avoid becoming a target</h2>
+      <h2>Come evitare di diventare un bersaglio</h2>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
+        <span class="box-title">Errore da evitare</span>
         <ul>
-          <li>Sleeping outside a bubble with the hospital full of troops and the Depot overflowing.</li>
-          <li>Gathering outside your territory during KEs and wars.</li>
-          <li>Provoking spenders in world chat: talk costs troops.</li>
+          <li>Dormire fuori bubble con l'ospedale pieno di truppe e il Depot che trabocca.</li>
+          <li>Raccogliere fuori dal territorio durante KE e guerre.</li>
+          <li>Provocare spender in chat mondo: la lingua costa truppe.</li>
         </ul>
       </div>
       <ul>
-        <li>Bubble always up in hot periods; if it expires at night, schedule it.</li>
-        <li>Keep little resource "in the open": spend first, protect the rest.</li>
-        <li>If someone way too big targets you: bubble, warn the R4s and don't answer the provocations.</li>
+        <li>Bubble sempre attiva nei periodi caldi; se scade di notte, programmala.</li>
+        <li>Tieni poche risorse "in chiaro": spendi prima, proteggi il resto.</li>
+        <li>Se vieni preso di mira da qualcuno di troppo grosso: bubble, avvisa gli R4 e non rispondere alle provocazioni.</li>
       </ul>
-      <p class="sentinel-hint">A shield that expires in the dead of night is the classic way to wake up wiped out. If you can't schedule one long enough, <strong>Sentinel</strong> can warn you in time: a card on the <em>shield expiring</em> notification — words like <code>shield</code> or <code>protection</code> — and you re-up it before someone takes advantage. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Lo scudo che scade nel cuore della notte è il modo classico di svegliarsi bruciati. Se non riesci a programmarne uno abbastanza lungo, <strong>Sentinel</strong> può avvisarti in tempo: una scheda sulla notifica di <em>scudo in scadenza</em> — parole come <code>shield</code> o <code>protection</code> — e lo riattivi prima che qualcuno ne approfitti. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        A disciplined F2P after a few months is worth more than a lazy spender. Your capital is time: protect it like you protect your troops.
+        <span class="box-title">Consiglio NRC</span>
+        Un F2P disciplinato dopo qualche mese vale più di uno spender svogliato. Il tuo capitale è il tempo: proteggilo come proteggi le truppe.
       </div>
-`,
+    `,
   es: `
       <h1>Estrategia F2P</h1>
       <div class="hazard"></div>

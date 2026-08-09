@@ -1,69 +1,69 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 09 Kingdom vs Kingdom (KvK).
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>Kingdom vs Kingdom (KvK)</h1>
       <div class="hazard"></div>
-      <p class="lead">Kingdom Clash: how it works, how points are scored, and what happens to the losing Kingdom afterward.</p>
+      <p class="lead">Kingdom Clash: come funziona, come si guadagnano punti e cosa succede al Regno sconfitto dopo la battaglia.</p>
 
-      <h2>The basics</h2>
-      <p>Officially called <strong>Kingdom Clash</strong>, commonly shortened to <strong>KvK</strong> — a large-scale event where 2-4 Kingdoms compete directly.</p>
+      <h2>Le basi</h2>
+      <p>Chiamato ufficialmente <strong>Kingdom Clash</strong>, abbreviato comunemente in <strong>KvK</strong> — un evento su larga scala in cui 2-4 Regni si scontrano direttamente.</p>
       <ul>
-        <li><strong>Duration:</strong> roughly a 24-hour event window.</li>
-        <li><strong>Eligibility:</strong> only Kingdoms older than 90 days; unavailable in newly-protected Kingdoms.</li>
-        <li><strong>Historical scheduling pattern:</strong> roughly every third week, just before Guild Fest begins (always confirm the current cadence in-game before relying on a fixed schedule).</li>
-        <li>Players use a <strong>Relocator</strong> or <strong>Random Relocator</strong> to teleport into a rival Kingdom for a set Battle Period, then are automatically returned home afterward at a random location.</li>
+        <li><strong>Durata:</strong> circa una finestra di 24 ore.</li>
+        <li><strong>Eleggibilità:</strong> solo Regni più vecchi di 90 giorni; non disponibile nei Regni ancora sotto protezione da apertura recente.</li>
+        <li><strong>Pattern storico:</strong> circa ogni tre settimane, poco prima dell'inizio del Guild Fest (conferma sempre la cadenza attuale in gioco prima di fare affidamento su un calendario fisso).</li>
+        <li>I giocatori usano un <strong>Relocator</strong> o un <strong>Random Relocator</strong> per teleportarsi in un Regno rivale per un periodo di battaglia stabilito, per poi essere riportati automaticamente a casa in una posizione casuale al termine.</li>
       </ul>
 
-      <h2>How points are scored</h2>
+      <h2>Come si guadagnano i punti</h2>
       <div class="table-wrap"><table>
-        <tr><th>Method</th><th>Example values</th></tr>
-        <tr><td><strong>Occupy Wonders</strong></td><td>Command a Base (1 min) = 100,000 pts · Reinforce a Base (1 min) = 50,000 · Command a Fort (1 min) = 20,000 · Reinforce a Fort = 10,000</td></tr>
-        <tr><td><strong>Kill enemy soldiers</strong></td><td>T1 = 1 pt · T2 = 2 · T3 = 4 · T4 = 12</td></tr>
-        <tr><td><strong>Destroy enemy traps</strong></td><td>T1 = 1 pt · T2 = 2 · T3 = 4 · T4 = 12</td></tr>
-        <tr><td><strong>Hunt monsters in rival Kingdom</strong></td><td>Lv1 kill = 1,000 pts (hit = 300) up to Lv5 kill = 300,000 pts (hit = 3,600)</td></tr>
-        <tr><td><strong>Gather resources in rival Kingdom (per 1,000 units)</strong></td><td>Food = 120 · Stone = 180 · Timber = 180 · Ore = 240 · Gold = 330</td></tr>
+        <tr><th>Metodo</th><th>Valori di esempio</th></tr>
+        <tr><td><strong>Occupare Wonder</strong></td><td>Comandare una Base (1 min) = 100.000 pt · Rinforzare una Base (1 min) = 50.000 · Comandare un Forte (1 min) = 20.000 · Rinforzare un Forte = 10.000</td></tr>
+        <tr><td><strong>Uccidere soldati nemici</strong></td><td>T1 = 1 pt · T2 = 2 · T3 = 4 · T4 = 12</td></tr>
+        <tr><td><strong>Distruggere trappole nemiche</strong></td><td>T1 = 1 pt · T2 = 2 · T3 = 4 · T4 = 12</td></tr>
+        <tr><td><strong>Cacciare mostri nel Regno rivale</strong></td><td>Uccisione Lv1 = 1.000 pt (colpo = 300) fino a Uccisione Lv5 = 300.000 pt (colpo = 3.600)</td></tr>
+        <tr><td><strong>Raccogliere risorse nel Regno rivale (ogni 1.000 unità)</strong></td><td>Cibo = 120 · Pietra = 180 · Legname = 180 · Minerale = 240 · Oro = 330</td></tr>
       </table></div>
-      <p>If 3-4 Kingdoms compete, a rotating "featured" rival Kingdom offers double points for Wonder occupation, kills and trap destruction.</p>
+      <p>Se competono 3-4 Regni, un Regno rivale "in evidenza" a rotazione offre punti doppi per occupazione dei Wonder, uccisioni e distruzione di trappole.</p>
 
-      <h2>Score thresholds (Solo War chests, scale by Castle level)</h2>
+      <h2>Soglie punteggio (forzieri Solo War, scalano per livello Castello)</h2>
       <div class="table-wrap"><table>
-        <tr><th>Castle level</th><th>2-3 Kingdom format</th><th>4 Kingdom format</th></tr>
-        <tr><td>25</td><td>1,800,000 pts</td><td>2,700,000 pts</td></tr>
-        <tr><td>22-24</td><td>864,000 pts</td><td>—</td></tr>
-        <tr><td>18-21</td><td>270,000 pts</td><td>—</td></tr>
-        <tr><td>13-17</td><td>180,000 pts</td><td>—</td></tr>
-        <tr><td>8-12</td><td>90,000 pts</td><td>—</td></tr>
+        <tr><th>Livello Castello</th><th>Formato 2-3 Regni</th><th>Formato 4 Regni</th></tr>
+        <tr><td>25</td><td>1.800.000 pt</td><td>2.700.000 pt</td></tr>
+        <tr><td>22-24</td><td>864.000 pt</td><td>—</td></tr>
+        <tr><td>18-21</td><td>270.000 pt</td><td>—</td></tr>
+        <tr><td>13-17</td><td>180.000 pt</td><td>—</td></tr>
+        <tr><td>8-12</td><td>90.000 pt</td><td>—</td></tr>
       </table></div>
-      <p>Top-tier rewards (Castle 25 phase) include up to 6,000 Gems plus large resource/speed-up bundles. Guild-wide cumulative thresholds (3.15M / 8.4M / 21M points) also unlock Uncommon/Rare/Epic Guild War Chests shared across the guild.</p>
+      <p>Le ricompense di fascia alta (fase Castello 25) includono fino a 6.000 Gemme più grandi bundle di risorse e speed-up. Le soglie cumulative di gilda (3,15M / 8,4M / 21M punti) sbloccano anche Guild War Chest Non Comuni/Rari/Epici condivisi da tutta la gilda.</p>
 
-      <h2>After KvK</h2>
+      <h2>Dopo il KvK</h2>
       <ul>
-        <li><strong>Gem Lodes</strong> spawn in the defeated Kingdom(s) the day after, gatherable like normal tiles — starting at Level 1, scaling up to Level 5, spawning roughly every 6 hours.</li>
-        <li>Wonders leave Protection Phase entirely during KvK; whichever guild holds one when it ends has its leader become the new owner, and the Wonder re-enters Protection Phase for 5-6 days.</li>
+        <li><strong>Gem Lode:</strong> compaiono nel Regno sconfitto il giorno dopo, raccoglibili come le tile normali — partono dal livello 1, scalano fino al livello 5, e ricompaiono circa ogni 6 ore.</li>
+        <li>I Wonder escono completamente dalla Fase di Protezione durante il KvK; chiunque tenga una gilda al comando quando finisce l'evento ne diventa il nuovo proprietario tramite il suo leader, e il Wonder rientra in Fase di Protezione per 5-6 giorni.</li>
       </ul>
 
-      <p class="sentinel-hint">A shield about to expire right during KvK is one of the riskiest moments in the game — <strong>Sentinel</strong> can warn you ahead of time so you're never caught exposed: set a keyword like <code>shield</code>. <a href="../../sentinel.html">How to set it up</a></p>
+      <p class="sentinel-hint">Uno scudo che sta per scadere proprio durante il KvK è uno dei momenti più rischiosi del gioco — <strong>Sentinel</strong> può avvisarti in anticipo così non ti trovi scoperto: imposta parole come <code>shield</code>. <a href="../../sentinel.html">Come impostarlo</a></p>
 
       <div class="box box-adv">
-        <span class="box-title">For advanced players</span>
-        Gather in small batches (roughly 350K resources at a time) during KvK to limit losses if you're hit while out gathering on enemy territory.
+        <span class="box-title">Per giocatori avanzati</span>
+        Raccogli a piccoli lotti (circa 350K risorse alla volta) durante il KvK per limitare le perdite se vieni colpito mentre sei fuori a raccogliere in territorio nemico.
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Only send as many gatherers/attackers into a rival Kingdom as your Infirmary can safely absorb if things go wrong.
+        <span class="box-title">Consiglio Academy</span>
+        Manda in un Regno rivale solo tanti raccoglitori/attaccanti quanti la tua Infermeria può assorbire in sicurezza se le cose vanno male.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Always double-check the current KvK cadence on your server: intervals can vary.</li>
-        <li>Only target high-level monsters in the rival Kingdom if you have a proper lineup: the points are high, but so is the risk.</li>
-        <li>Coordinate Wonder occupation with your guild: it's worth far more than scattered individual points.</li>
+        <li>Verifica sempre la cadenza attuale del KvK sul tuo server: gli intervalli possono variare.</li>
+        <li>Punta sui mostri di livello alto nel Regno rivale solo se hai una formazione adeguata: i punti sono alti, ma anche il rischio.</li>
+        <li>Coordina con la gilda l'occupazione dei Wonder: vale molto più dei punti individuali sparsi.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Kingdom vs Kingdom (KvK)</h1>
       <div class="hazard"></div>

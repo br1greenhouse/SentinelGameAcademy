@@ -17,13 +17,11 @@ makes sure <script src=".../data/seo.js"> is included in <body>.
 
 Source of truth (never hand-edit the generated blocks, edit these
 instead and re-run this script):
-  - data/games.js  -> chapters[].title/.desc/.en.{title,desc}  (chapter pages)
+  - data/games.js  -> chapters[].title/.desc (English, base fields) /
+                       .it.{title,desc}  (chapter pages)
   - data/seo.js    -> SEO.home / SEO.sentinel / SEO.games[id]  (hub pages)
 
 Also (re)generates sitemap.xml and robots.txt from the same page list.
-
-Never touches games/*/en.html or the root en.html (noindex redirect
-stubs) - those are hand-written and out of scope for this script.
 
 Idempotent: safe to re-run any time data/games.js or data/seo.js
 changes (new game, new chapter, updated copy). Re-running with no
@@ -197,10 +195,9 @@ def hub_block_lines(self_url, entry, og_locale_map):
 
 
 def chapter_block_lines(self_url, chapter, game_name):
-    en = chapter["en"]
-    title = "%s – Guide for %s · Sentinel Game Academy" % (en["title"], game_name)
+    title = "%s – Guide for %s · Sentinel Game Academy" % (chapter["title"], game_name)
     lines = [
-        '<meta name="description" content="%s">' % esc(en["desc"]),
+        '<meta name="description" content="%s">' % esc(chapter["desc"]),
         "<title>%s</title>" % esc(title),
     ]
     lines += hreflang_lines(self_url)

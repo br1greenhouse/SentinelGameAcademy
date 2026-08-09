@@ -1,77 +1,77 @@
 /* Contenuto tradotto del capitolo — Age of Origins / 01 First steps.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le
    altre lingue: la chiave è il codice lingua, il valore è l'HTML
-   che sostituisce il corpo di <article>. Lingue mancanti → EN → IT.
+   che sostituisce il corpo di <article>. Se manca la lingua richiesta resta visibile l'inglese.
    Per tradurre in una nuova lingua, aggiungi una voce (es. es: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>First steps</h1>
+  it: `
+      <h1>Primi passi</h1>
       <div class="hazard"></div>
 
-      <h2>What Age of Origins is</h2>
-      <p><strong>Age of Origins</strong> is a mobile strategy game set in a world overrun by zombies. You build a city, train troops, level up a commander and team up with an alliance to control territory and win events.</p>
-      <p>It's a <strong>slow, long-term game</strong>: you win with consistency, not by rushing.</p>
+      <h2>Cos'è Age of Origins</h2>
+      <p><strong>Age of Origins</strong> è un gioco strategico per mobile ambientato in un mondo invaso dagli zombie. Costruisci una città, addestri truppe, potenzi un comandante e collabori con un'alleanza per controllare il territorio e vincere gli eventi.</p>
+      <p>È un gioco <strong>lento e a lungo termine</strong>: si vince con la costanza, non con la fretta.</p>
 
-      <h2>The goal of the game</h2>
+      <h2>Obiettivo del gioco</h2>
       <ul>
-        <li><strong>Short term:</strong> grow your city, unlock better troops, survive attacks.</li>
-        <li><strong>Mid term:</strong> contribute to the alliance, join events, raise your power (BP).</li>
-        <li><strong>Long term:</strong> cross-server wars, control of the central map zones, dominance in cross-server events.</li>
+        <li><strong>Breve termine:</strong> far crescere la città, sbloccare truppe migliori, sopravvivere agli attacchi.</li>
+        <li><strong>Medio termine:</strong> contribuire all'alleanza, partecipare agli eventi, salire di potenza (BP).</li>
+        <li><strong>Lungo termine:</strong> guerre tra server, controllo delle zone centrali della mappa, dominio negli eventi cross-server.</li>
       </ul>
 
-      <h2>The four pillars: city, commander, alliance, world</h2>
+      <h2>I quattro pilastri: città, comandante, alleanza, mondo</h2>
       <div class="table-wrap"><table>
-        <tr><th>Pillar</th><th>What it is</th><th>Why it matters</th></tr>
-        <tr><td>City</td><td>Your base with its buildings</td><td>Decides what you can produce, research and train</td></tr>
-        <tr><td>Commander</td><td>Your character (talents, skills, gear)</td><td>Huge bonuses to troops, gathering and building</td></tr>
-        <tr><td>Alliance</td><td>Your group of players</td><td>Protection, helps, technologies, group events</td></tr>
-        <tr><td>World</td><td>The server's shared map</td><td>Resources, monsters, tiles, other players' cities</td></tr>
+        <tr><th>Pilastro</th><th>Cosa è</th><th>Perché conta</th></tr>
+        <tr><td>Città</td><td>La tua base con gli edifici</td><td>Determina cosa puoi produrre, ricercare e addestrare</td></tr>
+        <tr><td>Comandante</td><td>Il tuo personaggio (talenti, skill, equip)</td><td>Bonus enormi a truppe, raccolta e costruzione</td></tr>
+        <tr><td>Alleanza</td><td>Il tuo gruppo di giocatori</td><td>Protezione, aiuti, tecnologie, eventi di gruppo</td></tr>
+        <tr><td>Mondo</td><td>La mappa condivisa del server</td><td>Risorse, mostri, tile, città degli altri giocatori</td></tr>
       </table></div>
 
-      <h2>Mistakes to avoid in the early days</h2>
+      <h2>Errori da evitare nei primi giorni</h2>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
+        <span class="box-title">Errore da evitare</span>
         <ul>
-          <li><strong>Staying without a shield (bubble)</strong> with troops and resources in the city: you're a free target.</li>
-          <li><strong>Wasting speed-ups</strong> on short builds: use them only on long timers or during the right events.</li>
-          <li><strong>Opening gear chests and materials at random</strong>: many items are worth points in events, save them.</li>
-          <li><strong>Mass-training low-tier troops</strong> when you're about to unlock the next tier.</li>
-          <li><strong>Attacking players at random</strong>: alliance retaliation is real and it hurts.</li>
-          <li><strong>Not joining an alliance right away</strong>: solo, you grow at half the speed.</li>
+          <li><strong>Restare senza scudo (bubble)</strong> con truppe e risorse in città: sei un bersaglio gratuito.</li>
+          <li><strong>Sprecare speed-up</strong> su costruzioni brevi: si usano solo su tempi lunghi o durante gli eventi giusti.</li>
+          <li><strong>Aprire le casse di equipaggiamento e i materiali a caso</strong>: molti oggetti valgono punti negli eventi, conservali.</li>
+          <li><strong>Addestrare truppe di tier basso in massa</strong> quando stai per sbloccare il tier successivo.</li>
+          <li><strong>Attaccare giocatori a caso</strong>: le rappresaglie di alleanza esistono e fanno male.</li>
+          <li><strong>Non entrare subito in un'alleanza</strong>: da soli si cresce alla metà della velocità.</li>
         </ul>
       </div>
 
-      <h2>Basic daily routine</h2>
-      <p>Just 15–30 minutes a day, done well. In order:</p>
+      <h2>Routine giornaliera base</h2>
+      <p>Bastano 15-30 minuti al giorno fatti bene. In ordine:</p>
       <ol>
-        <li>Collect resources and start <strong>building + research + training</strong>: the three queues should never sit idle.</li>
-        <li>Send squads to <strong>gather on resource tiles</strong> (before bed: long gathers).</li>
-        <li>Do your <strong>alliance donations</strong> and tap the <strong>helps</strong> for your teammates.</li>
-        <li>Kill your <strong>daily zombies</strong> for stamina/events and join the alliance rallies.</li>
-        <li>Finish the <strong>daily missions</strong> and claim login and event rewards.</li>
-        <li>Check the alliance chat: rallies, SOS, war alerts.</li>
+        <li>Riscuoti risorse e avvia <strong>costruzione + ricerca + addestramento</strong>: le tre code non devono mai stare ferme.</li>
+        <li>Manda le squadre a <strong>raccogliere sui tile</strong> di risorse (prima di andare a dormire: raccolte lunghe).</li>
+        <li>Fai le <strong>donazioni di alleanza</strong> e clicca gli <strong>aiuti</strong> ai compagni.</li>
+        <li>Uccidi i tuoi <strong>zombie giornalieri</strong> per stamina/eventi e partecipa ai rally dell'alleanza.</li>
+        <li>Completa le <strong>missioni giornaliere</strong> e ritira le ricompense di login ed eventi.</li>
+        <li>Controlla la chat di alleanza: rally, SOS, avvisi guerra.</li>
       </ol>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        In the first 7 days: follow the campaign missions, keep the three queues always running, join an active alliance, and never leave your shield without a reason.
+        <span class="box-title">Priorità</span>
+        Nei primi 7 giorni: segui le missioni della campagna, tieni sempre attive le tre code, entra in un'alleanza attiva e non uscire mai dallo scudo senza motivo.
       </div>
 
       <div class="box box-f2p">
-        <span class="box-title">For F2P players</span>
-        Don't burn gold (diamonds) on speed-ups. F2P gold is for: an extra builder, VIP and a few stamina refills during the right events. See the <a href="14-strategia-f2p.html">F2P strategy</a> chapter.
+        <span class="box-title">Per giocatori F2P</span>
+        Non bruciare oro (diamanti) in accelerazioni. L'oro F2P serve per: costruttore extra, VIP e poche ricariche di stamina negli eventi giusti. Vedi il capitolo <a href="14-strategia-f2p.html">Strategia F2P</a>.
       </div>
 
       <div class="box box-sentinel">
-        <span class="box-title">// Why Sentinel here</span>
-        The most painful losses happen at night, while you sleep. Set up <strong>Sentinel</strong> to watch Age of Origins notifications for words like <code>attack</code>, <code>rally</code> or <code>your city</code>: it turns them into a real alarm that bypasses silent mode. See <a href="../../sentinel.html">how to set it up</a>.
+        <span class="box-title">// Perché Sentinel qui</span>
+        Le perdite più dolorose arrivano di notte, mentre dormi. Imposta <strong>Sentinel</strong> perché sorvegli le notifiche di Age of Origins con parole come <code>attack</code>, <code>rally</code> o <code>your city</code>: le trasforma in un allarme reale che bypassa il silenzioso. Vedi <a href="../../sentinel.html">come impostarlo</a>.
       </div>
 
       <div class="box box-nrc">
-        <span class="box-title">NRC tip</span>
-        Introduce yourself in chat as soon as you join an alliance and ask who the point person for newcomers is. In NRC no question is dumb: asking costs less than losing a hospital full of troops.
+        <span class="box-title">Consiglio NRC</span>
+        Presentati in chat appena entri in alleanza e chiedi chi è il riferimento per i nuovi. In NRC nessuna domanda è stupida: costa meno chiedere che perdere un ospedale pieno di truppe.
       </div>
-`,
+    `,
   es: `
       <h1>Primeros pasos</h1>
       <div class="hazard"></div>

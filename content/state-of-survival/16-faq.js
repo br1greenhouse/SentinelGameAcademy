@@ -1,49 +1,49 @@
 /* Contenuto tradotto del capitolo — State of Survival / 16 FAQ.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
+  it: `
       <h1>FAQ</h1>
       <div class="hazard"></div>
-      <p class="lead">The questions everyone asks at least once, with short answers and links to the chapters for more detail.</p>
+      <p class="lead">Le domande che tutti si fanno almeno una volta, con risposte brevi e link ai capitoli per approfondire.</p>
 
-      <h2>For beginners</h2>
-      <p><strong>Where do I start if I just arrived?</strong><br>
-      Rename and bind your account right away, then rush your HQ to level 6 within the first 8 hours. See <a href="02-primi-passi.html">First steps</a>.</p>
-      <p><strong>Should I join an alliance right away?</strong><br>
-      Yes: without an alliance you lose reinforcements, territory protection, and access to the major PvP events. See <a href="10-alleanza.html">Alliance</a>.</p>
-      <p><strong>What should I do with Biocaps early on?</strong><br>
-      As F2P, aim first for VIP progression up to VIP 4. See <a href="13-strategia-f2p.html">F2P strategy</a>.</p>
-      <p><strong>Why does my base keep getting plundered?</strong><br>
-      You're probably holding too many resources above the Warehouse's protected threshold: upgrade it or spend down the excess. See <a href="03-risorse-economia.html">Resources & economy</a>.</p>
+      <h2>Per principianti</h2>
+      <p><strong>Da dove comincio se sono appena arrivato?</strong><br>
+      Rinomina e collega subito l'account, poi spingi il QG al livello 6 entro le prime 8 ore. Vedi <a href="02-primi-passi.html">Primi passi</a>.</p>
+      <p><strong>Conviene entrare subito in un'alleanza?</strong><br>
+      Sì: senza alleanza perdi rinforzi, protezione territoriale e non hai accesso ai grandi eventi PvP. Vedi <a href="10-alleanza.html">Alleanza</a>.</p>
+      <p><strong>Cosa faccio con i Biocaps all'inizio?</strong><br>
+      Da F2P, punta prima alla progressione VIP fino a VIP 4. Vedi <a href="13-strategia-f2p.html">Strategia F2P</a>.</p>
+      <p><strong>Perché la mia base viene saccheggiata spesso?</strong><br>
+      Probabilmente tieni troppe risorse sopra la soglia protetta del Warehouse: potenzialo o spendi le risorse in eccesso. Vedi <a href="03-risorse-economia.html">Risorse ed economia</a>.</p>
 
-      <h2>On heroes and troops</h2>
-      <p><strong>Is it worth investing in Resonating Heroes?</strong><br>
-      Only if you resonate them with your best hero of the same troop type: otherwise they're a waste of resources. See <a href="07-eroi.html">Heroes</a>.</p>
-      <p><strong>Should I train new T10 troops or promote T9?</strong><br>
-      Promote: it costs a fraction of the time for a nearly identical result. See <a href="08-truppe.html">Troops</a>.</p>
-      <p><strong>Should I mix the three troop classes in the same march?</strong><br>
-      It depends on context: mono is fine for rallies led by a specialized hero, but garrison and defense always want mixed compositions. See <a href="08-truppe.html">Troops</a>.</p>
+      <h2>Su eroi e truppe</h2>
+      <p><strong>Vale la pena investire sugli Eroi Risonanti?</strong><br>
+      Solo se li risuoni con il tuo eroe migliore dello stesso tipo di truppa: altrimenti sono uno spreco di risorse. Vedi <a href="07-eroi.html">Eroi</a>.</p>
+      <p><strong>Meglio addestrare truppe T10 da zero o promuovere le T9?</strong><br>
+      Promuovi: costa una frazione del tempo per un risultato quasi identico. Vedi <a href="08-truppe.html">Truppe</a>.</p>
+      <p><strong>Conviene mischiare le tre classi di truppa nella stessa marcia?</strong><br>
+      Dipende dal contesto: mono va bene per rally guidati da un eroe specializzato, ma guarnigione e difesa vogliono sempre composizioni miste. Vedi <a href="08-truppe.html">Truppe</a>.</p>
 
-      <h2>On Chief, VIP and research</h2>
-      <p><strong>Is VIP a one-time purchase?</strong><br>
-      No, it's a subscription: without an active subscription you don't earn the perks even if you already have the points. See <a href="06-capo-vip-equip.html">Chief: VIP, Gear & Badges</a>.</p>
-      <p><strong>Which research branch do I develop first?</strong><br>
-      Development: it has no trade-offs with combat and its bonuses compound on every future upgrade. See <a href="05-ricerca.html">Research tree</a>.</p>
+      <h2>Su Capo, VIP e ricerca</h2>
+      <p><strong>Il VIP è un acquisto singolo?</strong><br>
+      No, è un abbonamento: senza abbonamento attivo non guadagni i vantaggi anche se hai già i punti. Vedi <a href="06-capo-vip-equip.html">Capo: VIP, Equip e Distintivi</a>.</p>
+      <p><strong>Quale ramo di ricerca sviluppo per primo?</strong><br>
+      Development: non ha compromessi col combattimento e i suoi bonus si accumulano su ogni potenziamento futuro. Vedi <a href="05-ricerca.html">Albero della ricerca</a>.</p>
 
-      <h2>On alliance and events</h2>
-      <p><strong>Who should lead a rally?</strong><br>
-      Whoever has the strongest hero/research bonuses for that target: the Captain's bonus applies to the whole combined force. See <a href="09-combattimento-marce.html">Marches, rallies & combat</a>.</p>
-      <p><strong>Can Reservoir Raid make me lose troops?</strong><br>
-      No, it's a zero-risk event: use it to test aggressive compositions. See <a href="10-alleanza.html">Alliance</a>.</p>
-      <p><strong>What do I do during Kill Stage or State Warfare to avoid losing troops?</strong><br>
-      Avoid sending them to exposed resource tiles: garrison towers instead or coordinate reinforcements with your alliance. See <a href="12-pvp-territorio.html">PvP & territory</a>.</p>
+      <h2>Su alleanza ed eventi</h2>
+      <p><strong>Chi dovrebbe guidare un rally?</strong><br>
+      Chi ha i bonus eroe/ricerca più forti per quel bersaglio: il bonus del Captain si applica a tutta la forza combinata. Vedi <a href="09-combattimento-marce.html">Marce, rally e combattimento</a>.</p>
+      <p><strong>Il Reservoir Raid può farmi perdere truppe?</strong><br>
+      No, è un evento a rischio zero: usalo per testare composizioni aggressive. Vedi <a href="10-alleanza.html">Alleanza</a>.</p>
+      <p><strong>Cosa faccio durante il Kill Stage o la State Warfare per non perdere truppe?</strong><br>
+      Evita di inviarle su tile di risorse esposte: usa guarnigione nelle torri o coordina i rinforzi con l'alleanza. Vedi <a href="12-pvp-territorio.html">PvP e territorio</a>.</p>
 
-      <h2>On terminology</h2>
-      <p><strong>Why don't some terms I know from other games show up here?</strong><br>
-      State of Survival has its own naming (e.g., no Furnace, no Embassy): see the dedicated clarification chapter. See <a href="15-glossario.html">Glossary & quick reference</a>.</p>
-`,
+      <h2>Sulla terminologia</h2>
+      <p><strong>Perché alcuni termini che conosco da altri giochi non compaiono qui?</strong><br>
+      State of Survival ha una sua nomenclatura propria (es. niente Furnace, niente Embassy): vedi il capitolo dedicato ai chiarimenti. Vedi <a href="15-glossario.html">Glossario e riferimento rapido</a>.</p>
+    `,
   es: `
       <h1>FAQ</h1>
       <div class="hazard"></div>

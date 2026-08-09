@@ -2,22 +2,22 @@
    IMPORTANTE: mantenere il <div id="game-chapters">,
    riempito da script.js dopo la sostituzione. */
 var PAGE_I18N = {
-  en: `
-      <p class="pill">Field manual</p>
+  it: `
+      <p class="pill">Manuale da campo</p>
       <h1>Clash of Clans</h1>
       <div class="hazard"></div>
 
-      <p class="lead">Everything you need to build, defend and attack in <strong>Clash of Clans</strong>, in plain English. From your first Town Hall to the Clan War Leagues.</p>
+      <p class="lead">Tutto quello che serve per costruire, difendere e attaccare in <strong>Clash of Clans</strong>, in italiano semplice. Dal primo Municipio alle Clan War League.</p>
 
       <div class="box box-err">
-        <span class="box-title">Disclaimer</span>
-        This is an <strong>unofficial guide made by the community</strong>. It's not affiliated with Supercell. Game mechanics and numbers can change with updates: when in doubt, the game is the source of truth.
+        <span class="box-title">Avvertenza</span>
+        Questa è una <strong>guida non ufficiale creata dalla community</strong>. Non è affiliata a Supercell. Meccaniche e numeri del gioco possono cambiare con gli aggiornamenti: in caso di dubbio fa fede il gioco.
       </div>
 
-      <h2>All chapters</h2>
-      <p>17 chapters, from first steps to endgame strategy. Follow the order if you're new, or jump to the chapter you need.</p>
+      <h2>Tutti i capitoli</h2>
+      <p>17 capitoli, dai primi passi alle strategie di endgame. Segui l'ordine se sei nuovo, oppure salta al capitolo che ti serve.</p>
       <div class="card-grid" id="game-chapters"></div>
-`,
+    `,
   es: `
       <p class="pill">Manual de campo</p>
       <h1>Clash of Clans</h1>

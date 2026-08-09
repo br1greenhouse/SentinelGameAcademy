@@ -1,34 +1,34 @@
 /* Contenuto tradotto del capitolo — Rise of Kingdoms / 01 Game overview.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Introduction & game overview</h1>
+  it: `
+      <h1>Introduzione al gioco</h1>
       <div class="hazard"></div>
-      <p class="lead">What Rise of Kingdoms is, what sets it apart from other mobile strategy games, and how this guide is organized.</p>
+      <p class="lead">Cos'è Rise of Kingdoms, cosa lo rende diverso dagli altri strategici mobile e come è organizzata questa guida.</p>
 
-      <h2>What Rise of Kingdoms is</h2>
-      <p>Rise of Kingdoms (RoK) is a mobile 4X strategy game by Lilith Games: eXplore, eXpand, eXploit, eXterminate. The game revolves around city development, a system of historical Commanders, and large-scale multiplayer battles.</p>
+      <h2>Cos'è Rise of Kingdoms</h2>
+      <p>Rise of Kingdoms (RoK) è uno strategico mobile 4X di Lilith Games: eXplore, eXpand, eXploit, eXterminate. Il gioco ruota attorno allo sviluppo della tua città, a un sistema di Comandanti storici e a battaglie multiplayer su larga scala.</p>
 
-      <h2>The feature that truly sets it apart</h2>
-      <p>What separates RoK the most from competitors (Lords Mobile, Evony, Kingshot and similar titles) is that the entire game — your city, the open world map, and every battle — runs on <strong>one continuous, seamlessly zoomable map</strong>. There is no separate "attack screen": troops move, gather, and fight in real time on the same map you build your city on.</p>
+      <h2>La caratteristica che lo distingue davvero</h2>
+      <p>Ciò che separa di più RoK dai concorrenti (Lords Mobile, Evony, Kingshot e simili) è che l'intero gioco — la tua città, la mappa del mondo aperto e ogni battaglia — gira su <strong>un'unica mappa continua, zoomabile senza soluzione di continuità</strong>. Non esiste una "schermata d'attacco" separata: le truppe si muovono, raccolgono risorse e combattono in tempo reale sulla stessa mappa su cui costruisci la tua città.</p>
 
-      <h2>The other core systems</h2>
-      <p>The rest of the game revolves around: 15 historical <strong>Civilizations</strong> (cosmetic/stat packages, not unique tech trees — chapter 3), a deep <strong>Commander</strong> system with dual-commander pairing and 74-point talent trees (chapters 8-10), the seasonal cross-server <strong>Kingdom vs. Kingdom (KvK)</strong> warfare (chapter 16), and a <strong>Kingdom Titles</strong> political layer (King, Queen, Duke, Justice, etc.) run by the top players of each kingdom (chapter 7).</p>
+      <h2>Gli altri sistemi principali</h2>
+      <p>Il resto del gioco ruota attorno a: 15 <strong>Civiltà</strong> storiche (pacchetti cosmetici/statistici, non alberi tecnologici unici — capitolo 3), un profondo sistema di <strong>Comandanti</strong> con abbinamento doppio e alberi dei talenti da 74 punti (capitoli 8-10), la guerra stagionale cross-server <strong>Kingdom vs. Kingdom (KvK)</strong> (capitolo 16), e un livello politico di <strong>Titoli del Regno</strong> (King, Queen, Duke, Justice, ecc.) gestito dai giocatori di punta di ogni Regno (capitolo 7).</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        RoK's learning curve is steep because almost every system (civs, commanders, talents, titles, KvK) interacts with every other system. Read this manual chapter by chapter rather than trying to optimize everything on day one.
+        <span class="box-title">Consiglio Academy</span>
+        La curva di apprendimento di RoK è ripida perché quasi ogni sistema (civiltà, comandanti, talenti, titoli, KvK) interagisce con tutti gli altri. Leggi questa guida capitolo per capitolo invece di provare a ottimizzare tutto già dal primo giorno.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>There's no separate "battle screen": everything happens on the main map, including gathering and combat.</li>
-        <li>Civilizations aren't factions with their own buildings: they only grant a starting commander, a special unit and passive bonuses.</li>
-        <li>KvK is seasonal content, not permanent: it arrives months after your kingdom's founding.</li>
+        <li>Non esiste una "schermata di battaglia" separata: tutto avviene sulla mappa principale, incluse raccolta e combattimento.</li>
+        <li>Le Civiltà non sono fazioni con edifici propri: danno solo un comandante iniziale, un'unità speciale e bonus passivi.</li>
+        <li>Il KvK è un contenuto stagionale, non permanente: arriva mesi dopo la fondazione del tuo Regno.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Introducción y visión general del juego</h1>
       <div class="hazard"></div>

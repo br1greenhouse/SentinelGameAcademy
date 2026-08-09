@@ -1,29 +1,29 @@
 var PAGE_I18N = {
-  en: `
-      <h1>Game overview</h1>
+  it: `
+      <h1>Panoramica del gioco</h1>
       <div class="hazard"></div>
-      <p class="lead">What Evony: The King's Return is, how it plays, and what to expect from an account that will last, literally, for years.</p>
+      <p class="lead">Cos'è Evony: The King's Return, come si gioca e cosa aspettarsi da un account che durerà, letteralmente, per anni.</p>
 
-      <p><strong>Evony: The King's Return</strong> (often shortened to <strong>Evony TKR</strong>) is a mobile/PC city-building and strategy MMO set in a medieval-fantasy world blending real historical figures (as "Generals") with Kingdom management, army building, and large-scale PvP warfare. It's the modern remake of the original browser game <em>Evony</em>.</p>
+      <p><strong>Evony: The King's Return</strong> (spesso abbreviato in <strong>Evony TKR</strong>) è un MMO mobile/PC di città-costruzione e strategia ambientato in un mondo medievale-fantasy che mescola figure storiche reali (nei panni di "Generali") con la gestione di un Regno, la costruzione di eserciti e guerre PvP su larga scala. È il remake moderno del vecchio browser game <em>Evony</em>.</p>
 
-      <h2>The core game loop</h2>
-      <p>Build and upgrade your city, gather and manage resources, train an army made of four troop types, recruit and develop historical Generals to lead it, research technology in the Academy, and use all of that to gather resources on the map, fight monsters (PvE), and battle other players and alliances (PvP) — including massive server-wide events.</p>
+      <h2>Il loop di gioco</h2>
+      <p>Costruisci e potenzi la tua città, raccogli e gestisci le risorse, addestri un esercito composto da quattro tipi di truppa, recluti e sviluppi Generali storici per guidarlo, fai ricerca tecnologica in Accademia e usi tutto questo per raccogliere risorse sulla mappa, combattere mostri (PvE) e affrontare altri giocatori e alleanze (PvP) — inclusi eventi che coinvolgono interi server.</p>
 
-      <h2>A long-term game</h2>
-      <p>Evony TKR is designed around long-term progression: "good" accounts run for years, not weeks. And it's a heavily social game: <strong>playing solo, without an alliance, is a severe disadvantage</strong> starting as early as the mid-game.</p>
+      <h2>Un gioco di lungo periodo</h2>
+      <p>Evony TKR è pensato per la progressione a lungo termine: gli account "buoni" durano anni, non settimane. Ed è un gioco fortemente sociale: <strong>giocare da soli, senza un'alleanza, è uno svantaggio enorme</strong> già a partire dal medio periodo.</p>
 
       <div class="box box-nrc">
-        <span class="box-title">Where to start</span>
-        If you're brand new, jump straight to <a href="02-primi-passi.html">Getting started</a>: it lists, in order, the first things to do in your first 1-4 weeks.
+        <span class="box-title">Da dove iniziare</span>
+        Se sei appena arrivato, salta subito al capitolo <a href="02-primi-passi.html">Primi passi</a>: elenca in ordine le prime cose da fare nelle prime 1-4 settimane.
       </div>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Don't rush: Evony TKR rewards day-after-day consistency far more than isolated sprints.</li>
-        <li>The Keep and the Academy remain priority #1 for the whole early game — see <a href="04-citta-edifici.html">City & buildings</a>.</li>
-        <li>Join an active alliance as soon as possible — see <a href="14-alleanze.html">Alliances</a>.</li>
+        <li>Non correre: Evony TKR premia la costanza giorno dopo giorno molto più degli sprint isolati.</li>
+        <li>Il Keep (Castello) e l'Accademia restano la priorità numero uno per tutta la prima fase del gioco — vedi <a href="04-citta-edifici.html">Città ed edifici</a>.</li>
+        <li>Unisciti a un'alleanza attiva il prima possibile — vedi <a href="14-alleanze.html">Alleanze</a>.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Panorámica del juego</h1>
       <div class="hazard"></div>

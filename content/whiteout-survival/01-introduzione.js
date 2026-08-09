@@ -1,71 +1,71 @@
 /* Contenuto tradotto del capitolo — Whiteout Survival / 01 Introduction.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Introduction & game overview</h1>
+  it: `
+      <h1>Introduzione al gioco</h1>
       <div class="hazard"></div>
 
-      <h2>What Whiteout Survival is</h2>
-      <p><strong>Whiteout Survival</strong> is a mobile strategy game set in a frozen apocalypse: you lead a settlement of survivors that grows around a central <strong>Furnace</strong>, build an army of Infantry, Lancers and Marksmen, and recruit named <strong>Heroes</strong> to lead them — all while cooperating (and competing) with other players through <strong>Alliances</strong> and server-wide (<strong>State</strong>) events.</p>
-      <p>It's a game of steady growth rather than lucky breaks: keep your construction, research and training queues full at all times, and today's decisions (which building to upgrade, which hero to recruit) pay off over weeks or months.</p>
+      <h2>Cos'è Whiteout Survival</h2>
+      <p><strong>Whiteout Survival</strong> è un gioco strategico per mobile ambientato in un'apocalisse ghiacciata: guidi un insediamento di sopravvissuti che cresce intorno a una <strong>Fornace</strong> centrale, costruisci un esercito di Fanteria, Lance e Tiratori, e reclutii <strong>Eroi</strong> con nome proprio per guidarlo, il tutto cooperando (e competendo) con altri giocatori tramite le <strong>Alleanze</strong> e gli eventi a livello di server (<strong>Stato</strong>).</p>
+      <p>È un gioco di crescita continua più che di colpi di fortuna: le code di costruzione, ricerca e addestramento vanno tenute sempre piene, e le decisioni di oggi (quale edificio potenziare, quale eroe reclutare) si ripagano nell'arco di settimane o mesi.</p>
 
-      <h2>The four layers of play</h2>
+      <h2>I quattro livelli di gioco</h2>
       <div class="table-wrap"><table>
-        <tr><th>Layer</th><th>What it covers</th><th>Chapters</th></tr>
-        <tr><td>City & Chief</td><td>Furnace growth, buildings, the four base resources, VIP profile, Chief Gear and Charms</td><td>2-3, 7-9</td></tr>
-        <tr><td>Heroes & Troops</td><td>Recruiting and leveling Heroes, training Infantry/Lancers/Marksmen, building effective squads</td><td>4-6</td></tr>
-        <tr><td>Alliance life</td><td>Shared Alliance Tech, cooperative PvE events, alliance-vs-alliance competitive events</td><td>10-12</td></tr>
-        <tr><td>State-level competition</td><td>State vs State (SvS), King of Icefield and the other cross-server endgame events</td><td>13</td></tr>
+        <tr><th>Livello</th><th>Cosa copre</th><th>Capitoli</th></tr>
+        <tr><td>Città e Capo</td><td>Crescita della Fornace, edifici, le quattro risorse base, profilo VIP, Equip e Amuleti del Capo</td><td>2-3, 7-9</td></tr>
+        <tr><td>Eroi e Truppe</td><td>Reclutare e livellare gli Eroi, addestrare Fanteria/Lance/Tiratori, comporre squadre efficaci</td><td>4-6</td></tr>
+        <tr><td>Vita di alleanza</td><td>Tecnologia di alleanza condivisa, eventi PvE cooperativi, eventi competitivi tra alleanze</td><td>10-12</td></tr>
+        <tr><td>Competizione di Stato</td><td>State vs State (SvS), King of Icefield e gli altri eventi cross-server di endgame</td><td>13</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">Academy Tip</span>
-        Treat Furnace level, the Command Center and troop camps as a tightly linked trio rather than upgrading any single one far ahead of the others: a high Furnace level with weak troop camps and a low Command Center produces a city that looks strong but can't actually field an effective army. Chapter 3 covers this growth philosophy in more depth.
+        <span class="box-title">Consiglio Academy</span>
+        Tratta il livello della Fornace, il Command Center e le caserme delle truppe come un trio strettamente collegato, invece di potenziarne uno molto più degli altri: una Fornace di livello alto con caserme deboli e un Command Center basso produce una città che sembra forte ma non riesce a schierare un esercito davvero efficace. Il capitolo 3 approfondisce questa filosofia di crescita.
       </div>
 
-      <h2>Goal of the game</h2>
+      <h2>Obiettivo del gioco</h2>
       <ul>
-        <li><strong>Short term:</strong> grow your Furnace, unlock better troops and heroes, defend your city.</li>
-        <li><strong>Medium term:</strong> join an active alliance, take part in Bear Hunt and Crazy Joe, develop your main Heroes.</li>
-        <li><strong>Long term:</strong> maximize Furnace, Chief Gear and Charms, compete in SvS and cross-State events.</li>
+        <li><strong>Breve termine:</strong> far crescere la Fornace, sbloccare truppe ed eroi migliori, difendere la città.</li>
+        <li><strong>Medio termine:</strong> entrare in un'alleanza attiva, partecipare a Bear Hunt e Crazy Joe, sviluppare gli Eroi principali.</li>
+        <li><strong>Lungo termine:</strong> massimizzare Fornace, Equip del Capo e Amuleti, competere in SvS e negli eventi cross-Stato.</li>
       </ul>
 
-      <h2>A note on how current this information is</h2>
-      <p>Whiteout Survival updates frequently: new hero generations arrive roughly every 80 server-days, and troop tiers or events get periodically reworked. Some names used informally by players may differ slightly from current official names: when in doubt about a term, the game itself or Century Games' official update page is always the source of truth.</p>
+      <h2>Una nota sull'attualità delle informazioni</h2>
+      <p>Whiteout Survival si aggiorna spesso: nuove generazioni di eroi arrivano circa ogni 80 giorni di server, e tier di truppe o eventi vengono periodicamente rivisti. Alcuni nomi usati informalmente dai giocatori possono differire leggermente dai nomi ufficiali attuali: in caso di dubbio su un termine, il gioco stesso o la pagina ufficiale degli aggiornamenti di Century Games fanno sempre fede.</p>
 
-      <h2>Mistakes to avoid in the early days</h2>
+      <h2>Errori da evitare nei primi giorni</h2>
       <div class="box box-err">
-        <span class="box-title">Mistake to avoid</span>
+        <span class="box-title">Errore da evitare</span>
         <ul>
-          <li><strong>Rushing the Furnace alone</strong> while ignoring the Command Center and troop camps.</li>
-          <li><strong>Not joining an alliance</strong>: playing solo means missing reinforcements, protection and access to cooperative events.</li>
-          <li><strong>Leaving resources above the Storehouse's protected cap</strong>, exposing them to plunder.</li>
-          <li><strong>Ignoring Chief Orders</strong> from the Chief's House: they're free temporary boosts that are easy to forget.</li>
+          <li><strong>Spingere solo la Fornace</strong> ignorando Command Center e caserme delle truppe.</li>
+          <li><strong>Non entrare in un'alleanza</strong>: da soli perdi rinforzi, protezione e accesso agli eventi cooperativi.</li>
+          <li><strong>Lasciare risorse sopra la soglia protetta</strong> del Magazzino, esponendole al saccheggio.</li>
+          <li><strong>Ignorare i Chief Order</strong> del Chief's House: sono boost temporanei gratuiti facili da dimenticare.</li>
         </ul>
       </div>
 
-      <h2>A basic daily routine</h2>
-      <p>10-15 focused minutes a day are enough. In order:</p>
+      <h2>Routine giornaliera base</h2>
+      <p>Bastano 10-15 minuti al giorno fatti bene. In ordine:</p>
       <ol>
-        <li>Check that <strong>construction, research and training queues</strong> aren't idle.</li>
-        <li>Collect resources about to cap out and check the <strong>Storehouse</strong> if you're under frequent attack.</li>
-        <li>Complete <strong>Chief's House</strong> orders and the daily growth missions.</li>
-        <li>Make your <strong>Alliance Tech donations</strong> and check whether a Bear Hunt is open.</li>
-        <li>Check the events calendar (see Chapter 14) so SvS or King of Icefield never catches you off guard.</li>
+        <li>Controlla che <strong>code di costruzione, ricerca e addestramento</strong> non siano ferme.</li>
+        <li>Raccogli le risorse in scadenza e verifica il <strong>Magazzino</strong> se sei sotto attacco frequente.</li>
+        <li>Completa le missioni del <strong>Chief's House</strong> e le missioni di crescita giornaliere.</li>
+        <li>Fai le <strong>donazioni di Tecnologia di alleanza</strong> e controlla se è aperto un Bear Hunt.</li>
+        <li>Controlla il calendario eventi (vedi capitolo 14) per non farti trovare impreparato da SvS o King of Icefield.</li>
       </ol>
 
       <div class="box box-prio">
-        <span class="box-title">Priority</span>
-        Furnace, Command Center and troop camps grow together. The Embassy becomes a hard cap on Furnace growth from level 8 onward (see Chapter 2): keeping it upgraded isn't optional.
+        <span class="box-title">Priorità</span>
+        Furnace, Command Center e caserme delle truppe crescono insieme. L'Embassy diventa un limite duro alla crescita della Fornace dal livello 8 in poi (vedi capitolo 2): tenerlo aggiornato non è opzionale.
       </div>
 
       <div class="box box-f2p">
-        <span class="box-title">F2P Note</span>
-        There's no dedicated "catch-up" building or system for players who start late. The practical path is: gift codes (some gated by Furnace level), event participation, and joining an active alliance for Alliance Tech bonuses, reinforcements and protection.
+        <span class="box-title">Nota F2P</span>
+        Non esiste un edificio o un sistema dedicato di "recupero" per chi inizia in ritardo. Il percorso pratico è: codici regalo (alcuni legati al livello Fornace), partecipazione agli eventi ed entrare in un'alleanza attiva per bonus di Tecnologia di alleanza, rinforzi e protezione.
       </div>
-`,
+    `,
   es: `
       <h1>Introducción y visión general del juego</h1>
       <div class="hazard"></div>

@@ -1,55 +1,55 @@
 /* Contenuto tradotto del capitolo — Last War: Survival / 18 Glossary.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary & quick reference</h1>
+  it: `
+      <h1>Glossario e riferimento rapido</h1>
       <div class="hazard"></div>
 
-      <h2>Glossary</h2>
+      <h2>Glossario</h2>
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td>HQ</td><td>Headquarters — the central building that gates almost every other game system.</td></tr>
-        <tr><td>VIP</td><td>Premium status system with a permanent Level and a separately activatable Status to use its perks.</td></tr>
-        <tr><td>T1-T11</td><td>Troop tiers; T10 is marketed in-game as "Unit X."</td></tr>
-        <tr><td>UR</td><td>Ultra Rare — the highest standard hero rarity.</td></tr>
-        <tr><td>R5 / R4</td><td>Alliance Leader / Officer ranks.</td></tr>
-        <tr><td>Rally</td><td>A combined attack from multiple players led by one commander.</td></tr>
-        <tr><td>Arms Race</td><td>Daily competitive event with 6 four-hour phases.</td></tr>
-        <tr><td>Doomsday</td><td>Biweekly Doom Walker invasion event.</td></tr>
-        <tr><td>Capitol</td><td>Central building/event contested between warring alliances.</td></tr>
-        <tr><td>Awakening</td><td>Season 6 mechanic replacing a hero's 4th skill with an enhanced version.</td></tr>
-        <tr><td>Gear Factory</td><td>Building (HQ 9+) for crafting/upgrading hero equipment.</td></tr>
-        <tr><td>Radar Mission</td><td>Daily PvE task system unlocked via the Radar Vehicle.</td></tr>
-        <tr><td>Pact</td><td>Season 6+ alliance-to-alliance cooperation agreement within the same faction.</td></tr>
-        <tr><td>Hero Shard</td><td>Material to unlock and star-up a hero; 975 shards total for the max 5 stars.</td></tr>
-        <tr><td>Promotion (troops)</td><td>Converting existing lower-tier troops into the highest currently-trainable tier.</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td>QG / HQ</td><td>Quartier Generale — l'edificio centrale che vincola quasi ogni altro sistema di gioco.</td></tr>
+        <tr><td>VIP</td><td>Sistema premium con un Livello permanente e uno Stato attivabile separatamente per usarne i vantaggi.</td></tr>
+        <tr><td>T1-T11</td><td>Tier delle truppe; il T10 è commercializzato in gioco come "Unit X".</td></tr>
+        <tr><td>UR</td><td>Ultra Rara — la rarità eroe standard più alta.</td></tr>
+        <tr><td>R5 / R4</td><td>Ranghi di alleanza Leader / Ufficiale.</td></tr>
+        <tr><td>Rally</td><td>Attacco combinato di più giocatori guidato da un solo comandante.</td></tr>
+        <tr><td>Arms Race</td><td>Evento competitivo giornaliero a 6 fasi da 4 ore.</td></tr>
+        <tr><td>Doomsday</td><td>Evento bisettimanale di invasione dei Doom Walker.</td></tr>
+        <tr><td>Capitol</td><td>Edificio/evento centrale conteso tra alleanze in guerra.</td></tr>
+        <tr><td>Risveglio (Awakening)</td><td>Meccanica di Stagione 6 che sostituisce la quarta abilità di un eroe con una versione potenziata.</td></tr>
+        <tr><td>Fabbrica di Equip</td><td>Edificio (QG 9+) per craftare/potenziare l'equipaggiamento degli eroi.</td></tr>
+        <tr><td>Missione Radar</td><td>Sistema di compiti PvE giornalieri sbloccato tramite il Veicolo Radar.</td></tr>
+        <tr><td>Patto</td><td>Accordo di cooperazione alleanza-alleanza di Stagione 6+ all'interno della stessa fazione.</td></tr>
+        <tr><td>Shard Eroe</td><td>Materiale per sbloccare e far salire di stella un eroe; 975 shard totali per il massimo di 5 stelle.</td></tr>
+        <tr><td>Promozione (truppe)</td><td>Convertire truppe di tier più basso esistenti nel tier più alto attualmente addestrabile.</td></tr>
       </table></div>
 
-      <h2>Quick reference: VIP milestones</h2>
+      <h2>Riferimento rapido: traguardi VIP</h2>
       <div class="table-wrap"><table>
-        <tr><th>VIP Level</th><th>Key perk</th></tr>
-        <tr><td>VIP 3</td><td>+10% construction speed</td></tr>
-        <tr><td>VIP 6</td><td>Extra building queue</td></tr>
-        <tr><td>VIP 7</td><td>Automation features (F2P sweet spot)</td></tr>
-        <tr><td>VIP 8</td><td>Support hero with march-size bonus</td></tr>
-        <tr><td>VIP 11</td><td>+50% construction speed, +15% research</td></tr>
-        <tr><td>VIP 15</td><td>+20% unit healing, +10% training</td></tr>
-        <tr><td>VIP 18</td><td>Exclusive cosmetic skin, max perks</td></tr>
+        <tr><th>Livello VIP</th><th>Vantaggio chiave</th></tr>
+        <tr><td>VIP 3</td><td>+10% velocità di costruzione</td></tr>
+        <tr><td>VIP 6</td><td>Coda di costruzione extra</td></tr>
+        <tr><td>VIP 7</td><td>Funzioni di automazione (punto dolce F2P)</td></tr>
+        <tr><td>VIP 8</td><td>Eroe di supporto con bonus march-size</td></tr>
+        <tr><td>VIP 11</td><td>+50% velocità di costruzione, +15% ricerca</td></tr>
+        <tr><td>VIP 15</td><td>+20% guarigione unità, +10% addestramento</td></tr>
+        <tr><td>VIP 18</td><td>Skin cosmetica esclusiva, vantaggi massimi</td></tr>
       </table></div>
 
-      <h2>Quick reference: event cadence</h2>
+      <h2>Riferimento rapido: cadenza degli eventi</h2>
       <div class="table-wrap"><table>
-        <tr><th>Event</th><th>Frequency</th></tr>
-        <tr><td>Arms Race</td><td>Daily, 6 four-hour phases</td></tr>
-        <tr><td>Doomsday</td><td>Every 2 weeks, on Sundays</td></tr>
-        <tr><td>Bear Hunt</td><td>Recurring 30-minute event</td></tr>
-        <tr><td>Capitol / Rampage Boss</td><td>Periodic window tied to the Capitol event</td></tr>
-        <tr><td>Fishing</td><td>Seasonal activity (Season 6)</td></tr>
-        <tr><td>Wanted / Big Boss</td><td>Recurring boss-damage event</td></tr>
+        <tr><th>Evento</th><th>Frequenza</th></tr>
+        <tr><td>Arms Race</td><td>Giornaliero, 6 fasi da 4 ore</td></tr>
+        <tr><td>Doomsday</td><td>Ogni 2 settimane, di domenica</td></tr>
+        <tr><td>Bear Hunt</td><td>Evento ricorrente da 30 minuti</td></tr>
+        <tr><td>Capitol / Rampage Boss</td><td>Finestra periodica legata all'evento Capitol</td></tr>
+        <tr><td>Fishing</td><td>Attività stagionale (Stagione 6)</td></tr>
+        <tr><td>Wanted / Big Boss</td><td>Evento ricorrente di danno a boss</td></tr>
       </table></div>
-`,
+    `,
   es: `
       <h1>Glosario y referencia rápida</h1>
       <div class="hazard"></div>

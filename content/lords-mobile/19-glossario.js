@@ -1,51 +1,51 @@
 /* Contenuto tradotto del capitolo — Lords Mobile / 19 Glossary & quick reference.
-   L'italiano resta inline nella pagina (sorgente). Qui vivono le altre
+   L'inglese resta inline nella pagina (sorgente). Qui vivono le altre
    lingue: chiave = codice lingua, valore = HTML del corpo di <article>.
-   Lingue mancanti → EN → IT. Per una nuova lingua aggiungi una voce (es. de: `...`). */
+   Se manca la lingua richiesta resta visibile l'inglese. Per una nuova lingua aggiungi una voce (es. de: `...`). */
 var PAGE_I18N = {
-  en: `
-      <h1>Glossary & quick reference</h1>
+  it: `
+      <h1>Glossario e riferimento rapido</h1>
       <div class="hazard"></div>
-      <p class="lead">Every in-game term explained in short, plus clarifications on names borrowed from other similar strategy games.</p>
+      <p class="lead">Tutti i termini del gioco spiegati in breve, più i chiarimenti sui nomi che vengono da altri strategici simili.</p>
 
-      <h2>Glossary</h2>
+      <h2>Glossario</h2>
       <div class="table-wrap"><table>
-        <tr><th>Term</th><th>Meaning</th></tr>
-        <tr><td><strong>KvK</strong></td><td>Kingdom vs Kingdom / "Kingdom Clash" — the multi-kingdom warfare event</td></tr>
-        <tr><td><strong>Might</strong></td><td>A player's overall power score, used to compare account strength</td></tr>
-        <tr><td><strong>Rally / Coalition</strong></td><td>A multi-player joint attack against an enemy Turf, Wonder, or Darknest</td></tr>
-        <tr><td><strong>Garrison</strong></td><td>Sending troops to defend a guildmate's castle; they absorb the first hit but don't benefit from the host's Wall/Traps</td></tr>
-        <tr><td><strong>Reinforce / Reinforcement</strong></td><td>Sending troops inside a guildmate's defenses, gaining the benefit of their Wall, Traps, and buffs</td></tr>
-        <tr><td><strong>Shield</strong></td><td>A purchasable/earnable item that fully protects a Turf from attack for a set duration</td></tr>
-        <tr><td><strong>Shelter</strong></td><td>A free mechanic to protect troops without a Shield</td></tr>
-        <tr><td><strong>Darknest</strong></td><td>A procedurally-placed enemy castle on the map, defeated for Dark Essence rewards</td></tr>
-        <tr><td><strong>Wonder</strong></td><td>A contestable map structure guilds fight to control for ongoing bonuses</td></tr>
-        <tr><td><strong>C25 / "Castle 25"</strong></td><td>Shorthand for reaching the maximum Castle level, a major progression milestone</td></tr>
-        <tr><td><strong>Trap account</strong></td><td>An account built to look weak but hide maximum trap/defense capacity, baiting attackers into losses</td></tr>
-        <tr><td><strong>Farm account / Hyper farm</strong></td><td>An alt account built purely to produce resources, often one dominant type</td></tr>
-        <tr><td><strong>Whale</strong></td><td>A player who spends very large amounts of real money to accelerate progress</td></tr>
-        <tr><td><strong>Zeroed</strong></td><td>Being decisively defeated in an attack, losing most/all deployed troops</td></tr>
-        <tr><td><strong>Tile hitting</strong></td><td>Attacking a player's gathering troops sitting on a resource tile — common during KvK</td></tr>
-        <tr><td><strong>VIP</strong></td><td>The universal 15-level player progression track granting speed-ups and perks</td></tr>
-        <tr><td><strong>Talent points</strong></td><td>Points earned on Hero level-up, spent in the Hero Talent tree</td></tr>
-        <tr><td><strong>T1-T5</strong></td><td>Troop Tier shorthand (current cap is Tier 5, the Luminary line)</td></tr>
-        <tr><td><strong>Familiar</strong></td><td>The current official term for "pets" in Lords Mobile</td></tr>
+        <tr><th>Termine</th><th>Significato</th></tr>
+        <tr><td><strong>KvK</strong></td><td>Kingdom vs Kingdom / "Kingdom Clash" — l'evento di guerra multi-regno</td></tr>
+        <tr><td><strong>Might</strong></td><td>Il punteggio complessivo di potenza di un giocatore, usato per confrontare la forza degli account</td></tr>
+        <tr><td><strong>Rally / Coalition</strong></td><td>Un attacco congiunto multi-giocatore contro un Turf, un Wonder o un Darknest nemico</td></tr>
+        <tr><td><strong>Garrison</strong></td><td>Mandare truppe a difendere il castello di un compagno di gilda; assorbono il primo colpo ma non beneficiano delle Mura/Trappole dell'ospite</td></tr>
+        <tr><td><strong>Reinforce / Reinforcement</strong></td><td>Mandare truppe dentro le difese di un compagno di gilda, ottenendo il beneficio delle sue Mura, Trappole e bonus</td></tr>
+        <tr><td><strong>Shield (Scudo)</strong></td><td>Un oggetto acquistabile/ottenibile che protegge completamente un Turf dagli attacchi per un periodo di tempo</td></tr>
+        <tr><td><strong>Shelter (Rifugio)</strong></td><td>Un meccanismo gratuito per proteggere le truppe senza uno Scudo</td></tr>
+        <tr><td><strong>Darknest</strong></td><td>Un castello nemico posizionato proceduralmente sulla mappa, sconfitto per ottenere ricompense in Essenza Oscura</td></tr>
+        <tr><td><strong>Wonder</strong></td><td>Una struttura contendibile sulla mappa per cui le gilde combattono per il controllo di bonus continui</td></tr>
+        <tr><td><strong>C25 / "Castello 25"</strong></td><td>Abbreviazione per il raggiungimento del livello massimo del Castello, un traguardo importante</td></tr>
+        <tr><td><strong>Trap account (Account trappola)</strong></td><td>Un account costruito per sembrare debole ma con capacità nascosta di trappole/difesa massimizzata, per attirare gli attaccanti in perdite</td></tr>
+        <tr><td><strong>Farm account / Hyper farm</strong></td><td>Un account secondario costruito solo per produrre risorse, spesso un unico tipo dominante</td></tr>
+        <tr><td><strong>Whale</strong></td><td>Un giocatore che spende grandi quantità di soldi veri per accelerare i progressi</td></tr>
+        <tr><td><strong>Zeroed</strong></td><td>Essere sconfitti in modo decisivo in un attacco, perdendo la maggior parte o tutte le truppe schierate</td></tr>
+        <tr><td><strong>Tile hitting</strong></td><td>Attaccare le truppe di raccolta di un giocatore posizionate su una tile di risorse — comune durante il KvK</td></tr>
+        <tr><td><strong>VIP</strong></td><td>Il percorso di progressione universale a 15 livelli che garantisce speed-up e vantaggi</td></tr>
+        <tr><td><strong>Talent points</strong></td><td>Punti guadagnati salendo di livello con un Eroe, spesi nell'albero dei talenti dell'Eroe</td></tr>
+        <tr><td><strong>T1-T5</strong></td><td>Abbreviazione per i tier delle truppe (il tetto attuale è il Tier 5, la linea Luminary)</td></tr>
+        <tr><td><strong>Familiar (Famiglio)</strong></td><td>Il termine ufficiale attuale per i "pet" in Lords Mobile</td></tr>
       </table></div>
 
       <div class="box box-nrc">
-        <span class="box-title">Terminology note</span>
-        Some terms circulate in other similar strategy game communities but <strong>don't exist</strong> in Lords Mobile, and should be avoided to prevent confusion: "Alliance" (in Lords Mobile it's called a <strong>Guild</strong>), "Tundra Trek" (doesn't exist in this game: the real PvE modes are <strong>Kingdom Tycoon</strong> and <strong>The Labyrinth</strong>), "Beast Keeper" (an outdated community name for the current <strong>Familiars</strong> system), and troop tiers T6-T11 (the current system only reaches <strong>Tier 5</strong>).
+        <span class="box-title">Nota sulla terminologia</span>
+        Alcuni termini circolano nella community di altri strategici simili ma <strong>non esistono</strong> in Lords Mobile, e vanno evitati per non confondere: "Alleanza" (in Lords Mobile si chiama <strong>Guild/Gilda</strong>), "Tundra Trek" (non esiste in questo gioco: le vere modalità PvE sono <strong>Kingdom Tycoon</strong> e <strong>The Labyrinth</strong>), "Beast Keeper" (nome community superato per l'attuale sistema <strong>Familiars</strong>), e i tier di truppa T6-T11 (il sistema attuale arriva solo a <strong>Tier 5</strong>).
       </div>
 
-      <p>The abbreviations "SnE" and "HBM," sometimes seen in other strategy-game communities, could not be verified as standard Lords Mobile terminology — avoid them unless confirmed first-hand by active players.</p>
+      <p>Le abbreviazioni "SnE" e "HBM", talvolta viste in altre community di strategici, non sono state verificate come terminologia standard di Lords Mobile — evita di usarle finché non vengono confermate direttamente da giocatori attivi.</p>
 
-      <h2>Quick tips</h2>
+      <h2>Consigli rapidi</h2>
       <ul>
-        <li>Use this chapter as a quick reference when reading outside guides or community posts.</li>
-        <li>If a term feels familiar from another strategy game but you can't find it here, double-check before using it: it might not exist in Lords Mobile.</li>
-        <li>"Guild" remains the game's official term: use it so you don't get confused by guides for similar titles.</li>
+        <li>Usa questo capitolo come riferimento veloce quando leggi guide esterne o post della community.</li>
+        <li>Se un termine sembra familiare da un altro gioco strategico ma non lo trovi qui, verifica prima di usarlo: potrebbe non esistere in Lords Mobile.</li>
+        <li>Il termine "Guild" resta quello ufficiale del gioco: usalo per non confonderti con le guide di titoli simili.</li>
       </ul>
-`,
+    `,
   es: `
       <h1>Glosario y referencia rápida</h1>
       <div class="hazard"></div>
