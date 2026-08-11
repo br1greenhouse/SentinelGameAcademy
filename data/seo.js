@@ -161,6 +161,20 @@ var SEO = {
         ogTitle: "🐉 Evony: The King's Return — The guide you actually need to rule your Kingdom",
         ogDescription: "Cultures, Generals, troops, alliances and Server Wars: the complete guide in English, chapter by chapter."
       }
+    },
+    "total-battle": {
+      it: {
+        title: "Total Battle — Guida completa · Sentinel Game Academy",
+        description: "Guida strategica in italiano per Total Battle: Città, Cripte, Clan, Portale e Clash for the Throne. Parte della Sentinel Game Academy.",
+        ogTitle: "🛡️ Total Battle — La guida che ti serve per dominare il campo di battaglia",
+        ogDescription: "Città, Cripte, Clan e Clash for the Throne: la guida completa in italiano, capitolo per capitolo."
+      },
+      en: {
+        title: "🛡️ Total Battle — The guide you actually need to dominate the battlefield",
+        description: "City, Crypts, Clan, the Portal and Clash for the Throne: the complete guide in English, chapter by chapter.",
+        ogTitle: "🛡️ Total Battle — The guide you actually need to dominate the battlefield",
+        ogDescription: "City, Crypts, Clan, the Portal and Clash for the Throne: the complete guide in English, chapter by chapter."
+      }
     }
   }
 };

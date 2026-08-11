@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-game="total-battle" data-root="../..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO:BEGIN -->
+  <meta name="description" content="How battles resolve, troop stacking pyramids and the asymmetric revival rules.">
+  <title>Combat mechanics &amp; troop stacking – Guide for Total Battle · Sentinel Game Academy</title>
+  <link rel="canonical" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html">
+  <link rel="alternate" hreflang="it" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html?lang=it">
+  <link rel="alternate" hreflang="en" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html">
+  <link rel="alternate" hreflang="es" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html?lang=es">
+  <link rel="alternate" hreflang="fr" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/total-battle/06-combattimento.html">
+  <!-- SEO:END -->
+
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <div id="app-header"></div>
+  <div id="sidebar"></div>
+  <main class="content">
+    <nav class="breadcrumb" id="breadcrumb"></nav>
+    <article>
+      <h1>Combat mechanics &amp; troop stacking</h1>
+      <div class="hazard"></div>
+      <p class="lead">Battles in Total Battle aren't decided by raw troop count alone — how you stack your army matters just as much as how big it is.</p>
+
+      <h2>How battles resolve</h2>
+      <p>Each unit type auto-targets its counter type, so the matchup between armies is largely locked in before a single hit lands. The first three combat rounds are semi-deterministic: one side gets a random first strike, then the two sides alternate for rounds 2 and 3, while round 4 onward becomes fully random. Crucially, combat resolves at the <strong>squad (stack) level</strong>, not the individual unit level: squads attack each other based on total squad health, and the highest-health squad is targeted first. This single rule is why troop composition planning matters as much as raw troop count — see <a href="05-truppe.html">Troops: Guardsmen, Specialists &amp; more</a> for how each troop type fits into an army.</p>
+
+      <h2>Troop Stacking: building the pyramid</h2>
+      <p><strong>Troop Stacking</strong> is the core PvE and PvP optimization technique in Total Battle. The idea is to build an army in tiered "pyramids": a commonly cited rule of thumb is doubling the quantity of each successively lower tier (a 2:1 ratio), so that weak, cheap troops absorb the earliest hits and die first, while the strongest — and more expensive — troops, along with Monsters and Mercenaries, survive to keep dealing damage.</p>
+
+      <h2>The three capacity pools</h2>
+      <p>Three separate capacity pools govern how large a stack can be. Each is affected independently by your Hero/Captain selection (see <a href="07-eroe-capitani.html">Hero &amp; Captains</a>), equipment, titles, and Academy research.</p>
+
+      <div class="table-wrap"><table>
+        <tr><th>Pool</th><th>Governs</th></tr>
+        <tr><td><strong>Leadership</strong></td><td>Trained troops (Guardsmen, Specialists, Engineers)</td></tr>
+        <tr><td><strong>Authority</strong></td><td>Mercenaries</td></tr>
+        <tr><td><strong>Dominance</strong></td><td>Monsters</td></tr>
+      </table></div>
+
+      <h2>Revival after a loss</h2>
+      <p>Dead troops can be partially revived at the Temple using Gold or Revival Potions — up to 90% when attacking (monsters or players) but only 75% when defending. This asymmetry is a deliberate design lever: it makes proactive shielding a stronger default strategy than passive garrisoning for weaker accounts, since even a successful defense loses troops at a worse rate than a successful attack. Low-tier Silver troops are generally cheaper to simply retrain than to revive.</p>
+
+      <div class="box box-prio">
+        <span class="box-title">Priority</span>
+        Because defensive revival caps lower than offensive revival, weaker accounts get more long-term value from disciplined shielding than from trying to garrison and tank incoming attacks. More on shielding in <a href="10-difesa.html">City defense: walls, traps, shields &amp; Watchtower</a>.
+      </div>
+
+      <div class="box box-adv">
+        <span class="box-title">For advanced players</span>
+        When planning a Citadel siege or a heavy PvP push, stack Engineer Corps or cheap Guardsman tiers at the front of the pyramid deliberately, even past the point they contribute meaningful damage — their only job is to die first and protect the stack's damage-dealing core.
+      </div>
+
+      <h2>Quick tips</h2>
+      <ul>
+        <li>Build every army as a pyramid: cheap troops in front, your strongest troops and Monsters/Mercenaries behind them.</li>
+        <li>Track your Leadership, Authority, and Dominance caps separately — maxing one doesn't mean the others are maxed too.</li>
+        <li>Don't bother reviving cheap Silver-tier troops; retraining them is usually cheaper.</li>
+        <li>Favor shielding over garrisoning while your account is still weak, since defensive revival rates are worse than offensive ones.</li>
+      </ul>
+</article>
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+  <div id="app-footer"></div>
+  <script src="../../data/games.js"></script>
+  <script src="../../data/i18n.js"></script>
+  <script src="../../data/seo.js"></script>
+  <script src="../../content/total-battle/06-combattimento.js"></script>
+  <script src="../../script.js"></script>
+</body>
+</html>
