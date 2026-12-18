@@ -56,6 +56,7 @@ var PAGE_I18N = {
         <span class="box-title">Per giocatori avanzati</span>
         Se gestisci farm: tienile nella stessa alleanza o in un'alleanza-accademia, massimizza Depot e produzione food/oil, e non lasciarci mai truppe di valore. Ricorda che gestire troppe farm diventa un secondo lavoro.
       </div>
+      <p>Stanco di saccheggiare la tua farm a mano? <a href="19-tools-script.html#farm-attack">AOO Farm Attack</a>, in <strong>Tools e script</strong>, ripete gli attacchi al posto tuo con un PC Windows e un telefono Android (strumento non ufficiale: l'automazione può violare i Termini di Servizio del gioco).</p>
 
       <h2>Consigli rapidi</h2>
       <ul>
@@ -117,6 +118,7 @@ var PAGE_I18N = {
         <span class="box-title">Para jugadores avanzados</span>
         Si gestionas farms: mantenlas en la misma alianza o en una alianza-academia, maximiza Depot y producción de food/oil, y nunca dejes tropas de valor en ellas. Recuerda que gestionar demasiados farms se convierte en un segundo trabajo.
       </div>
+      <p>¿Cansado de saquear tu farm a mano? <a href="19-tools-script.html#farm-attack">AOO Farm Attack</a>, en <strong>Herramientas y scripts</strong>, repite los ataques por ti con un PC con Windows y un teléfono Android (herramienta no oficial: la automatización puede infringir los Términos de Servicio del juego).</p>
 
       <h2>Consejos rápidos</h2>
       <ul>
@@ -178,6 +180,7 @@ var PAGE_I18N = {
         <span class="box-title">Pour les joueurs avancés</span>
         Si tu gères des farms : garde-les dans la même alliance ou une alliance-académie, maximise Depot et production food/oil, et n'y laisse jamais de troupes de valeur. Gérer trop de farms devient un second travail.
       </div>
+      <p>Marre de piller ta farm à la main ? <a href="19-tools-script.html#farm-attack">AOO Farm Attack</a>, dans <strong>Outils et scripts</strong>, répète les attaques à ta place avec un PC Windows et un téléphone Android (outil non officiel : l'automatisation peut enfreindre les Conditions d'utilisation du jeu).</p>
 
       <h2>Conseils rapides</h2>
       <ul>
