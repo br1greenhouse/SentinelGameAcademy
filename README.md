@@ -42,7 +42,7 @@ Tutti i riferimenti sono centralizzati in `data/games.js` (oggetto `SENTINEL`) e
 │   └── age-of-origins/              # Un gioco = una cartella
 │       ├── index.html               # Hub del gioco (intro + griglia capitoli)
 │       ├── 01-primi-passi.html
-│       └── ...                       # 18 capitoli
+│       └── ...                       # 19 capitoli
 └── templates/
     └── template-capitolo.html        # Modello per i nuovi capitoli
 ```
@@ -74,7 +74,7 @@ Stato attuale: **interfaccia in 4 lingue** (it/en/es/fr) e **contenuti editorial
 - `content/home.js` → home (`index.html`)
 - `content/sentinel.js` → pagina *Perché Sentinel* (`sentinel.html`)
 - `content/age-of-origins/index.js` → hub del gioco
-- `content/age-of-origins/NN-*.js` → i 18 capitoli
+- `content/age-of-origins/NN-*.js` → i 19 capitoli
 
 Le pagine con blocchi dinamici (home, hub, Sentinel) mantengono nel loro HTML tradotto i `<div>` segnaposto (`sentinel-cta`, `games-grid`, `game-chapters`, `privacy-link`, `wall-link`), che `script.js` riempie dopo la sostituzione.
 

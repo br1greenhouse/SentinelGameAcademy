@@ -15,7 +15,7 @@ var PAGE_I18N = {
       </div>
 
       <h2>Tutti i capitoli</h2>
-      <p>18 capitoli, dai primi passi alle strategie di alleanza. Segui l'ordine se sei nuovo, oppure salta al capitolo che ti serve.</p>
+      <p>19 capitoli, dai primi passi alle strategie di alleanza e agli strumenti. Segui l'ordine se sei nuovo, oppure salta al capitolo che ti serve.</p>
       <div class="card-grid" id="game-chapters"></div>
     `,
   es: `
@@ -31,7 +31,7 @@ var PAGE_I18N = {
       </div>
 
       <h2>Todos los capítulos</h2>
-      <p>18 capítulos, desde los primeros pasos hasta las estrategias de alianza. Sigue el orden si eres nuevo, o salta al capítulo que necesites.</p>
+      <p>19 capítulos, desde los primeros pasos hasta las estrategias de alianza y las herramientas. Sigue el orden si eres nuevo, o salta al capítulo que necesites.</p>
       <div class="card-grid" id="game-chapters"></div>
 `,
   fr: `
@@ -47,7 +47,7 @@ var PAGE_I18N = {
       </div>
 
       <h2>Tous les chapitres</h2>
-      <p>18 chapitres, des premiers pas aux stratégies d'alliance. Suis l'ordre si tu es nouveau, ou saute au chapitre dont tu as besoin.</p>
+      <p>19 chapitres, des premiers pas aux stratégies d'alliance et aux outils. Suis l'ordre si tu es nouveau, ou saute au chapitre dont tu as besoin.</p>
       <div class="card-grid" id="game-chapters"></div>
 `
 };

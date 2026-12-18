@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en" data-game="age-of-origins" data-root="../..">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- SEO:BEGIN -->
+  <meta name="description" content="Utilities for Age of Origins (Age of Z Origins): AOO Farm Attack automates repeated farm raids with a Windows PC and an Android phone.">
+  <title>Tools &amp; scripts – Guide for Age of Origins · Sentinel Game Academy</title>
+  <link rel="canonical" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html">
+  <link rel="alternate" hreflang="it" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html?lang=it">
+  <link rel="alternate" hreflang="en" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html">
+  <link rel="alternate" hreflang="es" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html?lang=es">
+  <link rel="alternate" hreflang="fr" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html?lang=fr">
+  <link rel="alternate" hreflang="x-default" href="https://br1greenhouse.github.io/SentinelGameAcademy/games/age-of-origins/19-tools-script.html">
+  <!-- SEO:END -->
+
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <div id="app-header"></div>
+  <div id="sidebar"></div>
+  <main class="content">
+    <nav class="breadcrumb" id="breadcrumb"></nav>
+    <article>
+      <h1>Tools &amp; scripts</h1>
+      <div class="hazard"></div>
+      <p class="lead">Resources and utilities that take the repetitive work out of <strong>Age of Origins</strong> (full in-game title: <strong>Age of Z Origins</strong>). More will be added here over time.</p>
+
+      <div class="box box-err">
+        <span class="box-title">Before you use them</span>
+        These are unofficial community tools. They are not made, endorsed or supported by the game's developers or publisher. Automating a game may violate its Terms of Service and can lead to warnings or a ban: use them at your own risk, and only on your own accounts.
+      </div>
+
+      <h2>Available tools</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Tool</th><th>What it does</th><th>Runs on</th><th>Link</th></tr>
+        <tr><td><strong><a href="#farm-attack">AOO Farm Attack</a></strong></td><td>Repeats farm raids for you</td><td>Windows PC + Android phone</td><td><a href="https://github.com/br1greenhouse/aoo-farm-attack/releases/latest" target="_blank" rel="noopener">Download</a></td></tr>
+      </table></div>
+
+      <h2 id="farm-attack">AOO Farm Attack: automate repeated farm raids</h2>
+      <p><strong>Download:</strong> <a href="https://github.com/br1greenhouse/aoo-farm-attack/releases/latest" target="_blank" rel="noopener">latest release</a> · <strong>Source and full manual:</strong> <a href="https://github.com/br1greenhouse/aoo-farm-attack" target="_blank" rel="noopener">github.com/br1greenhouse/aoo-farm-attack</a></p>
+
+      <h3>What it is</h3>
+      <p>AOO Farm Attack is a free auto-attack script for <strong>Age of Origins (AOO)</strong>. It is a small Windows script that repeats, for you, the most boring loop in the game: sending your armies to raid one fixed city, again and again. You plug an Android phone into a Windows PC over USB, and the script taps the game's buttons through <code>adb</code>, the standard Android debugging tool.</p>
+      <p>It needs nothing to install: PowerShell is built into Windows 10/11, and the script downloads <code>adb</code> from Google by itself if it is missing. No Python, no root, no game mods.</p>
+
+      <h3>The problem it solves</h3>
+      <p>In Age of Z Origins you can attack other players' cities and loot the resources they have not protected (food, oil, iron, rare earth). A very common tactic is the <strong>farm</strong>: a second, low-level account of your own (or of a friend or an alliance mate) that gathers and stores resources, and that your main account then raids over and over to move the stock into the main city. See also <a href="02-risorse.html">Resources</a>.</p>
+      <p>Each raid is the same sequence of taps:</p>
+      <ol>
+        <li>Tap the farm city on the world map.</li>
+        <li>Wait for its menu.</li>
+        <li>Press <strong>Attack</strong>.</li>
+        <li>On the troop screen, choose the troops and press <strong>March</strong>.</li>
+        <li>Wait for the army to walk there, fight and come back, then do it all again.</li>
+      </ol>
+      <p>With several armies out this means tapping every few seconds, for an hour or more. That is exactly what the script automates.</p>
+
+      <h3>What it does, step by step</h3>
+      <ul>
+        <li>Taps the target city and <strong>waits until its menu has really opened</strong> before pressing Attack, so a slow menu never causes a tap on a neighbouring building.</li>
+        <li>On every troop screen it <strong>unticks the three hero cards</strong> (they carry no loot and lose energy when used again and again), checks the result on a screenshot, and only then presses March. If it cannot untick them, it does not march and stops.</li>
+        <li>Uses <strong>1 to 5 armies</strong> in turn: it computes the interval from the march time you give it and launches a new march as soon as troops are free. It lengthens the interval when no troops are available and shortens it after a run of successful launches.</li>
+        <li><strong>Keeps everything awake</strong>: it sends an invisible Shift key press at random intervals so the phone screen and the game's own screensaver do not start, and it asks Windows not to sleep or lock while it runs.</li>
+        <li><strong>Varies taps and pauses</strong> slightly each time, as a human would.</li>
+        <li><strong>Checks itself</strong>: before every tap it verifies the game is in the foreground, and after every attack it checks the screen. On anything unexpected (a pop-up, another page) it goes back and <strong>stops</strong> instead of tapping blindly.</li>
+        <li>Writes everything to a log file.</li>
+      </ul>
+
+      <h3>What it does not do</h3>
+      <ul>
+        <li>It does <strong>not</strong> read the city's resources, so it cannot know when the farm is empty. Check now and then with Scout in the game. Resources protected by the target's warehouse cannot be looted by anyone.</li>
+        <li>It does not move the map, heal troops, gather resources, join events or play the game in any other way. It only attacks the one city you prepared.</li>
+        <li>It does not touch the game's files, memory or network traffic: it works only through screenshots and taps on the screen.</li>
+        <li>Windows PC and Android phone only (no macOS, Linux or iPhone).</li>
+      </ul>
+
+      <h3>Safety built in</h3>
+      <ul>
+        <li>The <strong>first run is a single attack</strong> that you watch from start to finish.</li>
+        <li>Before starting it shows two screenshots with a <strong>red circle</strong> (where it will tap the city) and a <strong>green circle</strong> (where it will tap Attack). You confirm each one with <code>Y</code>; any other key cancels.</li>
+        <li>A disclaimer and safety rules are shown at every start.</li>
+        <li>You can stop it any time: press <strong>Q</strong> in its window, create a file named <code>STOP.txt</code> next to the script, or unplug the cable.</li>
+      </ul>
+
+      <h3>What you need</h3>
+      <div class="table-wrap"><table>
+        <tr><th>You need</th><th>Details</th></tr>
+        <tr><td><strong>Windows PC</strong></td><td>Windows 10 or 11, PowerShell 5.1 (already included)</td></tr>
+        <tr><td><strong>Android phone</strong></td><td>Age of Z Origins installed and logged in; tuned on a 1080x2340 screen, other sizes work with a short guided calibration or small offsets in <code>config.txt</code></td></tr>
+        <tr><td><strong>USB debugging</strong></td><td>Enabled in the phone's Developer options</td></tr>
+        <tr><td><strong>Data USB cable</strong></td><td>Charge-only cables do not work</td></tr>
+        <tr><td><strong>Prepared map</strong></td><td>The farm city centred on the map (use the X, Y coordinate bar), march time read from the troop screen</td></tr>
+      </table></div>
+
+      <h3>Quick start</h3>
+      <ol>
+        <li>Turn on <strong>USB debugging</strong> on the phone and plug it in.</li>
+        <li>In the game, open the world map, go to the farm's X, Y so the city is centred, tap it, then Attack, read the march time, then press Back (do <strong>not</strong> press March).</li>
+        <li>Double-click <code>Start-AOO-Farm-Attack.bat</code>, press <code>Y</code> to accept the risks, answer the few questions (<strong>use 1 attack the first time</strong>) and confirm the two check screenshots.</li>
+      </ol>
+
+      <h3>Two phones, two accounts</h3>
+      <p>With two phones plugged in you can run two windows at once, one per phone, using the <code>-Serial &lt;phone serial number&gt;</code> option. This is how the script has been used with a main account and a farm on separate devices.</p>
+
+      <h3>Tips</h3>
+      <ul>
+        <li>Turn on <strong>Do Not Disturb</strong> before a long run: a call or pop-up between two checks can still receive a stray tap.</li>
+        <li>Do not move, drag or zoom the map while the script runs, and do not use the phone.</li>
+        <li>Stay close during the first minutes, then check the phone from time to time.</li>
+      </ul>
+
+      <h2>Staying safe while you farm</h2>
+      <p>The tool is about attacking, but the other side matters too: a raided player usually finds out hours later.</p>
+      <p class="sentinel-hint">If you play Age of Z Origins or other strategy games seriously, <strong>Sentinel</strong> listens to your game notifications and sounds a real alarm when you are attacked, even with the phone on silent: set words like <code>attack</code>. <a href="../../sentinel.html">How to set it up</a></p>
+</article>
+    <nav class="chapter-nav" id="chapter-nav"></nav>
+  </main>
+  <div id="app-footer"></div>
+  <script src="../../data/games.js"></script>
+  <script src="../../data/i18n.js"></script>
+  <script src="../../data/seo.js"></script>
+  <script src="../../content/age-of-origins/19-tools-script.js"></script>
+  <script src="../../script.js"></script>
+</body>
+</html>
